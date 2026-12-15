@@ -1,9 +1,9 @@
 {
   "quartile_cutoffs": {
     "original": 45.99816648936665,
-    "fallback": 87.13560536954986,
+    "fallback": 87.13560536954988,
     "dpr_only": 0.20933404894177743,
-    "fallback_dpr": 0.3806413903757902
+    "fallback_dpr": 0.38064139037579015
   },
   "areas": {
     "10453": {

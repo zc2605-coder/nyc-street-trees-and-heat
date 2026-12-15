@@ -11,23 +11,23 @@
     "Empty - DNP": 1962
   },
   "jurisdiction_counts": {
-    "Unspecified": 135367,
-    "DPR": 2195,
-    "Private": 224,
-    "Green Thumb": 18,
-    "Unknown": 133,
-    "Other Agency": 39,
-    "GI Asset": 3,
     "DEP": 2,
-    "DOT": 2,
     "DOE": 5,
-    "NYCHA": 1
+    "DOT": 2,
+    "DPR": 2195,
+    "GI Asset": 3,
+    "Green Thumb": 18,
+    "NYCHA": 1,
+    "Other Agency": 39,
+    "Private": 224,
+    "Unknown": 133,
+    "Unspecified": 135367
   },
   "spatial_match_counts": {
-    "unique_boundary": 84316,
     "boundary_without_hvi": 155,
     "invalid_or_missing_coordinates": 53455,
-    "outside_boundaries": 63
+    "outside_boundaries": 63,
+    "unique_boundary": 84316
   },
   "unique_objectids": 137989,
   "missing_globalid": 0,
@@ -36,7 +36,7 @@
   "original_vs_supplemental_coordinate_differences": 135268,
   "original_wkt_vs_location_differences": 0,
   "valid_supplemental_when_original_invalid": 53455,
-  "extra_records_at_shared_coordinates": 12,
+  "extra_records_at_shared_coordinates": 12.0,
   "postal_zip_comparisons": 82900,
   "postal_zip_disagreements": 1752,
   "dimensions": {

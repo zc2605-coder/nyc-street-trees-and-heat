@@ -63,23 +63,18 @@ The archive includes the November 17, 2026 extracts. The [manifest](data/manifes
 
 ## Reproduce the report and slides
 
-Clone this repository or extract the ZIP before running the scripts. Open a terminal in the extracted directory containing `run_all.py`. The tested environment used Python 3.12.1 and the versions in [requirements.txt](requirements.txt). A notebook server, API token and database are unnecessary. The Python dependencies require installation once. The subsequent analysis uses the included data offline.
+The full analysis runs in R. Download and extract the ZIP, then open [NYC-Trees.Rproj](NYC-Trees.Rproj) in RStudio. Run the following commands in the R console. The first installs missing packages only.
 
-**macOS or Linux**
-
-```sh
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python run_all.py
+```r
+source("install_packages.R")
+source("run_all.R")
 ```
 
-**Windows PowerShell with Python 3.12**
+From a terminal in the project directory, the equivalent commands are `Rscript install_packages.R` and `Rscript run_all.R`. The included data support an offline run once the packages are installed. Both HTML files also work directly in a browser without installing R.
 
-```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe run_all.py
-```
+R handles input validation, spatial joins, all allocations, the two supplementary PNGs, map geometry and report generation. The HTML templates retain browser-side JavaScript and CSS for the charts, filters, CSV download and slide controls. No server is required.
+
+Run `Rscript tests/check_results.R` to verify the allocations and check the original HTML checksums. The tested environment used R 4.6.1, GEOS 3.13.0, sf 1.1-3, data.table 1.18.6.1, yyjsonr 0.1.22, digest 0.6.39, base64enc 0.1-6 and ragg 1.5.2. The optional source refresh uses curl 8.0.0. Other rendering libraries or versions can change the bytes of figures or map paths.
 
 Open `output/EDAV-Trees/NYC-Trees-Report.html` in a browser for the map, figures and downloadable area-level results. Open `output/EDAV-Trees/NYC-Trees-Slides.html` for the five-slide presentation. The build writes new copies under this extracted directory. Any later edits made in a browser-saved slide copy remain separate.
 
@@ -89,13 +84,13 @@ The generated [report and slide files](output/EDAV-Trees/) are ready to open. Th
 
 | File | What it does |
 | --- | --- |
-| [run_all.py](run_all.py) | Runs the five processing steps in order, checks the 12 scenarios and writes a compact results summary. |
-| [scripts/fetch_data.py](scripts/fetch_data.py) | Documents the original API queries and downloads. For a separate, current snapshot only. The standard run skips this step. |
-| [scripts/audit_data.py](scripts/audit_data.py) | Checks input hashes, record IDs and counts. Joins the two tree extracts by OBJECTID and assigns map points to ZIP Code Tabulation Areas (ZCTAs). |
-| [scripts/analyze_capacity.py](scripts/analyze_capacity.py) | Computes pooled rates, medians, location checks and integer allocations. Tests 500, 1,000 and 2,000 slots and alternative population counts. |
-| [scripts/audit_bronx.py](scripts/audit_bronx.py) | Checks local ranks, missing managers and shared coordinates for areas 10453, 10456 and 10462. |
-| [scripts/plot_capacity.py](scripts/plot_capacity.py) | Creates two additional PNG figures for the grouped rates and the citywide simulation. |
-| [scripts/build_final.py](scripts/build_final.py) | Combines both location methods and both manager filters, computes the local target gaps, generates the map and embeds data into the report and slides. |
+| [run_all.R](run_all.R) | Runs the five processing steps in order, including validation of all 12 map scenarios. |
+| [scripts/fetch_data.R](scripts/fetch_data.R) | Documents the original API queries and downloads. For a separate, current snapshot only. The standard run skips this step. |
+| [scripts/audit_data.R](scripts/audit_data.R) | Checks input hashes, record IDs and counts. Joins the two tree extracts by OBJECTID and assigns map points to ZIP Code Tabulation Areas (ZCTAs). |
+| [scripts/analyze_capacity.R](scripts/analyze_capacity.R) | Computes pooled rates, medians, location checks, integer allocations and fixed local target gaps. Tests 500, 1,000 and 2,000 slots and alternative population counts. |
+| [scripts/audit_bronx.R](scripts/audit_bronx.R) | Checks local ranks, missing managers and shared coordinates for areas 10453, 10456 and 10462. |
+| [scripts/plot_capacity.R](scripts/plot_capacity.R) | Creates two additional PNG figures for the grouped rates and the citywide simulation. |
+| [scripts/build_final.R](scripts/build_final.R) | Simplifies full-resolution outlines for display and embeds the computed data into the offline report and slides. |
 | [final_src/charts.js](final_src/charts.js) and [charts.css](final_src/charts.css) | Render the paired bars and rank comparisons used in the presentation and report. |
 | [Report template](final_src/report.html) and [slide template](final_src/slides.html) | Contain the map controls, data download, layouts and slide navigation. Open the generated files under `output/` to see the complete figures. |
 
@@ -109,6 +104,6 @@ The generated [report and slide files](output/EDAV-Trees/) are ready to open. Th
 
 After a run, check `reports/scenario_summary.json` for 12 rows and `reports/final_results.json` for the data embedded in the visualizations. The arrays in each model follow the same order as `codes`. Keys `original` and `fallback` use the wider filter. Keys `dpr_only` and `fallback_dpr` require a Parks manager. The files `reports/data_audit.json`, `reports/capacity_analysis.json` and `reports/bronx_site_audit.json` provide intermediate checks. Additional figures are in `reports/figures/`.
 
-The optional acquisition script uses curl. To query current sources, place a copy of that script under `scripts/` in a new empty project and run it there. The validation checks in this archive refer to the study snapshot. New data may change the results.
+To collect current public sources in a separate directory, run `Rscript scripts/fetch_data.R fresh-snapshot` from this project. The script creates a new folder and leaves the archived inputs untouched. The study checks refer to the archived snapshot. New data may change the results.
 
 Cover photograph by Diegonzalezochoa, [Brooklyn Heights](https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The slide crops the image for display.
