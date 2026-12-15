@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data sources | NYC street trees and heat vulnerability</title>
+<style>
+*{box-sizing:border-box}body{background:#fdfcf7;color:#143832;font:17px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 auto;max-width:920px;padding:46px 6% 58px;box-sizing:content-box}h1{font-size:clamp(32px,5vw,54px);line-height:1.05;margin:.3em 0 .42em;letter-spacing:-.04em;font-weight:600}h2{font-size:24px;line-height:1.25;margin:1.25em 0 .2em;font-weight:600}h3{font-size:19px;margin:0 0 .22em;font-weight:550}section{border-top:1px solid #c2d3ca;padding:15px 0;break-inside:avoid}p{margin:0 0 .4em}p:last-child{margin-bottom:0}a{color:#006457;text-decoration-thickness:1px;text-underline-offset:3px}small{font-size:14px;color:#536a61}b{font-weight:600}code{font: .92em ui-monospace,monospace;overflow-wrap:anywhere}.label{font-size:15px;color:#8d3823;font-weight:600;letter-spacing:.02em}span{white-space:nowrap}@media print{@page{size:letter;margin:14mm}body{padding:0;font-size:10.7pt}small,.label{font-size:9pt}section{padding:7px 0}h1{font-size:25pt}h2{font-size:15pt;margin-top:14px}h3{font-size:12pt}}
+</style></head><body>
+<div class="label">NYC street trees and heat vulnerability</div>
+<h1>Data sources</h1>
+<p>Where could New York City plant its next 1,000 street trees? These public datasets support the comparison across 179 census ZIP code areas. The analysis uses extracts saved on November 17, 2026. The live tables may have changed.</p>
+<h2>Primary datasets</h2>
+<section><h3><a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">Forestry Planting Spaces</a></h3>
+<p>NYC Parks · NYC Open Data · <code>82zj-84is</code></p>
+<p>Street planting locations, vacancy status and management. The October 22 inventory contained 137,989 street records marked empty or “Empty - DNP.” The analysis excludes 1,962 records marked “Do Not Plant.”</p>
+<small>The map point and backup latitude and longitude come from the same record. See the <a href="https://docs.google.com/spreadsheets/d/1yMfZgcsrvx9M0b3-ZdEQ3WCk2dFxgitCWytTrJSwEAs/edit">forestry data dictionary</a> and <a href="https://docs.google.com/document/d/1PVPWFi-WExkG3rvnagQDoBbqfsGzxCKNmR6n678nUeU/edit">NYC Parks inventory guide</a>.</small></section>
+<section><h3><a href="https://data.cityofnewyork.us/Health/Heat-Vulnerability-Index-Rankings/4mhf-duep">Heat Vulnerability Index Rankings</a></h3>
+<p>NYC Department of Health and Mental Hygiene · NYC Open Data · <code>4mhf-duep</code></p>
+<p>Relative risk of heat-related death, ranked from 1 to 5 for 184 areas. The analysis uses the published rankings. <a href="https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/">How NYC Health defines the index</a>.</p></section>
+<section><h3><a href="https://data.cityofnewyork.us/City-Government/ZIP-Code-Tabulation-Areas/35j5-n34v">ZIP Code Tabulation Areas</a></h3>
+<p>City of New York · NYC Open Data · <code>35j5-n34v</code></p>
+<p>2020 census ZIP code area boundaries. We used the full polygons for location matching and simplified them only to draw the map.</p></section>
+<section><h3><a href="https://data.cdc.gov/500-Cities-Places/PLACES-ZCTA-Data-GIS-Friendly-Format-2025-release/kee5-23sr">PLACES, ZCTA data, 2025 release</a></h3>
+<p>Centers for Disease Control and Prevention · <code>kee5-23sr</code></p>
+<p>Population denominators come from the 2020 Census, through the <code>totalpopulation</code> field. Three rated areas had no matching count.</p></section>
+<h2>Additional geographic and population checks</h2>
+<section><h3><a href="https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html">2020 Census geographic relationship files</a></h3>
+<p>The <a href="https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt">ZCTA-to-county file</a> identified two areas extending outside NYC. We excluded them to keep population and tree records geographically consistent.</p></section>
+<section><h3><a href="https://data.census.gov/table/ACSDT5Y2024.B01003">American Community Survey, 2020–2024, table B01003</a></h3>
+<p>The U.S. Census Bureau’s <a href="https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b01003.dat">five-year population estimates</a> provide an alternative denominator for a sensitivity check.</p></section>
+<h2>Policy and motivation</h2>
+<section><h3><a href="https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf#page=9">NYC Urban Forest Plan, 2026</a></h3>
+<p>Tree canopy covered 23.4% of city land in 2021. New York aims for 30% by 2040. The <a href="https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf#page=10">plan’s key findings</a> describe why some of the neighborhoods with the greatest need have few easy places to plant.</p></section>
+<section><h3><a href="https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-announces-most-trees-planted-in-a-decade">NYC Mayor’s Office, September 23, 2026</a></h3>
+<p>NYC Parks planted 18,261 trees in fiscal year 2026 and prioritized heat-vulnerable neighborhoods. The project’s 1,000 street-tree slots are hypothetical.</p></section>
+<h2>Source files and credit</h2>
+<p>The supporting archive contains the input files in <code>data/raw/</code>. The file <code>data/manifest.json</code> records the exact query URLs, retrieval dates and SHA-256 checksums.</p>
+<p><small>Slide cover photograph by Diegonzalezochoa, <a href="https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg">Brooklyn Heights</a>, cropped for display under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small></p>
+</body></html>

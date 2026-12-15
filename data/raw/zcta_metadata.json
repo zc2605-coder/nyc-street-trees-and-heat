@@ -1,0 +1,674 @@
+{
+  "id" : "35j5-n34v",
+  "name" : "ZIP Code Tabulation Areas",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "category" : "City Government",
+  "createdAt" : 1775570628,
+  "description" : "This is a subset of ZIP Code Tabulation Areas or ZCTAs (pronounced zik-tahs) that fall within New York City. ZCTAs are a geographic product of the U.S. Census Bureau created to allow mapping, display, and geographic analyses of the United States Postal Service (USPS) Zone Improvement Plan (ZIP) Codes dataset. For more information, see: https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 3325,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 42057289,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1775570841,
+  "publicationGroup" : 20337068,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1775830203,
+  "rowsUpdatedBy" : "d2qk-x9en",
+  "tableId" : 20337068,
+  "totalTimesRated" : 0,
+  "viewCount" : 4777,
+  "viewLastModified" : 1790180833,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1778174345,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 7457425,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1778014249,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "reviewer" : {
+      "id" : "8u8s-8cxv",
+      "displayName" : "Zachary Feder (NYC Open Data)"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1778174345,
+      "failureCount" : 0,
+      "startedAt" : 1778174345,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "cku2-7rxa",
+      "displayName" : "Claudia"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 630215363,
+    "name" : "Zip Code",
+    "dataTypeName" : "text",
+    "description" : "5 digit ZIP code tabulation area",
+    "fieldName" : "zcta5",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 166798285,
+    "cachedContents" : {
+      "non_null" : "221",
+      "largest" : "11697",
+      "null" : "0",
+      "top" : [ {
+        "item" : "11209",
+        "count" : "1"
+      }, {
+        "item" : "11580",
+        "count" : "1"
+      }, {
+        "item" : "10705",
+        "count" : "1"
+      }, {
+        "item" : "11439",
+        "count" : "1"
+      }, {
+        "item" : "10310",
+        "count" : "1"
+      }, {
+        "item" : "11203",
+        "count" : "1"
+      }, {
+        "item" : "10016",
+        "count" : "1"
+      }, {
+        "item" : "11415",
+        "count" : "1"
+      }, {
+        "item" : "11422",
+        "count" : "1"
+      }, {
+        "item" : "11412",
+        "count" : "1"
+      }, {
+        "item" : "11216",
+        "count" : "1"
+      }, {
+        "item" : "11109",
+        "count" : "1"
+      }, {
+        "item" : "11419",
+        "count" : "1"
+      }, {
+        "item" : "11385",
+        "count" : "1"
+      }, {
+        "item" : "10471",
+        "count" : "1"
+      }, {
+        "item" : "10458",
+        "count" : "1"
+      }, {
+        "item" : "10111",
+        "count" : "1"
+      }, {
+        "item" : "11358",
+        "count" : "1"
+      }, {
+        "item" : "11354",
+        "count" : "1"
+      }, {
+        "item" : "11213",
+        "count" : "1"
+      } ],
+      "smallest" : "07305",
+      "count" : "221",
+      "cardinality" : "221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630215356,
+    "name" : "Land Area",
+    "dataTypeName" : "text",
+    "description" : "Land area",
+    "fieldName" : "arealand",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 166798278,
+    "cachedContents" : {
+      "non_null" : "221",
+      "largest" : "992725",
+      "null" : "0",
+      "top" : [ {
+        "item" : "5537168",
+        "count" : "1"
+      }, {
+        "item" : "3628550",
+        "count" : "1"
+      }, {
+        "item" : "1742138",
+        "count" : "1"
+      }, {
+        "item" : "3218510",
+        "count" : "1"
+      }, {
+        "item" : "5668437",
+        "count" : "1"
+      }, {
+        "item" : "2239195",
+        "count" : "1"
+      }, {
+        "item" : "2712029",
+        "count" : "1"
+      }, {
+        "item" : "6700696",
+        "count" : "1"
+      }, {
+        "item" : "4096027",
+        "count" : "1"
+      }, {
+        "item" : "4446034",
+        "count" : "1"
+      }, {
+        "item" : "3569768",
+        "count" : "1"
+      }, {
+        "item" : "4773124",
+        "count" : "1"
+      }, {
+        "item" : "7127606",
+        "count" : "1"
+      }, {
+        "item" : "3555218",
+        "count" : "1"
+      }, {
+        "item" : "2463268",
+        "count" : "1"
+      }, {
+        "item" : "106197",
+        "count" : "1"
+      }, {
+        "item" : "6618",
+        "count" : "1"
+      }, {
+        "item" : "5147572",
+        "count" : "1"
+      }, {
+        "item" : "1450699",
+        "count" : "1"
+      }, {
+        "item" : "33661748",
+        "count" : "1"
+      } ],
+      "smallest" : "10069300",
+      "count" : "221",
+      "cardinality" : "221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630215357,
+    "name" : "Water Area",
+    "dataTypeName" : "text",
+    "description" : "Water area",
+    "fieldName" : "areawater",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 166798279,
+    "cachedContents" : {
+      "non_null" : "221",
+      "largest" : "9963",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "145"
+      }, {
+        "item" : "137541",
+        "count" : "1"
+      }, {
+        "item" : "12647",
+        "count" : "1"
+      }, {
+        "item" : "34951",
+        "count" : "1"
+      }, {
+        "item" : "19194",
+        "count" : "1"
+      }, {
+        "item" : "255912",
+        "count" : "1"
+      }, {
+        "item" : "59468",
+        "count" : "1"
+      }, {
+        "item" : "178512",
+        "count" : "1"
+      }, {
+        "item" : "58928",
+        "count" : "1"
+      }, {
+        "item" : "15746",
+        "count" : "1"
+      }, {
+        "item" : "404929",
+        "count" : "1"
+      }, {
+        "item" : "355475",
+        "count" : "1"
+      }, {
+        "item" : "13239409",
+        "count" : "1"
+      }, {
+        "item" : "100088",
+        "count" : "1"
+      }, {
+        "item" : "122157",
+        "count" : "1"
+      }, {
+        "item" : "66036",
+        "count" : "1"
+      }, {
+        "item" : "199296",
+        "count" : "1"
+      }, {
+        "item" : "14591",
+        "count" : "1"
+      }, {
+        "item" : "30220",
+        "count" : "1"
+      }, {
+        "item" : "43490",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "221",
+      "cardinality" : "221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630215358,
+    "name" : "Center Latitude",
+    "dataTypeName" : "text",
+    "description" : "Latitude of the ZCTA center in decimal degree notation. For irregular shapes this location may be outside of the ZCTA.",
+    "fieldName" : "centlat",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 166798280,
+    "cachedContents" : {
+      "non_null" : "221",
+      "largest" : "+40.9192622",
+      "null" : "0",
+      "top" : [ {
+        "item" : "+40.7692674",
+        "count" : "1"
+      }, {
+        "item" : "+40.7042586",
+        "count" : "1"
+      }, {
+        "item" : "+40.6886125",
+        "count" : "1"
+      }, {
+        "item" : "+40.5753139",
+        "count" : "1"
+      }, {
+        "item" : "+40.7526253",
+        "count" : "1"
+      }, {
+        "item" : "+40.8960198",
+        "count" : "1"
+      }, {
+        "item" : "+40.8467414",
+        "count" : "1"
+      }, {
+        "item" : "+40.7658150",
+        "count" : "1"
+      }, {
+        "item" : "+40.7457002",
+        "count" : "1"
+      }, {
+        "item" : "+40.7506490",
+        "count" : "1"
+      }, {
+        "item" : "+40.5571317",
+        "count" : "1"
+      }, {
+        "item" : "+40.6711552",
+        "count" : "1"
+      }, {
+        "item" : "+40.8474756",
+        "count" : "1"
+      }, {
+        "item" : "+40.5970910",
+        "count" : "1"
+      }, {
+        "item" : "+40.6326122",
+        "count" : "1"
+      }, {
+        "item" : "+40.8182473",
+        "count" : "1"
+      }, {
+        "item" : "+40.8181816",
+        "count" : "1"
+      }, {
+        "item" : "+40.8262869",
+        "count" : "1"
+      }, {
+        "item" : "+40.7744111",
+        "count" : "1"
+      }, {
+        "item" : "+40.7551387",
+        "count" : "1"
+      } ],
+      "smallest" : "+40.5077277",
+      "count" : "221",
+      "cardinality" : "221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630215359,
+    "name" : "Center Longitude",
+    "dataTypeName" : "text",
+    "description" : "Longitude of the ZCTA center in decimal degree notation. For irregular shapes this location may be outside of the ZCTA.",
+    "fieldName" : "centlon",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 166798281,
+    "cachedContents" : {
+      "non_null" : "221",
+      "largest" : "-074.2423021",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-073.8280870",
+        "count" : "1"
+      }, {
+        "item" : "-073.9764459",
+        "count" : "1"
+      }, {
+        "item" : "-073.9102489",
+        "count" : "1"
+      }, {
+        "item" : "-074.1376638",
+        "count" : "1"
+      }, {
+        "item" : "-073.9210686",
+        "count" : "1"
+      }, {
+        "item" : "-073.9204681",
+        "count" : "1"
+      }, {
+        "item" : "-073.9445641",
+        "count" : "1"
+      }, {
+        "item" : "-073.9758766",
+        "count" : "1"
+      }, {
+        "item" : "-073.9771032",
+        "count" : "1"
+      }, {
+        "item" : "-073.9460146",
+        "count" : "1"
+      }, {
+        "item" : "-073.8845756",
+        "count" : "1"
+      }, {
+        "item" : "-073.9499670",
+        "count" : "1"
+      }, {
+        "item" : "-073.9391513",
+        "count" : "1"
+      }, {
+        "item" : "-074.2423021",
+        "count" : "1"
+      }, {
+        "item" : "-073.8110012",
+        "count" : "1"
+      }, {
+        "item" : "-073.9570062",
+        "count" : "1"
+      }, {
+        "item" : "-073.9067506",
+        "count" : "1"
+      }, {
+        "item" : "-073.8280442",
+        "count" : "1"
+      }, {
+        "item" : "-073.9235428",
+        "count" : "1"
+      }, {
+        "item" : "-073.7358491",
+        "count" : "1"
+      } ],
+      "smallest" : "-073.6797777",
+      "count" : "221",
+      "cardinality" : "221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630215360,
+    "name" : "Internal Latitude",
+    "dataTypeName" : "text",
+    "description" : "Latitude of the ZCTA internal point closest to the center in decimal degree notation. Unlike centlat/centlon, for irregular shapes this value is guaranteed to be inside the ZCTA polygon.",
+    "fieldName" : "intptlat",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 166798282,
+    "cachedContents" : {
+      "non_null" : "221",
+      "largest" : "+40.9197286",
+      "null" : "0",
+      "top" : [ {
+        "item" : "+40.8113399",
+        "count" : "1"
+      }, {
+        "item" : "+40.7094897",
+        "count" : "1"
+      }, {
+        "item" : "+40.7790866",
+        "count" : "1"
+      }, {
+        "item" : "+40.6410260",
+        "count" : "1"
+      }, {
+        "item" : "+40.7151383",
+        "count" : "1"
+      }, {
+        "item" : "+40.7597915",
+        "count" : "1"
+      }, {
+        "item" : "+40.7922493",
+        "count" : "1"
+      }, {
+        "item" : "+40.7163808",
+        "count" : "1"
+      }, {
+        "item" : "+40.6012928",
+        "count" : "1"
+      }, {
+        "item" : "+40.7552733",
+        "count" : "1"
+      }, {
+        "item" : "+40.7159693",
+        "count" : "1"
+      }, {
+        "item" : "+40.6218034",
+        "count" : "1"
+      }, {
+        "item" : "+40.7714420",
+        "count" : "1"
+      }, {
+        "item" : "+40.7139684",
+        "count" : "1"
+      }, {
+        "item" : "+40.6607865",
+        "count" : "1"
+      }, {
+        "item" : "+40.7396342",
+        "count" : "1"
+      }, {
+        "item" : "+40.7041600",
+        "count" : "1"
+      }, {
+        "item" : "+40.6077225",
+        "count" : "1"
+      }, {
+        "item" : "+40.7646886",
+        "count" : "1"
+      }, {
+        "item" : "+40.6758637",
+        "count" : "1"
+      } ],
+      "smallest" : "+40.5077532",
+      "count" : "221",
+      "cardinality" : "221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630215361,
+    "name" : "Internal Longitude",
+    "dataTypeName" : "text",
+    "description" : "Longitude of the ZCTA internal point closest to the center in decimal degree notation. Unlike centlat/centlon, for irregular shapes this value is guaranteed to be inside the ZCTA polygon.",
+    "fieldName" : "intptlon",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 166798283,
+    "cachedContents" : {
+      "non_null" : "221",
+      "largest" : "-074.2420912",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-073.9776696",
+        "count" : "1"
+      }, {
+        "item" : "-073.9793637",
+        "count" : "1"
+      }, {
+        "item" : "-073.9502057",
+        "count" : "1"
+      }, {
+        "item" : "-074.0078656",
+        "count" : "1"
+      }, {
+        "item" : "-073.8212271",
+        "count" : "1"
+      }, {
+        "item" : "-073.8722195",
+        "count" : "1"
+      }, {
+        "item" : "-073.8221698",
+        "count" : "1"
+      }, {
+        "item" : "-073.9165948",
+        "count" : "1"
+      }, {
+        "item" : "-073.7867521",
+        "count" : "1"
+      }, {
+        "item" : "-073.9743148",
+        "count" : "1"
+      }, {
+        "item" : "-073.8096404",
+        "count" : "1"
+      }, {
+        "item" : "-073.9888300",
+        "count" : "1"
+      }, {
+        "item" : "-073.9971519",
+        "count" : "1"
+      }, {
+        "item" : "-073.8445955",
+        "count" : "1"
+      }, {
+        "item" : "-073.8431785",
+        "count" : "1"
+      }, {
+        "item" : "-073.9632643",
+        "count" : "1"
+      }, {
+        "item" : "-073.9355098",
+        "count" : "1"
+      }, {
+        "item" : "-073.9590177",
+        "count" : "1"
+      }, {
+        "item" : "-073.9566626",
+        "count" : "1"
+      }, {
+        "item" : "-073.7049494",
+        "count" : "1"
+      } ],
+      "smallest" : "-073.6802919",
+      "count" : "221",
+      "cardinality" : "221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630215349,
+    "name" : "Geometry",
+    "dataTypeName" : "multipolygon",
+    "description" : "A polygon or multipolygon representation of the area bounded by the outline of one ZCTA. ",
+    "fieldName" : "the_geom",
+    "position" : 8,
+    "renderTypeName" : "multipolygon",
+    "tableColumnId" : 166798271,
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "attachments" : [ {
+      "filename" : "ZipCodeTabulationAreas_DataDictionary_2026-09-23.xlsx",
+      "assetId" : "4e33a066-8215-4ae7-be39-488830a8b32a",
+      "name" : "ZipCodeTabulationAreas_DataDictionary_2026-09-23.xlsx"
+    } ],
+    "custom_fields" : {
+      "Update" : {
+        "Automation" : "No",
+        "Date Made Public" : "05/05/2026",
+        "Update Frequency" : "Every 10 years"
+      },
+      "Dataset Information" : {
+        "Agency" : "Office of Technology and Innovation (OTI)"
+      }
+    },
+    "rowLabel" : "ZIP Code Tabulation Area",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "zip code", "boundary" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

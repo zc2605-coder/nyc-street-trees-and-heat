@@ -1,0 +1,2889 @@
+{
+  "id" : "82zj-84is",
+  "name" : "Forestry Planting Spaces",
+  "assetType" : "dataset",
+  "attribution" : "Department of Parks and Recreation (DPR)",
+  "averageRating" : 0,
+  "category" : "Environment",
+  "createdAt" : 1488841461,
+  "description" : "Record of Forestry planting spaces for NYC Parks & Recreation. \n\nTree Points and Planting Spaces form the basis of ForMS 2.0’s data inventory and are the core entities that all Service Requests, Inspections, and Work Orders are associated to.  The system has built-in rules to ensure that every Tree Point has a Planting Space and each Planting Space can have no more than one active Tree Point at a given time.  Locations that have had one tree removed and another tree replanted will appear in ForMS 2.0 as a single Planting Space associated with one retired Tree Point (that has a removal Work Order) and one active Tree Point.\n\nUser guide: https://docs.google.com/document/d/1PVPWFi-WExkG3rvnagQDoBbqfsGzxCKNmR6n678nUeU/edit?usp=sharing\n\nData dictionary: https://docs.google.com/spreadsheets/d/1yMfZgcsrvx9M0b3-ZdEQ3WCk2dFxgitCWytTrJSwEAs/edit?usp=sharing",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 20633,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 42681383,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1792550396,
+  "publicationGroup" : 14071473,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1792694665,
+  "rowsUpdatedBy" : "yrqv-pmyz",
+  "tableId" : 20685121,
+  "totalTimesRated" : 0,
+  "viewCount" : 6269,
+  "viewLastModified" : 1792693885,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1582823473,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 7814121,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1582823473,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1582823473,
+      "failureCount" : 0,
+      "startedAt" : 1582823473,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "yrqv-pmyz",
+      "displayName" : "NYC Parks Open Data Team"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 649140128,
+    "name" : "OBJECTID",
+    "dataTypeName" : "number",
+    "description" : "Unique identifier for each inspection",
+    "fieldName" : "objectid",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44456840,
+    "width" : 196,
+    "cachedContents" : {
+      "non_null" : "1130942",
+      "largest" : "15083210",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1216523",
+        "count" : "1"
+      }, {
+        "item" : "3938658",
+        "count" : "1"
+      }, {
+        "item" : "2839283",
+        "count" : "1"
+      }, {
+        "item" : "7457528",
+        "count" : "1"
+      }, {
+        "item" : "6103509",
+        "count" : "1"
+      }, {
+        "item" : "4997547",
+        "count" : "1"
+      }, {
+        "item" : "3859009",
+        "count" : "1"
+      }, {
+        "item" : "9099880",
+        "count" : "1"
+      }, {
+        "item" : "3720090",
+        "count" : "1"
+      }, {
+        "item" : "1221471",
+        "count" : "1"
+      }, {
+        "item" : "2316750",
+        "count" : "1"
+      }, {
+        "item" : "1222314",
+        "count" : "1"
+      }, {
+        "item" : "4951445",
+        "count" : "1"
+      }, {
+        "item" : "5015465",
+        "count" : "1"
+      }, {
+        "item" : "2792260",
+        "count" : "1"
+      }, {
+        "item" : "12063501",
+        "count" : "1"
+      }, {
+        "item" : "2449764",
+        "count" : "1"
+      }, {
+        "item" : "3911210",
+        "count" : "1"
+      }, {
+        "item" : "1562817",
+        "count" : "1"
+      }, {
+        "item" : "3888383",
+        "count" : "1"
+      } ],
+      "smallest" : "118422",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 649140129,
+    "name" : "Borough",
+    "dataTypeName" : "text",
+    "description" : "Borough planting space is in",
+    "fieldName" : "boroughcode",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456843,
+    "width" : 232,
+    "cachedContents" : {
+      "non_null" : "707606",
+      "largest" : "Staten Island",
+      "null" : "423336",
+      "top" : [ {
+        "item" : "Queens",
+        "count" : "292612"
+      }, {
+        "item" : "Brooklyn",
+        "count" : "171202"
+      }, {
+        "item" : "Bronx",
+        "count" : "103912"
+      }, {
+        "item" : "Manhattan",
+        "count" : "99189"
+      }, {
+        "item" : "Staten Island",
+        "count" : "40691"
+      } ],
+      "smallest" : "Bronx",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140130,
+    "name" : "Number",
+    "dataTypeName" : "text",
+    "description" : "Building number of the Planting Space address",
+    "fieldName" : "buildingnumber",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456847,
+    "width" : 268,
+    "cachedContents" : {
+      "non_null" : "911317",
+      "largest" : "ZN-01",
+      "null" : "219625",
+      "top" : [ {
+        "item" : "*",
+        "count" : "3144"
+      }, {
+        "item" : "1",
+        "count" : "2385"
+      }, {
+        "item" : "15",
+        "count" : "2206"
+      }, {
+        "item" : "2",
+        "count" : "2150"
+      }, {
+        "item" : "50",
+        "count" : "1734"
+      }, {
+        "item" : "100",
+        "count" : "1722"
+      }, {
+        "item" : "20",
+        "count" : "1654"
+      }, {
+        "item" : "25",
+        "count" : "1626"
+      }, {
+        "item" : "10",
+        "count" : "1623"
+      }, {
+        "item" : "40",
+        "count" : "1596"
+      }, {
+        "item" : "11",
+        "count" : "1450"
+      }, {
+        "item" : "200",
+        "count" : "1414"
+      }, {
+        "item" : "120",
+        "count" : "1400"
+      }, {
+        "item" : "30",
+        "count" : "1388"
+      }, {
+        "item" : "101",
+        "count" : "1369"
+      }, {
+        "item" : "21",
+        "count" : "1346"
+      }, {
+        "item" : "16",
+        "count" : "1337"
+      }, {
+        "item" : "55",
+        "count" : "1333"
+      }, {
+        "item" : "35",
+        "count" : "1295"
+      }, {
+        "item" : "60",
+        "count" : "1291"
+      } ],
+      "smallest" : "=",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140131,
+    "name" : "Street",
+    "dataTypeName" : "text",
+    "description" : "Street name of the Planting Space address",
+    "fieldName" : "streetname",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456848,
+    "width" : 220,
+    "cachedContents" : {
+      "non_null" : "911431",
+      "largest" : "ZWICKY AVENUE",
+      "null" : "219511",
+      "top" : [ {
+        "item" : "BROADWAY",
+        "count" : "3772"
+      }, {
+        "item" : "OCEAN PARKWAY",
+        "count" : "2753"
+      }, {
+        "item" : "5 AVENUE",
+        "count" : "2678"
+      }, {
+        "item" : "3 AVENUE",
+        "count" : "2602"
+      }, {
+        "item" : "LINDEN BOULEVARD",
+        "count" : "2060"
+      }, {
+        "item" : "PARK AVENUE",
+        "count" : "1962"
+      }, {
+        "item" : "BEDFORD AVENUE",
+        "count" : "1931"
+      }, {
+        "item" : "GRAND CONCOURSE",
+        "count" : "1912"
+      }, {
+        "item" : "FRANCIS LEWIS BOULEVARD",
+        "count" : "1654"
+      }, {
+        "item" : "QUEENS BOULEVARD",
+        "count" : "1519"
+      }, {
+        "item" : "HYLAN BOULEVARD",
+        "count" : "1509"
+      }, {
+        "item" : "RIVERSIDE DRIVE",
+        "count" : "1483"
+      }, {
+        "item" : "79 STREET",
+        "count" : "1446"
+      }, {
+        "item" : "78 STREET",
+        "count" : "1418"
+      }, {
+        "item" : "80 STREET",
+        "count" : "1411"
+      }, {
+        "item" : "2 AVENUE",
+        "count" : "1382"
+      }, {
+        "item" : "RICHMOND AVENUE",
+        "count" : "1378"
+      }, {
+        "item" : "EASTERN PARKWAY",
+        "count" : "1311"
+      }, {
+        "item" : "1 AVENUE",
+        "count" : "1304"
+      }, {
+        "item" : "81 STREET",
+        "count" : "1298"
+      } ],
+      "smallest" : "/",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140132,
+    "name" : "PSSite",
+    "dataTypeName" : "text",
+    "description" : "Indicates if planting space is in a park or on the street",
+    "fieldName" : "pssite",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456849,
+    "width" : 172,
+    "cachedContents" : {
+      "non_null" : "1128932",
+      "largest" : "Street",
+      "null" : "2010",
+      "top" : [ {
+        "item" : "Street",
+        "count" : "914806"
+      }, {
+        "item" : "Park",
+        "count" : "214126"
+      } ],
+      "smallest" : "Park",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140133,
+    "name" : "PlantingSpaceOnStreet",
+    "dataTypeName" : "text",
+    "description" : "Street that Planting Space is on, may not be the same as address if property is a corner lot",
+    "fieldName" : "plantingspaceonstreet",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456850,
+    "width" : 352,
+    "cachedContents" : {
+      "non_null" : "325202",
+      "largest" : "ZWICKY AVENUE",
+      "null" : "805740",
+      "top" : [ {
+        "item" : "1F",
+        "count" : "30373"
+      }, {
+        "item" : "1f",
+        "count" : "10238"
+      }, {
+        "item" : "2F",
+        "count" : "8094"
+      }, {
+        "item" : "1S",
+        "count" : "3873"
+      }, {
+        "item" : "3F",
+        "count" : "2772"
+      }, {
+        "item" : "2S",
+        "count" : "2669"
+      }, {
+        "item" : "1X",
+        "count" : "2481"
+      }, {
+        "item" : "2f",
+        "count" : "2373"
+      }, {
+        "item" : "3S",
+        "count" : "1561"
+      }, {
+        "item" : "[MAP]",
+        "count" : "1497"
+      }, {
+        "item" : "4F",
+        "count" : "1234"
+      }, {
+        "item" : "2X",
+        "count" : "860"
+      }, {
+        "item" : "1x",
+        "count" : "842"
+      }, {
+        "item" : "MEDIAN",
+        "count" : "841"
+      }, {
+        "item" : "1A",
+        "count" : "798"
+      }, {
+        "item" : "4S",
+        "count" : "773"
+      }, {
+        "item" : "BROADWAY",
+        "count" : "750"
+      }, {
+        "item" : "3f",
+        "count" : "650"
+      }, {
+        "item" : "ASTORIA PARK",
+        "count" : "610"
+      }, {
+        "item" : "5F",
+        "count" : "562"
+      } ],
+      "smallest" : "/",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140134,
+    "name" : "Width",
+    "dataTypeName" : "text",
+    "description" : "Width of planting space",
+    "fieldName" : "width",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456851,
+    "width" : 160,
+    "cachedContents" : {
+      "non_null" : "2504",
+      "largest" : "99.0",
+      "null" : "1128438",
+      "top" : [ {
+        "item" : "60.0",
+        "count" : "326"
+      }, {
+        "item" : "72.0",
+        "count" : "202"
+      }, {
+        "item" : "5.0",
+        "count" : "202"
+      }, {
+        "item" : "48.0",
+        "count" : "163"
+      }, {
+        "item" : "6.0",
+        "count" : "148"
+      }, {
+        "item" : "25.0",
+        "count" : "134"
+      }, {
+        "item" : "10.0",
+        "count" : "109"
+      }, {
+        "item" : "3.0",
+        "count" : "93"
+      }, {
+        "item" : "12.0",
+        "count" : "64"
+      }, {
+        "item" : "4.0",
+        "count" : "62"
+      }, {
+        "item" : "8.0",
+        "count" : "55"
+      }, {
+        "item" : "36.0",
+        "count" : "43"
+      }, {
+        "item" : "20.0",
+        "count" : "43"
+      }, {
+        "item" : "18.0",
+        "count" : "40"
+      }, {
+        "item" : "2.0",
+        "count" : "40"
+      }, {
+        "item" : "16.0",
+        "count" : "39"
+      }, {
+        "item" : "14.0",
+        "count" : "39"
+      }, {
+        "item" : "54.0",
+        "count" : "34"
+      }, {
+        "item" : "30.0",
+        "count" : "34"
+      }, {
+        "item" : "24.0",
+        "count" : "26"
+      } ],
+      "smallest" : "0.0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140135,
+    "name" : "Length",
+    "dataTypeName" : "text",
+    "description" : "Length of planting space",
+    "fieldName" : "length",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456852,
+    "width" : 172,
+    "cachedContents" : {
+      "non_null" : "1586",
+      "largest" : "99.0",
+      "null" : "1129356",
+      "top" : [ {
+        "item" : "120.0",
+        "count" : "276"
+      }, {
+        "item" : "72.0",
+        "count" : "275"
+      }, {
+        "item" : "96.0",
+        "count" : "159"
+      }, {
+        "item" : "6.0",
+        "count" : "117"
+      }, {
+        "item" : "5.0",
+        "count" : "114"
+      }, {
+        "item" : "25.0",
+        "count" : "101"
+      }, {
+        "item" : "60.0",
+        "count" : "64"
+      }, {
+        "item" : "10.0",
+        "count" : "50"
+      }, {
+        "item" : "20.0",
+        "count" : "28"
+      }, {
+        "item" : "15.0",
+        "count" : "27"
+      }, {
+        "item" : "84.0",
+        "count" : "22"
+      }, {
+        "item" : "90.0",
+        "count" : "22"
+      }, {
+        "item" : "121.0",
+        "count" : "21"
+      }, {
+        "item" : "4.0",
+        "count" : "20"
+      }, {
+        "item" : "30.0",
+        "count" : "14"
+      }, {
+        "item" : "122.0",
+        "count" : "12"
+      }, {
+        "item" : "40.0",
+        "count" : "12"
+      }, {
+        "item" : "8.0",
+        "count" : "12"
+      }, {
+        "item" : "144.0",
+        "count" : "9"
+      }, {
+        "item" : "3.0",
+        "count" : "9"
+      } ],
+      "smallest" : "0.0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140136,
+    "name" : "ParkName",
+    "dataTypeName" : "text",
+    "description" : "Name of park planting space is in",
+    "fieldName" : "parkname",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456853,
+    "width" : 196,
+    "cachedContents" : {
+      "non_null" : "220946",
+      "largest" : "Zion Triangle",
+      "null" : "909996",
+      "top" : [ {
+        "item" : "PROSPECT PARK WEST",
+        "count" : "12273"
+      }, {
+        "item" : "Flushing Meadows Corona Park",
+        "count" : "9972"
+      }, {
+        "item" : "Riverside Park",
+        "count" : "5796"
+      }, {
+        "item" : "Pelham Bay Park",
+        "count" : "5536"
+      }, {
+        "item" : "Van Cortlandt Park",
+        "count" : "4422"
+      }, {
+        "item" : "Crotona Park",
+        "count" : "3079"
+      }, {
+        "item" : "Bronx Park",
+        "count" : "2677"
+      }, {
+        "item" : "Pelham Parkway",
+        "count" : "2674"
+      }, {
+        "item" : "Mosholu Parkway",
+        "count" : "2670"
+      }, {
+        "item" : "Belt Parkway/Shore Parkway",
+        "count" : "2628"
+      }, {
+        "item" : "Forest Park",
+        "count" : "2420"
+      }, {
+        "item" : "Baisley Pond Park",
+        "count" : "2307"
+      }, {
+        "item" : "Wards Island Park",
+        "count" : "2261"
+      }, {
+        "item" : "Alley Pond Park",
+        "count" : "2237"
+      }, {
+        "item" : "Franklin D. Roosevelt Boardwalk and Beach",
+        "count" : "2192"
+      }, {
+        "item" : "Bronx River Parkway",
+        "count" : "2136"
+      }, {
+        "item" : "Randall's Island Park",
+        "count" : "2122"
+      }, {
+        "item" : "Hutchinson River Parkway",
+        "count" : "2073"
+      }, {
+        "item" : "Clove Lakes Park",
+        "count" : "1888"
+      }, {
+        "item" : "Hart Island",
+        "count" : "1876"
+      } ],
+      "smallest" : "100% Playground",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140137,
+    "name" : "ParkZone",
+    "dataTypeName" : "text",
+    "description" : "Name of park planting space is in",
+    "fieldName" : "parkzone",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456854,
+    "width" : 196,
+    "cachedContents" : {
+      "non_null" : "65556",
+      "largest" : "zoo",
+      "null" : "1065386",
+      "top" : [ {
+        "item" : "X003-ZN01",
+        "count" : "997"
+      }, {
+        "item" : "X003-ZN02",
+        "count" : "934"
+      }, {
+        "item" : "R065-ZN08",
+        "count" : "785"
+      }, {
+        "item" : "R065-ZN11",
+        "count" : "652"
+      }, {
+        "item" : "R031-ZN02",
+        "count" : "618"
+      }, {
+        "item" : "B166",
+        "count" : "544"
+      }, {
+        "item" : "B082-ZN04",
+        "count" : "543"
+      }, {
+        "item" : "X010-ZN05",
+        "count" : "493"
+      }, {
+        "item" : "Q004-ZN01",
+        "count" : "487"
+      }, {
+        "item" : "X010-ZN09",
+        "count" : "477"
+      }, {
+        "item" : "X092-ZN12",
+        "count" : "473"
+      }, {
+        "item" : "X002-ZN04",
+        "count" : "471"
+      }, {
+        "item" : "Q004-ZN02",
+        "count" : "460"
+      }, {
+        "item" : "R046-ZN05",
+        "count" : "446"
+      }, {
+        "item" : "X002-ZN01",
+        "count" : "446"
+      }, {
+        "item" : "X003-ZN03",
+        "count" : "439"
+      }, {
+        "item" : "Q005-ZN03",
+        "count" : "430"
+      }, {
+        "item" : "Q005-ZN05",
+        "count" : "416"
+      }, {
+        "item" : "Q005-ZN04",
+        "count" : "412"
+      }, {
+        "item" : "R046-ZN04",
+        "count" : "404"
+      } ],
+      "smallest" : "2",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140138,
+    "name" : "CrossStreet1",
+    "dataTypeName" : "text",
+    "description" : "First cross street",
+    "fieldName" : "crossstreet1",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456855,
+    "width" : 244,
+    "cachedContents" : {
+      "non_null" : "927729",
+      "largest" : "ZWICKY AVENUE",
+      "null" : "203213",
+      "top" : [ {
+        "item" : "BEND",
+        "count" : "16457"
+      }, {
+        "item" : "DEAD END",
+        "count" : "10029"
+      }, {
+        "item" : "BROADWAY",
+        "count" : "5237"
+      }, {
+        "item" : "3 AVENUE",
+        "count" : "3811"
+      }, {
+        "item" : "7 AVENUE",
+        "count" : "3725"
+      }, {
+        "item" : "8 AVENUE",
+        "count" : "3247"
+      }, {
+        "item" : "1 AVENUE",
+        "count" : "3006"
+      }, {
+        "item" : "5 AVENUE",
+        "count" : "2957"
+      }, {
+        "item" : "2 AVENUE",
+        "count" : "2915"
+      }, {
+        "item" : "HYLAN BOULEVARD",
+        "count" : "2572"
+      }, {
+        "item" : "6 AVENUE",
+        "count" : "2496"
+      }, {
+        "item" : "BEDFORD AVENUE",
+        "count" : "2489"
+      }, {
+        "item" : "4 AVENUE",
+        "count" : "2461"
+      }, {
+        "item" : "LINDEN BOULEVARD",
+        "count" : "2442"
+      }, {
+        "item" : "AMSTERDAM AVENUE",
+        "count" : "2330"
+      }, {
+        "item" : "35 AVENUE",
+        "count" : "2284"
+      }, {
+        "item" : "9 AVENUE",
+        "count" : "2189"
+      }, {
+        "item" : "10 AVENUE",
+        "count" : "2141"
+      }, {
+        "item" : "34 AVENUE",
+        "count" : "2091"
+      }, {
+        "item" : "11 AVENUE",
+        "count" : "2085"
+      } ],
+      "smallest" : "0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140139,
+    "name" : "CrossStreet2",
+    "dataTypeName" : "text",
+    "description" : "Second cross street",
+    "fieldName" : "crossstreet2",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456856,
+    "width" : 244,
+    "cachedContents" : {
+      "non_null" : "926762",
+      "largest" : "ZWICKY AVENUE",
+      "null" : "204180",
+      "top" : [ {
+        "item" : "BEND",
+        "count" : "16788"
+      }, {
+        "item" : "DEAD END",
+        "count" : "7500"
+      }, {
+        "item" : "5 AVENUE",
+        "count" : "5438"
+      }, {
+        "item" : "3 AVENUE",
+        "count" : "5357"
+      }, {
+        "item" : "BROADWAY",
+        "count" : "4394"
+      }, {
+        "item" : "7 AVENUE",
+        "count" : "3651"
+      }, {
+        "item" : "2 AVENUE",
+        "count" : "3478"
+      }, {
+        "item" : "8 AVENUE",
+        "count" : "3323"
+      }, {
+        "item" : "4 AVENUE",
+        "count" : "2996"
+      }, {
+        "item" : "PARK AVENUE",
+        "count" : "2569"
+      }, {
+        "item" : "AMSTERDAM AVENUE",
+        "count" : "2475"
+      }, {
+        "item" : "BEDFORD AVENUE",
+        "count" : "2425"
+      }, {
+        "item" : "LINDEN BOULEVARD",
+        "count" : "2400"
+      }, {
+        "item" : "HYLAN BOULEVARD",
+        "count" : "2349"
+      }, {
+        "item" : "89 AVENUE",
+        "count" : "2340"
+      }, {
+        "item" : "9 AVENUE",
+        "count" : "2177"
+      }, {
+        "item" : "35 AVENUE",
+        "count" : "2172"
+      }, {
+        "item" : "1 AVENUE",
+        "count" : "2138"
+      }, {
+        "item" : "6 AVENUE",
+        "count" : "2137"
+      }, {
+        "item" : "HILLSIDE AVENUE",
+        "count" : "2100"
+      } ],
+      "smallest" : "100 AV",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140140,
+    "name" : "CommunityBoard",
+    "dataTypeName" : "number",
+    "description" : "New York City community board",
+    "fieldName" : "communityboard",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44456857,
+    "width" : 268,
+    "cachedContents" : {
+      "non_null" : "1130438",
+      "largest" : "595.0",
+      "null" : "504",
+      "top" : [ {
+        "item" : "503.0",
+        "count" : "73281"
+      }, {
+        "item" : "413.0",
+        "count" : "52615"
+      }, {
+        "item" : "407.0",
+        "count" : "47351"
+      }, {
+        "item" : "412.0",
+        "count" : "44310"
+      }, {
+        "item" : "501.0",
+        "count" : "42368"
+      }, {
+        "item" : "411.0",
+        "count" : "40908"
+      }, {
+        "item" : "502.0",
+        "count" : "40433"
+      }, {
+        "item" : "318.0",
+        "count" : "28791"
+      }, {
+        "item" : "408.0",
+        "count" : "28741"
+      }, {
+        "item" : "405.0",
+        "count" : "25974"
+      }, {
+        "item" : "305.0",
+        "count" : "23555"
+      }, {
+        "item" : "410.0",
+        "count" : "23278"
+      }, {
+        "item" : "301.0",
+        "count" : "21427"
+      }, {
+        "item" : "210.0",
+        "count" : "21051"
+      }, {
+        "item" : "401.0",
+        "count" : "20905"
+      }, {
+        "item" : "315.0",
+        "count" : "20407"
+      }, {
+        "item" : "414.0",
+        "count" : "19692"
+      }, {
+        "item" : "212.0",
+        "count" : "19548"
+      }, {
+        "item" : "310.0",
+        "count" : "18927"
+      }, {
+        "item" : "209.0",
+        "count" : "17503"
+      } ],
+      "smallest" : "0.0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 649140141,
+    "name" : "SanitationZone",
+    "dataTypeName" : "text",
+    "description" : "DSNY sanitation zone",
+    "fieldName" : "sanitationzone",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456858,
+    "width" : 268,
+    "cachedContents" : {
+      "non_null" : "1095060",
+      "largest" : "SI",
+      "null" : "35882",
+      "top" : [ {
+        "item" : "QE",
+        "count" : "19111"
+      }, {
+        "item" : "BKS",
+        "count" : "10320"
+      }, {
+        "item" : "2031A",
+        "count" : "6226"
+      }, {
+        "item" : "5012D",
+        "count" : "6176"
+      }, {
+        "item" : "5011C",
+        "count" : "5391"
+      }, {
+        "item" : "4131C",
+        "count" : "5210"
+      }, {
+        "item" : "4142E",
+        "count" : "5026"
+      }, {
+        "item" : "2021A",
+        "count" : "4885"
+      }, {
+        "item" : "5024E",
+        "count" : "4853"
+      }, {
+        "item" : "2062A",
+        "count" : "4824"
+      }, {
+        "item" : "QW",
+        "count" : "4665"
+      }, {
+        "item" : "4126C",
+        "count" : "4642"
+      }, {
+        "item" : "5034D",
+        "count" : "4596"
+      }, {
+        "item" : "5037E",
+        "count" : "4532"
+      }, {
+        "item" : "2031B",
+        "count" : "4500"
+      }, {
+        "item" : "5024C",
+        "count" : "4440"
+      }, {
+        "item" : "5013E",
+        "count" : "4429"
+      }, {
+        "item" : "5036C",
+        "count" : "4294"
+      }, {
+        "item" : "5022E",
+        "count" : "4287"
+      }, {
+        "item" : "2091B",
+        "count" : "4231"
+      } ],
+      "smallest" : "1011A",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140142,
+    "name" : "Postcode",
+    "dataTypeName" : "text",
+    "description" : "Zipcode",
+    "fieldName" : "zipcode",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456859,
+    "width" : 184,
+    "cachedContents" : {
+      "non_null" : "1055840",
+      "largest" : "12345.0",
+      "null" : "75102",
+      "top" : [ {
+        "item" : "10312.0",
+        "count" : "29376"
+      }, {
+        "item" : "10314.0",
+        "count" : "23920"
+      }, {
+        "item" : "11215.0",
+        "count" : "19953"
+      }, {
+        "item" : "10306.0",
+        "count" : "19010"
+      }, {
+        "item" : "10309.0",
+        "count" : "16932"
+      }, {
+        "item" : "11234.0",
+        "count" : "15124"
+      }, {
+        "item" : "11385.0",
+        "count" : "14914"
+      }, {
+        "item" : "11368.0",
+        "count" : "13709"
+      }, {
+        "item" : "11434.0",
+        "count" : "13509"
+      }, {
+        "item" : "11357.0",
+        "count" : "12377"
+      }, {
+        "item" : "10305.0",
+        "count" : "12337"
+      }, {
+        "item" : "10301.0",
+        "count" : "10901"
+      }, {
+        "item" : "11208.0",
+        "count" : "10826"
+      }, {
+        "item" : "10469.0",
+        "count" : "10806"
+      }, {
+        "item" : "11364.0",
+        "count" : "10734"
+      }, {
+        "item" : "11236.0",
+        "count" : "10653"
+      }, {
+        "item" : "10467.0",
+        "count" : "10517"
+      }, {
+        "item" : "11207.0",
+        "count" : "10427"
+      }, {
+        "item" : "11365.0",
+        "count" : "10392"
+      }, {
+        "item" : "10473.0",
+        "count" : "10198"
+      } ],
+      "smallest" : "10001.0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140143,
+    "name" : "Council District",
+    "dataTypeName" : "number",
+    "description" : "New York City council district",
+    "fieldName" : "citycouncil",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44456860,
+    "width" : 232,
+    "cachedContents" : {
+      "non_null" : "1057026",
+      "largest" : "51.0",
+      "null" : "73916",
+      "top" : [ {
+        "item" : "51.0",
+        "count" : "68014"
+      }, {
+        "item" : "50.0",
+        "count" : "50654"
+      }, {
+        "item" : "19.0",
+        "count" : "47815"
+      }, {
+        "item" : "23.0",
+        "count" : "42453"
+      }, {
+        "item" : "27.0",
+        "count" : "34540"
+      }, {
+        "item" : "49.0",
+        "count" : "33606"
+      }, {
+        "item" : "31.0",
+        "count" : "32819"
+      }, {
+        "item" : "13.0",
+        "count" : "32075"
+      }, {
+        "item" : "39.0",
+        "count" : "30206"
+      }, {
+        "item" : "32.0",
+        "count" : "27899"
+      }, {
+        "item" : "24.0",
+        "count" : "25617"
+      }, {
+        "item" : "30.0",
+        "count" : "25616"
+      }, {
+        "item" : "28.0",
+        "count" : "24766"
+      }, {
+        "item" : "46.0",
+        "count" : "24574"
+      }, {
+        "item" : "11.0",
+        "count" : "23280"
+      }, {
+        "item" : "43.0",
+        "count" : "22863"
+      }, {
+        "item" : "33.0",
+        "count" : "20786"
+      }, {
+        "item" : "20.0",
+        "count" : "20314"
+      }, {
+        "item" : "29.0",
+        "count" : "20139"
+      }, {
+        "item" : "48.0",
+        "count" : "18379"
+      } ],
+      "smallest" : "0.0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 649140144,
+    "name" : "StateSenate",
+    "dataTypeName" : "number",
+    "description" : "New York State senate district",
+    "fieldName" : "statesenate",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44456861,
+    "width" : 232,
+    "cachedContents" : {
+      "non_null" : "1057026",
+      "largest" : "59.0",
+      "null" : "73916",
+      "top" : [ {
+        "item" : "24.0",
+        "count" : "124299"
+      }, {
+        "item" : "11.0",
+        "count" : "92261"
+      }, {
+        "item" : "15.0",
+        "count" : "61441"
+      }, {
+        "item" : "14.0",
+        "count" : "58482"
+      }, {
+        "item" : "34.0",
+        "count" : "56795"
+      }, {
+        "item" : "10.0",
+        "count" : "52397"
+      }, {
+        "item" : "23.0",
+        "count" : "43000"
+      }, {
+        "item" : "21.0",
+        "count" : "42401"
+      }, {
+        "item" : "22.0",
+        "count" : "40491"
+      }, {
+        "item" : "19.0",
+        "count" : "39865"
+      }, {
+        "item" : "16.0",
+        "count" : "36358"
+      }, {
+        "item" : "25.0",
+        "count" : "34249"
+      }, {
+        "item" : "12.0",
+        "count" : "33621"
+      }, {
+        "item" : "13.0",
+        "count" : "31632"
+      }, {
+        "item" : "17.0",
+        "count" : "31328"
+      }, {
+        "item" : "18.0",
+        "count" : "29321"
+      }, {
+        "item" : "26.0",
+        "count" : "28281"
+      }, {
+        "item" : "29.0",
+        "count" : "27739"
+      }, {
+        "item" : "32.0",
+        "count" : "26476"
+      }, {
+        "item" : "31.0",
+        "count" : "26397"
+      } ],
+      "smallest" : "0.0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 649140145,
+    "name" : "StateAssembly",
+    "dataTypeName" : "number",
+    "description" : "New York State assembly\ndistrict",
+    "fieldName" : "stateassembly",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44456862,
+    "width" : 256,
+    "cachedContents" : {
+      "non_null" : "1057026",
+      "largest" : "87.0",
+      "null" : "73916",
+      "top" : [ {
+        "item" : "62.0",
+        "count" : "61276"
+      }, {
+        "item" : "26.0",
+        "count" : "37361"
+      }, {
+        "item" : "64.0",
+        "count" : "36608"
+      }, {
+        "item" : "63.0",
+        "count" : "33894"
+      }, {
+        "item" : "25.0",
+        "count" : "30534"
+      }, {
+        "item" : "33.0",
+        "count" : "30411"
+      }, {
+        "item" : "27.0",
+        "count" : "28331"
+      }, {
+        "item" : "29.0",
+        "count" : "26721"
+      }, {
+        "item" : "82.0",
+        "count" : "25888"
+      }, {
+        "item" : "24.0",
+        "count" : "25768"
+      }, {
+        "item" : "61.0",
+        "count" : "25660"
+      }, {
+        "item" : "44.0",
+        "count" : "24864"
+      }, {
+        "item" : "23.0",
+        "count" : "24619"
+      }, {
+        "item" : "31.0",
+        "count" : "23014"
+      }, {
+        "item" : "32.0",
+        "count" : "19975"
+      }, {
+        "item" : "59.0",
+        "count" : "19595"
+      }, {
+        "item" : "81.0",
+        "count" : "19460"
+      }, {
+        "item" : "28.0",
+        "count" : "18210"
+      }, {
+        "item" : "37.0",
+        "count" : "16779"
+      }, {
+        "item" : "52.0",
+        "count" : "16767"
+      } ],
+      "smallest" : "0.0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 649140146,
+    "name" : "Congressional",
+    "dataTypeName" : "number",
+    "description" : "U.S. congressional district",
+    "fieldName" : "congressional",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44456863,
+    "width" : 256,
+    "cachedContents" : {
+      "non_null" : "1057026",
+      "largest" : "17.0",
+      "null" : "73916",
+      "top" : [ {
+        "item" : "11.0",
+        "count" : "182416"
+      }, {
+        "item" : "5.0",
+        "count" : "120891"
+      }, {
+        "item" : "6.0",
+        "count" : "117057"
+      }, {
+        "item" : "14.0",
+        "count" : "91055"
+      }, {
+        "item" : "8.0",
+        "count" : "86836"
+      }, {
+        "item" : "9.0",
+        "count" : "83868"
+      }, {
+        "item" : "7.0",
+        "count" : "68742"
+      }, {
+        "item" : "15.0",
+        "count" : "65442"
+      }, {
+        "item" : "10.0",
+        "count" : "59223"
+      }, {
+        "item" : "13.0",
+        "count" : "57265"
+      }, {
+        "item" : "12.0",
+        "count" : "54688"
+      }, {
+        "item" : "3.0",
+        "count" : "39692"
+      }, {
+        "item" : "16.0",
+        "count" : "29571"
+      }, {
+        "item" : "17.0",
+        "count" : "261"
+      }, {
+        "item" : "0.0",
+        "count" : "19"
+      } ],
+      "smallest" : "0.0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 649140147,
+    "name" : "PhysicalID",
+    "dataTypeName" : "text",
+    "description" : "PhysicalID of CSCL line\nsegment that the planting\nspace address is associated\nwith",
+    "fieldName" : "physicalid",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456864,
+    "width" : 220,
+    "cachedContents" : {
+      "non_null" : "801401",
+      "largest" : "99995",
+      "null" : "329541",
+      "top" : [ {
+        "item" : "0038824",
+        "count" : "275"
+      }, {
+        "item" : "0078970",
+        "count" : "195"
+      }, {
+        "item" : "0086291",
+        "count" : "182"
+      }, {
+        "item" : "0038820",
+        "count" : "163"
+      }, {
+        "item" : "0038821",
+        "count" : "159"
+      }, {
+        "item" : "0038823",
+        "count" : "147"
+      }, {
+        "item" : "0038822",
+        "count" : "144"
+      }, {
+        "item" : "0038819",
+        "count" : "143"
+      }, {
+        "item" : "0011392",
+        "count" : "141"
+      }, {
+        "item" : "0038816",
+        "count" : "130"
+      }, {
+        "item" : "0038815",
+        "count" : "128"
+      }, {
+        "item" : "0038836",
+        "count" : "125"
+      }, {
+        "item" : "91821",
+        "count" : "123"
+      }, {
+        "item" : "0048555",
+        "count" : "121"
+      }, {
+        "item" : "0048633",
+        "count" : "120"
+      }, {
+        "item" : "0047291",
+        "count" : "119"
+      }, {
+        "item" : "0048548",
+        "count" : "118"
+      }, {
+        "item" : "0048551",
+        "count" : "118"
+      }, {
+        "item" : "0038841",
+        "count" : "117"
+      }, {
+        "item" : "10189",
+        "count" : "116"
+      } ],
+      "smallest" : "0000003",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140148,
+    "name" : "PSStatus",
+    "dataTypeName" : "text",
+    "description" : "Indicates if planting space is\npopulated, empty, or retired",
+    "fieldName" : "psstatus",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456866,
+    "width" : 196,
+    "cachedContents" : {
+      "non_null" : "1130942",
+      "largest" : "Retired - DNP",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Populated",
+        "count" : "966852"
+      }, {
+        "item" : "Empty",
+        "count" : "156197"
+      }, {
+        "item" : "Retired",
+        "count" : "3372"
+      }, {
+        "item" : "Retired - DNP",
+        "count" : "2481"
+      }, {
+        "item" : "Empty - DNP",
+        "count" : "2040"
+      } ],
+      "smallest" : "Empty",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140149,
+    "name" : "Geometry",
+    "dataTypeName" : "text",
+    "description" : "Geometry for planting space in well known text\n",
+    "fieldName" : "geometry",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 58543056,
+    "width" : 100,
+    "cachedContents" : {
+      "non_null" : "1130942",
+      "largest" : "POINT(-77.51985543422718 40.11248820463579)",
+      "null" : "0",
+      "top" : [ {
+        "item" : "POINT(-77.5198539608845 40.11248926159198)",
+        "count" : "448"
+      }, {
+        "item" : "POINT(-77.51985534110042 40.11248826758013)",
+        "count" : "141"
+      }, {
+        "item" : "POINT(-77.51985513305327 40.11248839488328)",
+        "count" : "126"
+      }, {
+        "item" : "POINT(-77.51985393637952 40.112489231861694)",
+        "count" : "119"
+      }, {
+        "item" : "POINT(-77.51985433180025 40.11248890699778)",
+        "count" : "106"
+      }, {
+        "item" : "POINT(-77.51985411254125 40.11248862298825)",
+        "count" : "102"
+      }, {
+        "item" : "POINT(-77.51985442932366 40.11248863113418)",
+        "count" : "101"
+      }, {
+        "item" : "POINT(-77.51985363861967 40.11248888055807)",
+        "count" : "98"
+      }, {
+        "item" : "POINT(-77.51985377898475 40.112488720591244)",
+        "count" : "95"
+      }, {
+        "item" : "POINT(-77.51985455869722 40.11248868762236)",
+        "count" : "86"
+      }, {
+        "item" : "POINT(-77.51985397658335 40.11248923438412)",
+        "count" : "85"
+      }, {
+        "item" : "POINT(-77.51985452913237 40.112488430823504)",
+        "count" : "82"
+      }, {
+        "item" : "POINT(-77.51985362385608 40.11248887786566)",
+        "count" : "79"
+      }, {
+        "item" : "POINT(-77.51985412065034 40.112489296665515)",
+        "count" : "79"
+      }, {
+        "item" : "POINT(-77.51985456201857 40.112488694134726)",
+        "count" : "76"
+      }, {
+        "item" : "POINT(-77.51985363269749 40.11248888026836)",
+        "count" : "74"
+      }, {
+        "item" : "POINT(-77.51985412725898 40.1124886515208)",
+        "count" : "73"
+      }, {
+        "item" : "POINT(-77.51985489696791 40.11248844199479)",
+        "count" : "73"
+      }, {
+        "item" : "POINT(-77.51985393722893 40.112489116484205)",
+        "count" : "65"
+      }, {
+        "item" : "POINT(-77.51985409949998 40.11248911078016)",
+        "count" : "64"
+      } ],
+      "smallest" : "POINT(-73.69808293842301 40.735934418453176)",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : { }
+  }, {
+    "id" : 649140150,
+    "name" : "GlobalID",
+    "dataTypeName" : "text",
+    "description" : "Unique identifier for each\ninspection",
+    "fieldName" : "globalid",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456874,
+    "width" : 196,
+    "cachedContents" : {
+      "non_null" : "1130942",
+      "largest" : "FFFFFA05-23DE-4D07-B78D-CCEDD7A21357",
+      "null" : "0",
+      "top" : [ {
+        "item" : "4EA72B52-AF90-4436-8264-E103414CEFFF",
+        "count" : "2"
+      }, {
+        "item" : "3CF6827A-D853-48F7-99CC-AB6F4C06BC2D",
+        "count" : "2"
+      }, {
+        "item" : "71A03BFB-163C-451B-AC3F-D23A0944E65B",
+        "count" : "2"
+      }, {
+        "item" : "B9DD59AA-A977-45F3-B359-A75E4A3584A4",
+        "count" : "2"
+      }, {
+        "item" : "0452905B-6948-4CA8-88CA-AF58EEB6CB72",
+        "count" : "2"
+      }, {
+        "item" : "17A554D5-CE6E-45C9-A88B-B8F716B1DD6C",
+        "count" : "2"
+      }, {
+        "item" : "D73772E7-86D4-470D-8BE0-F429F5C62F22",
+        "count" : "1"
+      }, {
+        "item" : "6127EEF8-C343-4418-80DD-E04703EFDF35",
+        "count" : "1"
+      }, {
+        "item" : "4491EAC7-8EB9-4597-9E25-FCD4047CD787",
+        "count" : "1"
+      }, {
+        "item" : "89B5A538-0ADC-4A56-A293-BAB79BAF8451",
+        "count" : "1"
+      }, {
+        "item" : "BD08F27D-F20C-49AB-9C48-042A7E4B11C0",
+        "count" : "1"
+      }, {
+        "item" : "79534BAD-ADBE-4273-999A-3DC7192F2586",
+        "count" : "1"
+      }, {
+        "item" : "40AD0EF6-96BE-41FD-BEFF-05FF28CD3B81",
+        "count" : "1"
+      }, {
+        "item" : "52A7A3CD-F711-4C09-8865-0591B750D558",
+        "count" : "1"
+      }, {
+        "item" : "8465E51B-0A5F-414E-9949-7FA10B4805A5",
+        "count" : "1"
+      }, {
+        "item" : "44689C4B-0B14-4830-A277-A33EDB614EE0",
+        "count" : "1"
+      }, {
+        "item" : "6FCE8DC5-4B1D-4EF4-B929-478B48ABDC09",
+        "count" : "1"
+      }, {
+        "item" : "B08C13B2-9E1D-4C8E-BF50-4EC15DC66C07",
+        "count" : "1"
+      }, {
+        "item" : "441A86BC-BF91-43DA-91C1-EEB6F7BE8BFE",
+        "count" : "1"
+      }, {
+        "item" : "3C275B59-49F1-43AF-92B2-27667FD6E76E",
+        "count" : "1"
+      } ],
+      "smallest" : "00002684-11DD-498A-8F11-207CDC30A5C9",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140170,
+    "name" : "CreatedDate",
+    "dataTypeName" : "calendar_date",
+    "description" : "Date of record creation",
+    "fieldName" : "createddate",
+    "position" : 24,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 173003431,
+    "width" : 232,
+    "cachedContents" : {
+      "non_null" : "1130935",
+      "largest" : "2026-10-19T21:55:00.000",
+      "null" : "7",
+      "top" : [ {
+        "item" : "2016-11-02T16:56:04.000",
+        "count" : "77489"
+      }, {
+        "item" : "2018-11-07T11:11:11.000",
+        "count" : "24794"
+      }, {
+        "item" : "2018-04-11T11:11:11.000",
+        "count" : "18628"
+      }, {
+        "item" : "2017-11-15T11:11:11.000",
+        "count" : "16758"
+      }, {
+        "item" : "2018-08-01T11:11:11.000",
+        "count" : "16133"
+      }, {
+        "item" : "2018-06-01T11:11:11.000",
+        "count" : "12348"
+      }, {
+        "item" : "2017-10-12T11:11:11.000",
+        "count" : "11802"
+      }, {
+        "item" : "2016-11-02T16:56:00.000",
+        "count" : "7570"
+      }, {
+        "item" : "2017-08-17T11:11:11.000",
+        "count" : "6142"
+      }, {
+        "item" : "2019-01-24T11:11:11.000",
+        "count" : "4835"
+      }, {
+        "item" : "2017-07-06T11:11:11.000",
+        "count" : "4101"
+      }, {
+        "item" : "2018-05-02T11:11:11.000",
+        "count" : "3964"
+      }, {
+        "item" : "2017-12-20T11:11:11.000",
+        "count" : "3302"
+      }, {
+        "item" : "2017-04-20T11:11:11.000",
+        "count" : "2932"
+      }, {
+        "item" : "2024-12-17T20:37:22.000",
+        "count" : "1876"
+      }, {
+        "item" : "2017-05-18T11:11:11.000",
+        "count" : "1623"
+      }, {
+        "item" : "2015-07-23T16:16:31.000",
+        "count" : "1097"
+      }, {
+        "item" : "2017-07-06T11:11:00.000",
+        "count" : "1042"
+      }, {
+        "item" : "2017-10-12T11:11:00.000",
+        "count" : "816"
+      }, {
+        "item" : "2024-04-16T19:34:56.000",
+        "count" : "739"
+      } ],
+      "smallest" : "2015-02-28T05:00:00.000",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "view" : "date_time",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140169,
+    "name" : "UpdatedDate",
+    "dataTypeName" : "calendar_date",
+    "description" : "Date record was updated last",
+    "fieldName" : "updateddate",
+    "position" : 25,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 173003430,
+    "width" : 232,
+    "cachedContents" : {
+      "non_null" : "750178",
+      "largest" : "2026-10-19T19:55:39.000",
+      "null" : "380764",
+      "top" : [ {
+        "item" : "2017-06-14T11:11:11.000",
+        "count" : "1987"
+      }, {
+        "item" : "2020-05-26T15:00:00.000",
+        "count" : "977"
+      }, {
+        "item" : "2026-03-02T12:00:00.000",
+        "count" : "262"
+      }, {
+        "item" : "2019-02-20T16:20:53.000",
+        "count" : "191"
+      }, {
+        "item" : "2017-12-06T15:10:28.000",
+        "count" : "76"
+      }, {
+        "item" : "2023-06-16T18:41:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2023-06-16T18:35:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2022-07-13T18:55:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2023-06-16T18:23:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2022-07-13T18:56:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2023-06-16T18:39:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2023-06-16T18:25:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2025-02-13T21:07:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2023-06-16T18:48:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2023-06-16T18:47:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2023-06-16T18:42:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2022-07-13T18:21:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2023-06-16T18:20:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2023-06-16T18:31:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2023-06-16T18:37:00.000",
+        "count" : "9"
+      } ],
+      "smallest" : "2015-03-04T05:00:00.000",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "view" : "date_time",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140153,
+    "name" : "Jurisdiction",
+    "dataTypeName" : "text",
+    "description" : "Indicates if planting space is under DPR or other jurisdiction",
+    "fieldName" : "jurisdiction",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456890,
+    "width" : 244,
+    "cachedContents" : {
+      "non_null" : "169800",
+      "largest" : "US NPS",
+      "null" : "961142",
+      "top" : [ {
+        "item" : "DPR",
+        "count" : "158091"
+      }, {
+        "item" : "Green Thumb",
+        "count" : "5154"
+      }, {
+        "item" : "Private",
+        "count" : "3022"
+      }, {
+        "item" : "Unknown",
+        "count" : "2196"
+      }, {
+        "item" : "Other Agency",
+        "count" : "863"
+      }, {
+        "item" : "NYCHA",
+        "count" : "240"
+      }, {
+        "item" : "DEP",
+        "count" : "113"
+      }, {
+        "item" : "DOT",
+        "count" : "62"
+      }, {
+        "item" : "DOE",
+        "count" : "20"
+      }, {
+        "item" : "MTA",
+        "count" : "20"
+      }, {
+        "item" : "GI Asset",
+        "count" : "13"
+      }, {
+        "item" : "DCAS",
+        "count" : "2"
+      }, {
+        "item" : "NYS DOT",
+        "count" : "2"
+      }, {
+        "item" : "FDNY",
+        "count" : "1"
+      }, {
+        "item" : "US NPS",
+        "count" : "1"
+      } ],
+      "smallest" : "DCAS",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140154,
+    "name" : "OverheadUtilities",
+    "dataTypeName" : "text",
+    "description" : "Indicates if there are overhead utility wires (1) or not (0)",
+    "fieldName" : "overheadutilities",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456891,
+    "width" : 304,
+    "cachedContents" : {
+      "non_null" : "37184",
+      "largest" : "1.0",
+      "null" : "1093758",
+      "top" : [ {
+        "item" : "1.0",
+        "count" : "23842"
+      }, {
+        "item" : "0.0",
+        "count" : "13342"
+      } ],
+      "smallest" : "0.0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140155,
+    "name" : "TreeGuard",
+    "dataTypeName" : "text",
+    "description" : "This is a new field and is barely populated",
+    "fieldName" : "treeguard",
+    "position" : 28,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44456892,
+    "width" : 208,
+    "cachedContents" : {
+      "non_null" : "28257",
+      "largest" : "None",
+      "null" : "1102685",
+      "top" : [ {
+        "item" : "None",
+        "count" : "23750"
+      }, {
+        "item" : "Helpful",
+        "count" : "4288"
+      }, {
+        "item" : "Harmful",
+        "count" : "219"
+      } ],
+      "smallest" : "Harmful",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 649140156,
+    "name" : "Latitude",
+    "dataTypeName" : "number",
+    "fieldName" : "latitude",
+    "position" : 29,
+    "renderTypeName" : "number",
+    "tableColumnId" : 53282302,
+    "width" : 100,
+    "cachedContents" : {
+      "non_null" : "892761",
+      "largest" : "40.912745",
+      "null" : "238181",
+      "top" : [ {
+        "item" : "40.875013",
+        "count" : "572"
+      }, {
+        "item" : "40.783219",
+        "count" : "275"
+      }, {
+        "item" : "40.528675",
+        "count" : "167"
+      }, {
+        "item" : "40.838613",
+        "count" : "166"
+      }, {
+        "item" : "40.84057",
+        "count" : "150"
+      }, {
+        "item" : "40.572679",
+        "count" : "134"
+      }, {
+        "item" : "40.83611",
+        "count" : "130"
+      }, {
+        "item" : "40.863915",
+        "count" : "123"
+      }, {
+        "item" : "40.821671",
+        "count" : "118"
+      }, {
+        "item" : "40.837675",
+        "count" : "115"
+      }, {
+        "item" : "40.644248",
+        "count" : "115"
+      }, {
+        "item" : "40.750099",
+        "count" : "107"
+      }, {
+        "item" : "40.67279",
+        "count" : "105"
+      }, {
+        "item" : "40.650773",
+        "count" : "104"
+      }, {
+        "item" : "40.67603",
+        "count" : "103"
+      }, {
+        "item" : "40.732685",
+        "count" : "99"
+      }, {
+        "item" : "40.883588",
+        "count" : "97"
+      }, {
+        "item" : "40.578976",
+        "count" : "93"
+      }, {
+        "item" : "40.731724",
+        "count" : "89"
+      }, {
+        "item" : "40.596262",
+        "count" : "88"
+      } ],
+      "smallest" : "40.498446",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : { }
+  }, {
+    "id" : 649140157,
+    "name" : "Longitude",
+    "dataTypeName" : "number",
+    "fieldName" : "longitude",
+    "position" : 30,
+    "renderTypeName" : "number",
+    "tableColumnId" : 53282303,
+    "width" : 100,
+    "cachedContents" : {
+      "non_null" : "892761",
+      "largest" : "-73.700381",
+      "null" : "238181",
+      "top" : [ {
+        "item" : "-73.828362",
+        "count" : "572"
+      }, {
+        "item" : "-73.823424",
+        "count" : "273"
+      }, {
+        "item" : "-74.228678",
+        "count" : "167"
+      }, {
+        "item" : "-73.856525",
+        "count" : "167"
+      }, {
+        "item" : "-73.85886",
+        "count" : "150"
+      }, {
+        "item" : "-74.168666",
+        "count" : "133"
+      }, {
+        "item" : "-73.858934",
+        "count" : "133"
+      }, {
+        "item" : "-73.821948",
+        "count" : "123"
+      }, {
+        "item" : "-73.861995",
+        "count" : "118"
+      }, {
+        "item" : "-73.880096",
+        "count" : "117"
+      }, {
+        "item" : "-73.968517",
+        "count" : "115"
+      }, {
+        "item" : "-73.937222",
+        "count" : "108"
+      }, {
+        "item" : "-73.869312",
+        "count" : "106"
+      }, {
+        "item" : "-74.00385",
+        "count" : "103"
+      }, {
+        "item" : "-73.785439",
+        "count" : "99"
+      }, {
+        "item" : "-73.743866",
+        "count" : "98"
+      }, {
+        "item" : "-73.84401",
+        "count" : "98"
+      }, {
+        "item" : "-73.883792",
+        "count" : "92"
+      }, {
+        "item" : "-73.999345",
+        "count" : "91"
+      }, {
+        "item" : "-73.786484",
+        "count" : "87"
+      } ],
+      "smallest" : "-74.255628",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : { }
+  }, {
+    "id" : 649140158,
+    "name" : "Census Tract",
+    "dataTypeName" : "number",
+    "fieldName" : "census_tract",
+    "position" : 31,
+    "renderTypeName" : "number",
+    "tableColumnId" : 53282306,
+    "width" : 100,
+    "cachedContents" : {
+      "non_null" : "892689",
+      "largest" : "1621",
+      "null" : "238253",
+      "top" : [ {
+        "item" : "176",
+        "count" : "5221"
+      }, {
+        "item" : "198",
+        "count" : "4525"
+      }, {
+        "item" : "138",
+        "count" : "3805"
+      }, {
+        "item" : "892.01",
+        "count" : "3646"
+      }, {
+        "item" : "208.04",
+        "count" : "3309"
+      }, {
+        "item" : "208.03",
+        "count" : "3245"
+      }, {
+        "item" : "251",
+        "count" : "3054"
+      }, {
+        "item" : "279",
+        "count" : "3030"
+      }, {
+        "item" : "170.05",
+        "count" : "3016"
+      }, {
+        "item" : "244.01",
+        "count" : "3005"
+      }, {
+        "item" : "134",
+        "count" : "2992"
+      }, {
+        "item" : "122",
+        "count" : "2948"
+      }, {
+        "item" : "156.01",
+        "count" : "2766"
+      }, {
+        "item" : "151",
+        "count" : "2652"
+      }, {
+        "item" : "1571.01",
+        "count" : "2578"
+      }, {
+        "item" : "170.09",
+        "count" : "2531"
+      }, {
+        "item" : "248",
+        "count" : "2413"
+      }, {
+        "item" : "244.02",
+        "count" : "2391"
+      }, {
+        "item" : "208.05",
+        "count" : "2366"
+      }, {
+        "item" : "156.02",
+        "count" : "2293"
+      } ],
+      "smallest" : "1",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 649140159,
+    "name" : "BIN",
+    "dataTypeName" : "number",
+    "fieldName" : "bin",
+    "position" : 32,
+    "renderTypeName" : "number",
+    "tableColumnId" : 53282307,
+    "width" : 100,
+    "cachedContents" : {
+      "non_null" : "857835",
+      "largest" : "5799505",
+      "null" : "273107",
+      "top" : [ {
+        "item" : "3000000",
+        "count" : "3887"
+      }, {
+        "item" : "4000000",
+        "count" : "3278"
+      }, {
+        "item" : "2000000",
+        "count" : "2174"
+      }, {
+        "item" : "5000000",
+        "count" : "1749"
+      }, {
+        "item" : "1000000",
+        "count" : "1227"
+      }, {
+        "item" : "5170015",
+        "count" : "167"
+      }, {
+        "item" : "5125096",
+        "count" : "132"
+      }, {
+        "item" : "4596217",
+        "count" : "106"
+      }, {
+        "item" : "3008670",
+        "count" : "102"
+      }, {
+        "item" : "1066406",
+        "count" : "85"
+      }, {
+        "item" : "1079184",
+        "count" : "80"
+      }, {
+        "item" : "2123994",
+        "count" : "79"
+      }, {
+        "item" : "3336349",
+        "count" : "73"
+      }, {
+        "item" : "5151612",
+        "count" : "67"
+      }, {
+        "item" : "2085869",
+        "count" : "64"
+      }, {
+        "item" : "2085773",
+        "count" : "63"
+      }, {
+        "item" : "2120523",
+        "count" : "57"
+      }, {
+        "item" : "3321834",
+        "count" : "56"
+      }, {
+        "item" : "2095200",
+        "count" : "56"
+      }, {
+        "item" : "3327434",
+        "count" : "56"
+      } ],
+      "smallest" : "1000000",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 649140168,
+    "name" : "BBL",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "bbl",
+    "position" : 33,
+    "renderTypeName" : "text",
+    "tableColumnId" : 173003429,
+    "width" : 100,
+    "cachedContents" : {
+      "non_null" : "857833",
+      "largest" : "5200059999",
+      "null" : "273109",
+      "top" : [ {
+        "item" : "2051410120",
+        "count" : "572"
+      }, {
+        "item" : "1009720001",
+        "count" : "287"
+      }, {
+        "item" : "4041540250",
+        "count" : "271"
+      }, {
+        "item" : "1009780001",
+        "count" : "188"
+      }, {
+        "item" : "5074690200",
+        "count" : "167"
+      }, {
+        "item" : "2039437501",
+        "count" : "166"
+      }, {
+        "item" : "2039447501",
+        "count" : "150"
+      }, {
+        "item" : "5023590300",
+        "count" : "132"
+      }, {
+        "item" : "4076320002",
+        "count" : "129"
+      }, {
+        "item" : "4124950002",
+        "count" : "129"
+      }, {
+        "item" : "4160020001",
+        "count" : "128"
+      }, {
+        "item" : "2039387501",
+        "count" : "126"
+      }, {
+        "item" : "2051350051",
+        "count" : "123"
+      }, {
+        "item" : "3083290225",
+        "count" : "120"
+      }, {
+        "item" : "3044520020",
+        "count" : "115"
+      }, {
+        "item" : "2039377501",
+        "count" : "115"
+      }, {
+        "item" : "4079140002",
+        "count" : "109"
+      }, {
+        "item" : "2049050360",
+        "count" : "108"
+      }, {
+        "item" : "2049050003",
+        "count" : "106"
+      }, {
+        "item" : "2036330001",
+        "count" : "106"
+      } ],
+      "smallest" : "0",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 649140161,
+    "name" : "NTA",
+    "dataTypeName" : "text",
+    "fieldName" : "nta",
+    "position" : 34,
+    "renderTypeName" : "text",
+    "tableColumnId" : 53282309,
+    "width" : 100,
+    "cachedContents" : {
+      "non_null" : "913137",
+      "largest" : "Yankee Stadium-Macombs Dam Park",
+      "null" : "217805",
+      "top" : [ {
+        "item" : "/",
+        "count" : "20448"
+      }, {
+        "item" : "SI01 /",
+        "count" : "16930"
+      }, {
+        "item" : "SI54 /",
+        "count" : "13562"
+      }, {
+        "item" : "BK82 /",
+        "count" : "11997"
+      }, {
+        "item" : "SI11 /",
+        "count" : "10845"
+      }, {
+        "item" : "SI32 /",
+        "count" : "10529"
+      }, {
+        "item" : "SI05 /",
+        "count" : "9984"
+      }, {
+        "item" : "BK61 /",
+        "count" : "8463"
+      }, {
+        "item" : "SI48 /",
+        "count" : "8360"
+      }, {
+        "item" : "Bayside",
+        "count" : "7831"
+      }, {
+        "item" : "SI24 /",
+        "count" : "7608"
+      }, {
+        "item" : "Murray Hill-Broadway Flushing",
+        "count" : "7235"
+      }, {
+        "item" : "South Ozone Park",
+        "count" : "7101"
+      }, {
+        "item" : "Auburndale",
+        "count" : "7054"
+      }, {
+        "item" : "BX52 /",
+        "count" : "7028"
+      }, {
+        "item" : "SI25 /",
+        "count" : "7006"
+      }, {
+        "item" : "SI36 /",
+        "count" : "6910"
+      }, {
+        "item" : "SI45 /",
+        "count" : "6854"
+      }, {
+        "item" : "SI07 /",
+        "count" : "6351"
+      }, {
+        "item" : "QN20 /",
+        "count" : "6292"
+      } ],
+      "smallest" : "/",
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : { }
+  }, {
+    "id" : 649140162,
+    "name" : "Location",
+    "dataTypeName" : "point",
+    "description" : "",
+    "fieldName" : "location",
+    "position" : 35,
+    "renderTypeName" : "point",
+    "tableColumnId" : 145693340,
+    "width" : 100,
+    "cachedContents" : {
+      "non_null" : "1130942",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -77.5198539608845, 40.11248926159198 ],
+          "type" : "Point"
+        },
+        "count" : "448"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985534110042, 40.11248826758013 ],
+          "type" : "Point"
+        },
+        "count" : "141"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985513305327, 40.11248839488328 ],
+          "type" : "Point"
+        },
+        "count" : "126"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985393637952, 40.112489231861694 ],
+          "type" : "Point"
+        },
+        "count" : "119"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985433180025, 40.11248890699778 ],
+          "type" : "Point"
+        },
+        "count" : "106"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985411254125, 40.11248862298825 ],
+          "type" : "Point"
+        },
+        "count" : "102"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985442932366, 40.11248863113418 ],
+          "type" : "Point"
+        },
+        "count" : "101"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985363861967, 40.11248888055807 ],
+          "type" : "Point"
+        },
+        "count" : "98"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985377898475, 40.112488720591244 ],
+          "type" : "Point"
+        },
+        "count" : "95"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985455869722, 40.11248868762236 ],
+          "type" : "Point"
+        },
+        "count" : "86"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985397658335, 40.11248923438412 ],
+          "type" : "Point"
+        },
+        "count" : "85"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985452913237, 40.112488430823504 ],
+          "type" : "Point"
+        },
+        "count" : "82"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985412065034, 40.112489296665515 ],
+          "type" : "Point"
+        },
+        "count" : "79"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985362385608, 40.11248887786566 ],
+          "type" : "Point"
+        },
+        "count" : "79"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985456201857, 40.112488694134726 ],
+          "type" : "Point"
+        },
+        "count" : "76"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985363269749, 40.11248888026836 ],
+          "type" : "Point"
+        },
+        "count" : "74"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985489696791, 40.11248844199479 ],
+          "type" : "Point"
+        },
+        "count" : "73"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985412725898, 40.1124886515208 ],
+          "type" : "Point"
+        },
+        "count" : "73"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985393722893, 40.112489116484205 ],
+          "type" : "Point"
+        },
+        "count" : "65"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.51985409949998, 40.11248911078016 ],
+          "type" : "Point"
+        },
+        "count" : "64"
+      } ],
+      "count" : "1130942",
+      "cardinality" : "1130942"
+    },
+    "format" : { }
+  }, {
+    "id" : 649140163,
+    "name" : "Zip Codes 2",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Zip Codes' (efsh-h5xi) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_efsh_h5xi",
+    "position" : 45,
+    "renderTypeName" : "number",
+    "tableColumnId" : 145693342,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_efsh-h5xi",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 649140164,
+    "name" : "Community Districts 2",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Community Districts' (f5dn-yrer) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_f5dn_yrer",
+    "position" : 46,
+    "renderTypeName" : "number",
+    "tableColumnId" : 145693343,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_f5dn-yrer",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 649140165,
+    "name" : "Borough Boundaries 2",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Borough Boundaries' (yeji-bk3q) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_yeji_bk3q",
+    "position" : 47,
+    "renderTypeName" : "number",
+    "tableColumnId" : 145693344,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_yeji-bk3q",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 649140166,
+    "name" : "City Council Districts 2",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'City Council Districts' (92fq-4b7q) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_92fq_4b7q",
+    "position" : 48,
+    "renderTypeName" : "number",
+    "tableColumnId" : 145693345,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_92fq-4b7q",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 649140167,
+    "name" : "Police Precincts 2",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Police Precincts' (sbqj-enih) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_sbqj_enih",
+    "position" : 49,
+    "renderTypeName" : "number",
+    "tableColumnId" : 145693346,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_sbqj-enih",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfSubject" : "0",
+    "rdfClass" : "",
+    "jsonQuery" : {
+      "order" : [ {
+        "columnFieldName" : "objectid",
+        "ascending" : true
+      } ]
+    },
+    "custom_fields" : {
+      "Data Collection" : {
+        "Data Collection" : "Forestry Management System (ForMS)"
+      },
+      "Update" : {
+        "Automation" : "Yes",
+        "Date Made Public" : "3/8/2017",
+        "Update Frequency" : "Every 2 weeks"
+      },
+      "Dataset Information" : {
+        "Agency" : "Department of Parks and Recreation (DPR)"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : true,
+      "expression" : {
+        "columnId" : 649140128,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

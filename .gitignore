@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+*.tmp
+*.part
+.env
+.env.*
+data/prepared/
+output/EDAV-Trees/*Rehearsal*

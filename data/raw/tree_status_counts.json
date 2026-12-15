@@ -1,0 +1,80 @@
+[{"psstatus":"Populated","pssite":"Street","n":"750926"}
+,{"psstatus":"Empty","pssite":"Street","n":"133453"}
+,{"psstatus":"Populated","pssite":"Park","jurisdiction":"DPR","n":"131900"}
+,{"psstatus":"Populated","pssite":"Park","n":"54677"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"DPR","n":"16457"}
+,{"psstatus":"Empty","pssite":"Park","n":"15329"}
+,{"psstatus":"Populated","pssite":"Park","jurisdiction":"Green Thumb","n":"4613"}
+,{"psstatus":"Empty","pssite":"Park","jurisdiction":"DPR","n":"4578"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"Private","n":"2708"}
+,{"psstatus":"Empty","pssite":"Street","jurisdiction":"DPR","n":"2151"}
+,{"psstatus":"Retired","pssite":"Street","n":"2133"}
+,{"psstatus":"Empty - DNP","pssite":"Street","n":"1914"}
+,{"psstatus":"Populated","jurisdiction":"DPR","n":"1906"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"Unknown","n":"1788"}
+,{"psstatus":"Retired - DNP","pssite":"Street","n":"1259"}
+,{"psstatus":"Retired","pssite":"Park","n":"678"}
+,{"psstatus":"Retired - DNP","pssite":"Park","n":"635"}
+,{"psstatus":"Retired","pssite":"Park","jurisdiction":"DPR","n":"445"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"Other Agency","n":"432"}
+,{"psstatus":"Populated","pssite":"Park","jurisdiction":"Other Agency","n":"362"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"Green Thumb","n":"343"}
+,{"psstatus":"Retired - DNP","pssite":"Park","jurisdiction":"DPR","n":"320"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"NYCHA","n":"239"}
+,{"psstatus":"Empty","pssite":"Street","jurisdiction":"Private","n":"223"}
+,{"psstatus":"Retired - DNP","pssite":"Street","jurisdiction":"DPR","n":"203"}
+,{"psstatus":"Populated","pssite":"Park","jurisdiction":"Unknown","n":"194"}
+,{"psstatus":"Empty","pssite":"Park","jurisdiction":"Green Thumb","n":"160"}
+,{"psstatus":"Empty","pssite":"Street","jurisdiction":"Unknown","n":"133"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"DEP","n":"102"}
+,{"psstatus":"Retired","pssite":"Street","jurisdiction":"DPR","n":"54"}
+,{"psstatus":"Empty - DNP","pssite":"Park","n":"51"}
+,{"psstatus":"Empty","n":"45"}
+,{"psstatus":"Empty - DNP","pssite":"Street","jurisdiction":"DPR","n":"44"}
+,{"psstatus":"Populated","pssite":"Park","jurisdiction":"Private","n":"44"}
+,{"psstatus":"Populated","n":"42"}
+,{"psstatus":"Empty","pssite":"Street","jurisdiction":"Other Agency","n":"37"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"DOT","n":"37"}
+,{"psstatus":"Empty - DNP","pssite":"Park","jurisdiction":"DPR","n":"27"}
+,{"psstatus":"Retired - DNP","pssite":"Street","jurisdiction":"Unknown","n":"26"}
+,{"psstatus":"Empty","pssite":"Park","jurisdiction":"Unknown","n":"24"}
+,{"psstatus":"Retired","pssite":"Street","jurisdiction":"Unknown","n":"24"}
+,{"psstatus":"Populated","pssite":"Park","jurisdiction":"DOT","n":"22"}
+,{"psstatus":"Empty","pssite":"Park","jurisdiction":"Other Agency","n":"21"}
+,{"psstatus":"Retired","pssite":"Park","jurisdiction":"Green Thumb","n":"20"}
+,{"psstatus":"Empty","pssite":"Street","jurisdiction":"Green Thumb","n":"18"}
+,{"psstatus":"Retired","pssite":"Street","jurisdiction":"Private","n":"17"}
+,{"psstatus":"Retired - DNP","pssite":"Street","jurisdiction":"Private","n":"17"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"DOE","n":"15"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"GI Asset","n":"10"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"MTA","n":"10"}
+,{"psstatus":"Populated","pssite":"Park","jurisdiction":"MTA","n":"7"}
+,{"psstatus":"Empty","pssite":"Park","jurisdiction":"Private","n":"6"}
+,{"psstatus":"Retired - DNP","pssite":"Street","jurisdiction":"Other Agency","n":"6"}
+,{"psstatus":"Empty","pssite":"Street","jurisdiction":"DOE","n":"5"}
+,{"psstatus":"Populated","jurisdiction":"Private","n":"4"}
+,{"psstatus":"Populated","jurisdiction":"Unknown","n":"4"}
+,{"psstatus":"Retired - DNP","jurisdiction":"DPR","n":"4"}
+,{"psstatus":"Empty","pssite":"Park","jurisdiction":"DEP","n":"3"}
+,{"psstatus":"Populated","pssite":"Park","jurisdiction":"DEP","n":"3"}
+,{"psstatus":"Retired - DNP","pssite":"Street","jurisdiction":"DEP","n":"3"}
+,{"psstatus":"Retired - DNP","pssite":"Park","jurisdiction":"Unknown","n":"3"}
+,{"psstatus":"Empty","pssite":"Street","jurisdiction":"DOT","n":"2"}
+,{"psstatus":"Empty - DNP","pssite":"Street","jurisdiction":"Other Agency","n":"2"}
+,{"psstatus":"Populated","jurisdiction":"Other Agency","n":"2"}
+,{"psstatus":"Empty","jurisdiction":"DPR","n":"2"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"DCAS","n":"2"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"NYS DOT","n":"2"}
+,{"psstatus":"Empty","pssite":"Street","jurisdiction":"GI Asset","n":"2"}
+,{"psstatus":"Empty","pssite":"Street","jurisdiction":"DEP","n":"2"}
+,{"psstatus":"Retired - DNP","pssite":"Street","jurisdiction":"MTA","n":"2"}
+,{"psstatus":"Empty","pssite":"Street","jurisdiction":"NYCHA","n":"1"}
+,{"psstatus":"Retired","pssite":"Park","jurisdiction":"Other Agency","n":"1"}
+,{"psstatus":"Retired - DNP","jurisdiction":"Private","n":"1"}
+,{"psstatus":"Empty - DNP","pssite":"Street","jurisdiction":"GI Asset","n":"1"}
+,{"psstatus":"Populated","pssite":"Street","jurisdiction":"FDNY","n":"1"}
+,{"psstatus":"Empty","pssite":"Park","jurisdiction":"MTA","n":"1"}
+,{"psstatus":"Retired - DNP","pssite":"Street","jurisdiction":"US NPS","n":"1"}
+,{"psstatus":"Empty","pssite":"Park","jurisdiction":"DOT","n":"1"}
+,{"psstatus":"Retired - DNP","pssite":"Park","jurisdiction":"Private","n":"1"}
+,{"psstatus":"Empty - DNP","pssite":"Street","jurisdiction":"Private","n":"1"}]

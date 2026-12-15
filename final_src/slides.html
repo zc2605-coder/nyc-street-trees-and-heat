@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where could NYC plant its next 1,000 street trees? · EDAV</title>
+<style>
+{{STYLES}}
+html,body{width:100%;height:100%;overflow:hidden;background:#142825}
+main{position:absolute;top:50%;left:50%;width:1280px;height:720px;transform-origin:center;transform:translate(-50%,-50%) scale(var(--scale,1))}
+section{position:relative;width:1280px;height:720px;overflow:hidden;padding:48px 68px 40px;background:var(--paper);display:none}
+section.show{display:block}
+.cover{background:#0d3931;color:#fbfbf1;padding:68px 0 0 62px}
+.cover img{position:absolute;right:0;top:0;width:619px;height:720px;object-fit:cover;object-position:50% center}
+.cover h1{position:relative;font-weight:560;letter-spacing:-3px;line-height:1.06;font-size:67px;margin:91px 0 33px;width:576px}
+.cover p{font-size:27px;line-height:1.36;width:557px;color:#daece2}
+footer{position:absolute;bottom:22px;left:68px;font-size:16px;line-height:1.3;color:var(--stone);max-width:996px}
+.cover footer{left:62px;width:575px;color:#bfd8ca;font-size:15px}
+.cover footer a{color:#d8eadd}
+nav{position:absolute;right:28px;bottom:13px;display:flex;align-items:center;gap:5px;background:var(--paper);border-radius:3px;padding:1px 5px;font-size:16px}
+nav button{background:none;border:0;color:var(--ink);font-weight:550;font-size:24px;line-height:1.05;padding:6px 9px}
+nav button:disabled{opacity:.24;cursor:default}
+nav button:hover:enabled{color:var(--pine);background:var(--wash)}
+#page{min-width:47px;text-align:center}
+h2{font-weight:570;font-size:50px;line-height:1.12;letter-spacing:-1.65px}
+.sub{font-size:25px;color:var(--stone);line-height:1.33;margin-top:14px}
+.mapgrid{display:grid;grid-template-columns:52% 1fr;gap:34px;align-items:center;margin-top:20px}
+.mapgrid figure{height:465px}
+.mapgrid .heatkey{justify-content:center;margin-top:0;gap:9px;font-size:19px}
+.mapgrid .heatkey small{margin-left:8px;font-size:16px}
+.mapgrid p{font-size:27px;line-height:1.31;margin-bottom:23px}
+.mapgrid p:last-child{margin-bottom:0}
+.mapgrid strong{font-size:44px;display:block;line-height:1.06;font-weight:560;letter-spacing:-1.3px;color:var(--rust);margin-bottom:7px}
+.mapgrid .geography{height:427px}
+.chart{font-size:26px;margin-top:37px}
+#group{font-size:28px;--label:27%}
+#group .legend{margin-bottom:1.2em}
+#group .pairs{row-gap:1.23em}
+#group .bar{height:1.15em}
+#ranks{font-size:25px;margin-top:26px}
+#ranks .legend{margin-bottom:.72em}
+#ranks .rtrack{height:3.05em}
+.message{font-size:27px;line-height:1.29;letter-spacing:-.3px;max-width:1110px;margin-top:27px}
+.message b{color:var(--pine);font-weight:600}
+#ranks+.message{margin-top:15px}
+#local{font-size:23px;margin-top:19px;--label:23%}
+#local .legend{margin-bottom:.8em}
+#local .pairs{row-gap:.78em}
+#local .bar{height:.94em}
+#local+.message{margin-top:15px;font-size:26px}
+#endnote{max-width:1130px;position:absolute;left:68px;top:565px;width:1130px;height:82px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:19px;color:var(--stone);line-height:1.24}
+#edit{padding:28px;width:min(600px,96vw);border:0;color:var(--ink);background:var(--paper);border-radius:6px}
+#edit::backdrop{background:#0f2422a6}
+#edit h3{font-size:23px;margin-bottom:8px}
+#edit p{font-size:16px;line-height:1.48;margin:10px 0}
+#draft{display:block;width:100%;min-height:120px;margin:12px 0;padding:10px;color:var(--ink);font-size:17px}
+#edit button{padding:9px 15px;border:1px solid var(--pine);border-radius:4px;background:var(--paper);margin:10px 8px 0 0}
+#edit #save{background:var(--pine);color:white}
+#warn{color:#9a3216}
+@page{size:1280px 720px;margin:0}
+@media print{html,body{height:auto;width:1280px;overflow:visible;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{position:static;transform:none;height:auto}section,section.show{display:block;break-inside:avoid;break-after:page}section:last-of-type{break-after:auto}nav,dialog{display:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="cover show">
+<img src="data:image/jpeg;base64,{{PHOTO}}" alt="Street trees shading a sidewalk in Brooklyn Heights">
+<h1>Where could<br>NYC plant its next<br>1,000 street trees?</h1>
+<p>NYC aims for 30% tree canopy by 2040.<br>Which neighborhoods will get the shade?</p>
+<footer><a href="https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf#page=9">NYC Urban Forest Plan, 2026</a><br>Photo by <a href="https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg">Diegonzalezochoa, Brooklyn Heights</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Cropped</footer>
+</section>
+<section>
+<h2>Where do residents face the greatest heat risk?</h2>
+<div class="mapgrid">
+<figure>{{MAP}}<figcaption id="heat" class="heatkey"></figcaption></figure>
+<div><p><strong>37 of 179 areas</strong>have the highest rating on NYC’s Heat Vulnerability Index.</p>
+<p>The index ranks the risk of dying from extreme heat on a scale of 1 to 5.</p>
+<p>We compared how many empty street-tree spaces the city lists per 10,000 residents in each ZIP code area.</p>
+</div>
+</div>
+<footer><a href="https://data.cityofnewyork.us/Health/Heat-Vulnerability-Index-Rankings/4mhf-duep">NYC Health</a> · <a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">NYC Parks</a> · <a href="https://data.cityofnewyork.us/City-Government/ZIP-Code-Tabulation-Areas/35j5-n34v">NYC Open Data boundaries</a> · <a href="https://data.cdc.gov/500-Cities-Places/PLACES-ZCTA-Data-GIS-Friendly-Format-2025-release/kee5-23sr">CDC PLACES, 2020 population</a></footer>
+</section>
+<section>
+<h2>Changing the map data reverses the comparison</h2>
+<p class="sub">Recorded street-tree spaces per 10,000 residents in each heat-risk group</p>
+<figure class="chart" id="group" aria-label="The highest-risk group leads with map points alone. The lowest-risk group leads after a second attempt to locate unmatched records."></figure>
+<p class="message">When the map point (<b>Geometry</b>) could not identify one area, we tried <b>Latitude</b> and <b>Longitude</b> in the same NYC Parks record. That located <b>52,203 more entries</b>.</p>
+<footer>Source: <a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">NYC Parks, Forestry Planting Spaces</a> · October 2026 · Includes NYC Parks and unknown managers.</footer>
+</section>
+<section>
+<h2>Three Bronx areas stay in the lowest quarter</h2>
+<p class="sub">All three have the highest heat-risk rating. Rank 1 has the fewest listed spaces per resident.</p>
+<figure class="chart ranks" id="ranks" aria-label="Ranks of Bronx areas 10453, 10456 and 10462 among 179 areas, with and without fallback coordinates."></figure>
+<p class="message">In <b>10462</b>, the count rose from <b>200 to 722</b>. The area still ranked 43rd out of 179.</p>
+<footer>First 60 ranks shown. Both methods include NYC Parks and unknown managers. Source: <a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">NYC Open Data</a>.</footer>
+</section>
+<section>
+<h2>Those three areas get 9 to 122 planting slots</h2>
+<p class="sub">Simulated slots for 10453, 10456 and 10462 combined, out of 1,000 citywide</p>
+<figure class="chart" id="local" aria-label="For the three Bronx areas, the population rule yields 30 or 35 slots, listed spaces 9 or 32, and highest risk first 122 or 35."></figure>
+<p class="message">Requiring NYC Parks as the listed manager cuts the risk-first total from <b>122 to 35</b>.<br><b>Check who manages the sites before promising trees.</b></p>
+<div id="endnote"></div>
+<footer>Simulation using original map points. Each record can receive at most one slot. Source: <a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">NYC Open Data</a>.</footer>
+</section>
+<nav aria-label="Slide navigation"><button id="prev" aria-label="Previous slide">‹</button><span id="page"></span><button id="next" aria-label="Next slide">›</button></nav>
+</main>
+<dialog id="edit">
+<h3>Edit the note on slide 5</h3>
+<p>Enter your own text below. Download a new HTML copy to keep your changes. Reopen that file to check it before submitting.</p>
+<textarea id="draft" rows="5" maxlength="360" aria-label="Final slide note"></textarea>
+<p id="warn" role="alert"></p>
+<button id="save">Save HTML copy</button><button id="cancel">Cancel</button>
+</dialog>
+<script>
+{{CHARTS}}
+const get = sel=>document.querySelector(sel);
+const pages = Array.from(document.querySelectorAll('section'));
+let current=0;
+function show(i){
+  current=Math.min(4,Math.max(0,i));
+  pages.forEach((s,n)=>s.classList.toggle('show',n===current));
+  get('#page').textContent=(current+1)+' / 5';
+  get('#prev').disabled=current===0;
+  get('#next').disabled=current===4;
+}
+function size(){document.documentElement.style.setProperty('--scale',Math.min(innerWidth/1280,innerHeight/720))}
+get('#heat').innerHTML=heatKey()+'<small>Gray = outside study</small>';
+groupChart('#group');rankChart('#ranks');localChart('#local');
+get('#prev').onclick=()=>show(current-1);get('#next').onclick=()=>show(current+1);
+const editor=get('#edit'), note=get('#endnote'), draft=get('#draft');
+function edit(){
+  show(4);draft.value=note.textContent;get('#warn').textContent='';editor.showModal();draft.focus()
+}
+get('#endnote').ondblclick=edit;
+get('#cancel').onclick=()=>editor.close();
+get('#save').onclick=()=>{
+  const original=note.textContent;note.textContent=draft.value.trim();
+  if(note.scrollHeight>note.clientHeight+1){
+    note.textContent=original; get('#warn').textContent='This note is too long for the slide. Shorten it to three lines.';return
+  }
+  editor.close();
+  const copy=document.documentElement.cloneNode(true);
+  copy.removeAttribute('style');
+  copy.querySelectorAll('section').forEach((s,i)=>s.classList.toggle('show',i===0));
+  for(const sel of ['#group','#ranks','#local','#heat','#warn','#draft'])copy.querySelector(sel).replaceChildren();
+  const url=URL.createObjectURL(new Blob(['<!doctype html>\n',copy.outerHTML],{type:'text/html;charset=utf-8'}));
+  const link=document.createElement('a'); link.href=url; link.download='NYC-Trees-Slides-Updated.html';document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+};
+addEventListener('resize',size);
+addEventListener('keydown',e=>{
+ if(editor.open || e.metaKey || e.ctrlKey || e.altKey)return;
+ if(['ArrowRight','PageDown',' '].includes(e.key))show(current+1);
+ else if(['ArrowLeft','PageUp'].includes(e.key))show(current-1);
+ else if(e.key==='Home')show(0);else if(e.key==='End')show(4);
+ else if(e.key.toLowerCase()==='e')edit();else return;
+ e.preventDefault()
+});
+let startX=0;
+addEventListener('touchstart',e=>startX=e.changedTouches[0].clientX,{passive:true});
+addEventListener('touchend',e=>{if(editor.open)return;const dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>55)show(current+(dx<0?1:-1))},{passive:true});
+show(0);size();
+</script>
+</body></html>

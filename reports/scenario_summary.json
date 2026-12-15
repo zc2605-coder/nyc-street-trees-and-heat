@@ -1,0 +1,86 @@
+[
+  {
+    "inventory": "original",
+    "rule": "population",
+    "total": 1000,
+    "highest_risk": 243,
+    "three_bronx_areas": 30
+  },
+  {
+    "inventory": "original",
+    "rule": "capacity",
+    "total": 1000,
+    "highest_risk": 252,
+    "three_bronx_areas": 9
+  },
+  {
+    "inventory": "original",
+    "rule": "priority",
+    "total": 1000,
+    "highest_risk": 1000,
+    "three_bronx_areas": 122
+  },
+  {
+    "inventory": "fallback",
+    "rule": "population",
+    "total": 1000,
+    "highest_risk": 242,
+    "three_bronx_areas": 30
+  },
+  {
+    "inventory": "fallback",
+    "rule": "capacity",
+    "total": 1000,
+    "highest_risk": 251,
+    "three_bronx_areas": 13
+  },
+  {
+    "inventory": "fallback",
+    "rule": "priority",
+    "total": 1000,
+    "highest_risk": 1000,
+    "three_bronx_areas": 122
+  },
+  {
+    "inventory": "dpr_only",
+    "rule": "population",
+    "total": 1000,
+    "highest_risk": 289,
+    "three_bronx_areas": 35
+  },
+  {
+    "inventory": "dpr_only",
+    "rule": "capacity",
+    "total": 1000,
+    "highest_risk": 297,
+    "three_bronx_areas": 32
+  },
+  {
+    "inventory": "dpr_only",
+    "rule": "priority",
+    "total": 1000,
+    "highest_risk": 326,
+    "three_bronx_areas": 35
+  },
+  {
+    "inventory": "fallback_dpr",
+    "rule": "population",
+    "total": 1000,
+    "highest_risk": 266,
+    "three_bronx_areas": 36
+  },
+  {
+    "inventory": "fallback_dpr",
+    "rule": "capacity",
+    "total": 1000,
+    "highest_risk": 322,
+    "three_bronx_areas": 55
+  },
+  {
+    "inventory": "fallback_dpr",
+    "rule": "priority",
+    "total": 1000,
+    "highest_risk": 683,
+    "three_bronx_areas": 115
+  }
+]

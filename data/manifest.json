@@ -1,0 +1,147 @@
+{
+  "study_snapshot_date": "2026-11-17",
+  "files": [
+    {
+      "file": "data/raw/trees_metadata.json",
+      "url": "https://data.cityofnewyork.us/api/views/82zj-84is.json",
+      "retrieved_at_utc": "2026-11-17T22:10:19.405288+00:00",
+      "bytes": 70741,
+      "sha256": "ba908306af043542710c849343a0f57d1bda9c0c3d4362c58e492bf2413877db"
+    },
+    {
+      "file": "data/raw/hvi_metadata.json",
+      "url": "https://data.cityofnewyork.us/api/views/4mhf-duep.json",
+      "retrieved_at_utc": "2026-11-17T22:10:21.690119+00:00",
+      "bytes": 7921,
+      "sha256": "1f403c54531fc97f7abecfa48b6a7f7f84eed74f81e6a862f7ae22a120655b94"
+    },
+    {
+      "file": "data/raw/zcta_metadata.json",
+      "url": "https://data.cityofnewyork.us/api/views/35j5-n34v.json",
+      "retrieved_at_utc": "2026-11-17T22:10:20.296308+00:00",
+      "bytes": 16848,
+      "sha256": "138c4e7202cc38795be8bb77a8e57601a4bdc180e715ce7d98cbe2290274ae25"
+    },
+    {
+      "file": "data/raw/population_metadata.json",
+      "url": "https://data.cdc.gov/api/views/kee5-23sr.json",
+      "retrieved_at_utc": "2026-11-17T22:10:19.389164+00:00",
+      "bytes": 161883,
+      "sha256": "17d87c6c7dff7c80221d19b8633ac5ca7e1ca6bc1372e14105d8f00a3b425c60"
+    },
+    {
+      "file": "data/raw/zcta_county_relationship_2020.txt",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt",
+      "retrieved_at_utc": "2026-11-17T22:11:47.967144+00:00",
+      "bytes": 6821287,
+      "sha256": "3ed41278d637dc249e0323306f68be8a6c234e3090f4de88ef328dee71aeaaaf"
+    },
+    {
+      "file": "data/raw/forms_user_guide.txt",
+      "url": "https://docs.google.com/document/d/1PVPWFi-WExkG3rvnagQDoBbqfsGzxCKNmR6n678nUeU/export?format=txt",
+      "retrieved_at_utc": "2026-11-17T22:10:19.849672+00:00",
+      "bytes": 4193,
+      "sha256": "e3e1d29aba217d1c7a1b2d2a2d9c9fab8a3e7163d64cb938051df881553c0166"
+    },
+    {
+      "file": "data/raw/forestry_data_dictionary.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/1yMfZgcsrvx9M0b3-ZdEQ3WCk2dFxgitCWytTrJSwEAs/export?format=xlsx",
+      "retrieved_at_utc": "2026-11-17T22:10:20.319492+00:00",
+      "bytes": 96672,
+      "sha256": "c14da0855bbae41c09b80b787b90c03662d016f49f2b339849c37a9461adcf78"
+    },
+    {
+      "file": "data/raw/hvi.json",
+      "url": "https://data.cityofnewyork.us/resource/4mhf-duep.json?%24limit=1000&%24order=zcta20",
+      "retrieved_at_utc": "2026-11-17T22:10:25.253218+00:00",
+      "bytes": 5521,
+      "sha256": "a6a05266f40682eb29fe8802801844015488618610ef83be0230734a30553cae"
+    },
+    {
+      "file": "data/raw/zcta_boundaries.json",
+      "url": "https://data.cityofnewyork.us/resource/35j5-n34v.json?%24limit=1000&%24order=zcta5",
+      "retrieved_at_utc": "2026-11-17T22:10:29.226943+00:00",
+      "bytes": 1686659,
+      "sha256": "11c2fc2bafaa95873d3ca96f9289e87c932437029170bc42c13e1eb725298341"
+    },
+    {
+      "file": "data/raw/population_2020.json",
+      "url": "https://data.cdc.gov/resource/kee5-23sr.json?%24select=zcta5%2Ctotalpopulation&%24where=zcta5+in+%28%2710001%27%2C%2710002%27%2C%2710003%27%2C%2710004%27%2C%2710005%27%2C%2710006%27%2C%2710007%27%2C%2710009%27%2C%2710010%27%2C%2710011%27%2C%2710012%27%2C%2710013%27%2C%2710014%27%2C%2710016%27%2C%2710017%27%2C%2710018%27%2C%2710019%27%2C%2710021%27%2C%2710022%27%2C%2710023%27%2C%2710024%27%2C%2710025%27%2C%2710026%27%2C%2710027%27%2C%2710028%27%2C%2710029%27%2C%2710030%27%2C%2710031%27%2C%2710032%27%2C%2710033%27%2C%2710034%27%2C%2710035%27%2C%2710036%27%2C%2710037%27%2C%2710038%27%2C%2710039%27%2C%2710040%27%2C%2710044%27%2C%2710065%27%2C%2710069%27%2C%2710075%27%2C%2710103%27%2C%2710128%27%2C%2710152%27%2C%2710278%27%2C%2710280%27%2C%2710282%27%2C%2710301%27%2C%2710302%27%2C%2710303%27%2C%2710304%27%2C%2710305%27%2C%2710306%27%2C%2710307%27%2C%2710308%27%2C%2710309%27%2C%2710310%27%2C%2710312%27%2C%2710314%27%2C%2710451%27%2C%2710452%27%2C%2710453%27%2C%2710454%27%2C%2710455%27%2C%2710456%27%2C%2710457%27%2C%2710458%27%2C%2710459%27%2C%2710460%27%2C%2710461%27%2C%2710462%27%2C%2710463%27%2C%2710464%27%2C%2710465%27%2C%2710466%27%2C%2710467%27%2C%2710468%27%2C%2710469%27%2C%2710470%27%2C%2710471%27%2C%2710472%27%2C%2710473%27%2C%2710474%27%2C%2710475%27%2C%2711001%27%2C%2711004%27%2C%2711005%27%2C%2711101%27%2C%2711102%27%2C%2711103%27%2C%2711104%27%2C%2711105%27%2C%2711106%27%2C%2711109%27%2C%2711201%27%2C%2711203%27%2C%2711204%27%2C%2711205%27%2C%2711206%27%2C%2711207%27%2C%2711208%27%2C%2711209%27%2C%2711210%27%2C%2711211%27%2C%2711212%27%2C%2711213%27%2C%2711214%27%2C%2711215%27%2C%2711216%27%2C%2711217%27%2C%2711218%27%2C%2711219%27%2C%2711220%27%2C%2711221%27%2C%2711222%27%2C%2711223%27%2C%2711224%27%2C%2711225%27%2C%2711226%27%2C%2711228%27%2C%2711229%27%2C%2711230%27%2C%2711231%27%2C%2711232%27%2C%2711233%27%2C%2711234%27%2C%2711235%27%2C%2711236%27%2C%2711237%27%2C%2711238%27%2C%2711239%27%2C%2711249%27%2C%2711354%27%2C%2711355%27%2C%2711356%27%2C%2711357%27%2C%2711358%27%2C%2711360%27%2C%2711361%27%2C%2711362%27%2C%2711363%27%2C%2711364%27%2C%2711365%27%2C%2711366%27%2C%2711367%27%2C%2711368%27%2C%2711369%27%2C%2711370%27%2C%2711372%27%2C%2711373%27%2C%2711374%27%2C%2711375%27%2C%2711377%27%2C%2711378%27%2C%2711379%27%2C%2711385%27%2C%2711411%27%2C%2711412%27%2C%2711413%27%2C%2711414%27%2C%2711415%27%2C%2711416%27%2C%2711417%27%2C%2711418%27%2C%2711419%27%2C%2711420%27%2C%2711421%27%2C%2711422%27%2C%2711423%27%2C%2711426%27%2C%2711427%27%2C%2711428%27%2C%2711429%27%2C%2711432%27%2C%2711433%27%2C%2711434%27%2C%2711435%27%2C%2711436%27%2C%2711439%27%2C%2711691%27%2C%2711692%27%2C%2711693%27%2C%2711694%27%2C%2711697%27%29&%24order=zcta5&%24limit=1000",
+      "retrieved_at_utc": "2026-11-17T22:10:32.695704+00:00",
+      "bytes": 8144,
+      "sha256": "dea7a67eb534de5d58c9a74574936969c7d2975b03a81f907b4c340ba9f9dd94"
+    },
+    {
+      "file": "data/raw/tree_status_counts.json",
+      "url": "https://data.cityofnewyork.us/resource/82zj-84is.json?%24select=psstatus%2Cpssite%2Cjurisdiction%2Ccount%28%2A%29+AS+n&%24group=psstatus%2Cpssite%2Cjurisdiction&%24limit=1000&%24order=n+DESC",
+      "retrieved_at_utc": "2026-11-17T22:10:37.574469+00:00",
+      "bytes": 5652,
+      "sha256": "35fd011a1375801ef138ad032200bbcd4bc4df05507cded6021196d43076a15f"
+    },
+    {
+      "file": "data/raw/street_empty_count.json",
+      "url": "https://data.cityofnewyork.us/resource/82zj-84is.json?%24select=count%28%2A%29+AS+n&%24where=pssite+%3D+%27Street%27+AND+psstatus+in+%28%27Empty%27%2C%27Empty+-+DNP%27%29",
+      "retrieved_at_utc": "2026-11-17T22:10:41.613281+00:00",
+      "bytes": 17,
+      "sha256": "f20692fa1d15f99c26e6d82f06e795cb54f2b4389b4f9eb95c62ed1934d4cbf9"
+    },
+    {
+      "file": "data/raw/street_empty_000000.json",
+      "url": "https://data.cityofnewyork.us/resource/82zj-84is.json?%24select=objectid%2Cglobalid%2Cpsstatus%2Cpssite%2Cjurisdiction%2Clatitude%2Clongitude%2Czipcode%2Cboroughcode%2Cwidth%2Clength%2Coverheadutilities%2Ccreateddate%2Cupdateddate%2Cphysicalid&%24where=pssite+%3D+%27Street%27+AND+psstatus+in+%28%27Empty%27%2C%27Empty+-+DNP%27%29&%24order=objectid&%24limit=50000&%24offset=0",
+      "retrieved_at_utc": "2026-11-17T22:10:58.187259+00:00",
+      "bytes": 14341361,
+      "sha256": "0559234de872d16d0d835c669edcbfb3bac1350f88c3c3d821ded519667a4b71"
+    },
+    {
+      "file": "data/raw/street_empty_050000.json",
+      "url": "https://data.cityofnewyork.us/resource/82zj-84is.json?%24select=objectid%2Cglobalid%2Cpsstatus%2Cpssite%2Cjurisdiction%2Clatitude%2Clongitude%2Czipcode%2Cboroughcode%2Cwidth%2Clength%2Coverheadutilities%2Ccreateddate%2Cupdateddate%2Cphysicalid&%24where=pssite+%3D+%27Street%27+AND+psstatus+in+%28%27Empty%27%2C%27Empty+-+DNP%27%29&%24order=objectid&%24limit=50000&%24offset=50000",
+      "retrieved_at_utc": "2026-11-17T22:11:19.359943+00:00",
+      "bytes": 13990140,
+      "sha256": "df92669dbf022f77b487d87308748a5fa01121842d7c37969cc47cbd4b190859"
+    },
+    {
+      "file": "data/raw/street_empty_100000.json",
+      "url": "https://data.cityofnewyork.us/resource/82zj-84is.json?%24select=objectid%2Cglobalid%2Cpsstatus%2Cpssite%2Cjurisdiction%2Clatitude%2Clongitude%2Czipcode%2Cboroughcode%2Cwidth%2Clength%2Coverheadutilities%2Ccreateddate%2Cupdateddate%2Cphysicalid&%24where=pssite+%3D+%27Street%27+AND+psstatus+in+%28%27Empty%27%2C%27Empty+-+DNP%27%29&%24order=objectid&%24limit=50000&%24offset=100000",
+      "retrieved_at_utc": "2026-11-17T22:11:34.626211+00:00",
+      "bytes": 9976323,
+      "sha256": "893bdfbb1e0e65f3fa68964592640ba4f19d802cac475be8e3670be6fe60efdf"
+    },
+    {
+      "file": "data/raw/street_positions_000000.json",
+      "url": "https://data.cityofnewyork.us/resource/82zj-84is.json?%24select=objectid%2Cgeometry%2Clocation&%24where=pssite+%3D+%27Street%27+AND+psstatus+in+%28%27Empty%27%2C%27Empty+-+DNP%27%29&%24order=objectid&%24limit=50000&%24offset=0",
+      "retrieved_at_utc": "2026-11-17T22:15:37.566313+00:00",
+      "bytes": 8091361,
+      "sha256": "549bcafb1c5d31a568f263e05bfa7ad6dfb60b6536c4e7a04abc889e7b78c9c0"
+    },
+    {
+      "file": "data/raw/street_positions_050000.json",
+      "url": "https://data.cityofnewyork.us/resource/82zj-84is.json?%24select=objectid%2Cgeometry%2Clocation&%24where=pssite+%3D+%27Street%27+AND+psstatus+in+%28%27Empty%27%2C%27Empty+-+DNP%27%29&%24order=objectid&%24limit=50000&%24offset=50000",
+      "retrieved_at_utc": "2026-11-17T22:15:46.133331+00:00",
+      "bytes": 8112803,
+      "sha256": "3b0fe9d313b03ee337a80b09ae8fd42227031da6059a9a035c552686f33eeba4"
+    },
+    {
+      "file": "data/raw/street_positions_100000.json",
+      "url": "https://data.cityofnewyork.us/resource/82zj-84is.json?%24select=objectid%2Cgeometry%2Clocation&%24where=pssite+%3D+%27Street%27+AND+psstatus+in+%28%27Empty%27%2C%27Empty+-+DNP%27%29&%24order=objectid&%24limit=50000&%24offset=100000",
+      "retrieved_at_utc": "2026-11-17T22:15:58.389289+00:00",
+      "bytes": 6197016,
+      "sha256": "6470f4767fd9b7301214bcabd9cc5f7baf2ac080d7a25a2f39c1f591de7f3d02"
+    },
+    {
+      "file": "data/raw/trees_metadata_after_geometry.json",
+      "url": "https://data.cityofnewyork.us/api/views/82zj-84is.json",
+      "retrieved_at_utc": "2026-11-17T22:16:23.346712+00:00",
+      "bytes": 70741,
+      "sha256": "ba908306af043542710c849343a0f57d1bda9c0c3d4362c58e492bf2413877db"
+    },
+    {
+      "file": "data/raw/acsdt5y2024-b01003.dat",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b01003.dat",
+      "retrieved_at_utc": "2026-11-17T22:45:43.324947+00:00",
+      "bytes": 18313708,
+      "sha256": "38d1a992bb058d184009b10b9b34987279aee575e4323165cfb5706c69b6ca90"
+    }
+  ],
+  "tree_selected_rows": 137989,
+  "tree_dataset_rows_updated_at": 1792694665
+}

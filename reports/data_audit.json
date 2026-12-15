@@ -1,0 +1,374 @@
+{
+  "snapshot_date": "2026-11-17",
+  "source_counts": {
+    "hvi_regions": 184,
+    "boundary_regions": 221,
+    "population_matches": 181,
+    "street_records": 137989
+  },
+  "status_counts": {
+    "Empty": 136027,
+    "Empty - DNP": 1962
+  },
+  "jurisdiction_counts": {
+    "Unspecified": 135367,
+    "DPR": 2195,
+    "Private": 224,
+    "Green Thumb": 18,
+    "Unknown": 133,
+    "Other Agency": 39,
+    "GI Asset": 3,
+    "DEP": 2,
+    "DOT": 2,
+    "DOE": 5,
+    "NYCHA": 1
+  },
+  "spatial_match_counts": {
+    "unique_boundary": 84316,
+    "boundary_without_hvi": 155,
+    "invalid_or_missing_coordinates": 53455,
+    "outside_boundaries": 63
+  },
+  "unique_objectids": 137989,
+  "missing_globalid": 0,
+  "duplicate_globalids": 0,
+  "shared_coordinate_locations": 12,
+  "original_vs_supplemental_coordinate_differences": 135268,
+  "original_wkt_vs_location_differences": 0,
+  "valid_supplemental_when_original_invalid": 53455,
+  "extra_records_at_shared_coordinates": 12,
+  "postal_zip_comparisons": 82900,
+  "postal_zip_disagreements": 1752,
+  "dimensions": {
+    "missing_nonpositive_or_nonnumeric": 137753,
+    "positive_width_and_length": 236
+  },
+  "source_update_date": "2026-10-22",
+  "hvi_data_update_date": "2024-09-19",
+  "record_updated_date_min": "2015-03-09T04:00:00.000",
+  "record_updated_date_max": "2026-10-19T19:21:00.000",
+  "missing_population_regions": [
+    "10103",
+    "10152",
+    "10278"
+  ],
+  "nonpositive_population_regions": [],
+  "cross_city_regions": [
+    "10470",
+    "11001"
+  ],
+  "repaired_boundary_regions": [],
+  "primary_region_count": 179,
+  "primary_population_2020": 8777317,
+  "primary_candidates": 82656,
+  "primary_confirmed_dpr_candidates": 1103,
+  "hvi_levels_in_primary": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "exclusion_rows": [
+    {
+      "zcta": "10103",
+      "hvi": 1,
+      "population_2020": null,
+      "counties": [
+        "36061"
+      ],
+      "outside_nyc_land_fraction": 0.0,
+      "has_boundary": true,
+      "candidate_empty_all_jurisdictions": 3,
+      "candidate_empty_dpr_or_unspecified": 3,
+      "candidate_empty_confirmed_dpr": 0,
+      "candidate_empty_unspecified_jurisdiction": 3,
+      "empty_dnp": 0,
+      "exclude_from_population_analysis": [
+        "missing_population"
+      ]
+    },
+    {
+      "zcta": "10152",
+      "hvi": 2,
+      "population_2020": null,
+      "counties": [
+        "36061"
+      ],
+      "outside_nyc_land_fraction": 0.0,
+      "has_boundary": true,
+      "candidate_empty_all_jurisdictions": 2,
+      "candidate_empty_dpr_or_unspecified": 2,
+      "candidate_empty_confirmed_dpr": 0,
+      "candidate_empty_unspecified_jurisdiction": 2,
+      "empty_dnp": 0,
+      "exclude_from_population_analysis": [
+        "missing_population"
+      ]
+    },
+    {
+      "zcta": "10278",
+      "hvi": 1,
+      "population_2020": null,
+      "counties": [
+        "36061"
+      ],
+      "outside_nyc_land_fraction": 0.0,
+      "has_boundary": true,
+      "candidate_empty_all_jurisdictions": 0,
+      "candidate_empty_dpr_or_unspecified": 0,
+      "candidate_empty_confirmed_dpr": 0,
+      "candidate_empty_unspecified_jurisdiction": 0,
+      "empty_dnp": 0,
+      "exclude_from_population_analysis": [
+        "missing_population"
+      ]
+    },
+    {
+      "zcta": "10470",
+      "hvi": 3,
+      "population_2020": 16686,
+      "counties": [
+        "36005",
+        "36119"
+      ],
+      "outside_nyc_land_fraction": 0.01916158131987842,
+      "has_boundary": true,
+      "candidate_empty_all_jurisdictions": 309,
+      "candidate_empty_dpr_or_unspecified": 307,
+      "candidate_empty_confirmed_dpr": 32,
+      "candidate_empty_unspecified_jurisdiction": 275,
+      "empty_dnp": 1,
+      "exclude_from_population_analysis": [
+        "cross_city_boundary"
+      ]
+    },
+    {
+      "zcta": "11001",
+      "hvi": 3,
+      "population_2020": 27662,
+      "counties": [
+        "36059",
+        "36081"
+      ],
+      "outside_nyc_land_fraction": 0.8838775292961706,
+      "has_boundary": true,
+      "candidate_empty_all_jurisdictions": 161,
+      "candidate_empty_dpr_or_unspecified": 160,
+      "candidate_empty_confirmed_dpr": 0,
+      "candidate_empty_unspecified_jurisdiction": 160,
+      "empty_dnp": 0,
+      "exclude_from_population_analysis": [
+        "cross_city_boundary"
+      ]
+    }
+  ],
+  "issue_examples": {
+    "boundary_without_hvi": [
+      {
+        "objectid": "159232",
+        "zctas": [
+          "11371"
+        ],
+        "latitude": 40.771374348526514,
+        "longitude": -73.88898103735222
+      },
+      {
+        "objectid": "233873",
+        "zctas": [
+          "11040"
+        ],
+        "latitude": 40.744846370092866,
+        "longitude": -73.70201860154882
+      },
+      {
+        "objectid": "240416",
+        "zctas": [
+          "11040"
+        ],
+        "latitude": 40.75049382428843,
+        "longitude": -73.70310924798184
+      },
+      {
+        "objectid": "241592",
+        "zctas": [
+          "11040"
+        ],
+        "latitude": 40.750479112627495,
+        "longitude": -73.70317902234466
+      },
+      {
+        "objectid": "246626",
+        "zctas": [
+          "11451"
+        ],
+        "latitude": 40.703901555417,
+        "longitude": -73.79386446234955
+      },
+      {
+        "objectid": "255385",
+        "zctas": [
+          "11040"
+        ],
+        "latitude": 40.75076143680139,
+        "longitude": -73.70435393800396
+      },
+      {
+        "objectid": "255397",
+        "zctas": [
+          "11040"
+        ],
+        "latitude": 40.75173364702777,
+        "longitude": -73.70611446082644
+      },
+      {
+        "objectid": "283673",
+        "zctas": [
+          "11040"
+        ],
+        "latitude": 40.74797241667277,
+        "longitude": -73.70345146350766
+      },
+      {
+        "objectid": "307561",
+        "zctas": [
+          "11040"
+        ],
+        "latitude": 40.75214032148013,
+        "longitude": -73.70529827360305
+      },
+      {
+        "objectid": "403264",
+        "zctas": [
+          "11040"
+        ],
+        "latitude": 40.74515736985019,
+        "longitude": -73.70226938363379
+      }
+    ],
+    "invalid_or_missing_coordinates": [
+      {
+        "objectid": "178033",
+        "zctas": [],
+        "latitude": 40.11248846910597,
+        "longitude": -77.51985432010186
+      },
+      {
+        "objectid": "178037",
+        "zctas": [],
+        "latitude": 40.11248847612599,
+        "longitude": -77.51985502781484
+      },
+      {
+        "objectid": "178430",
+        "zctas": [],
+        "latitude": 40.11248888163892,
+        "longitude": -77.51985400549393
+      },
+      {
+        "objectid": "178437",
+        "zctas": [],
+        "latitude": 40.11248873255828,
+        "longitude": -77.51985445823391
+      },
+      {
+        "objectid": "178836",
+        "zctas": [],
+        "latitude": 40.11248855238374,
+        "longitude": -77.51985437052714
+      },
+      {
+        "objectid": "178838",
+        "zctas": [],
+        "latitude": 40.112488692890935,
+        "longitude": -77.51985431041723
+      },
+      {
+        "objectid": "181639",
+        "zctas": [],
+        "latitude": 40.11248883110646,
+        "longitude": -77.51985452780595
+      },
+      {
+        "objectid": "182436",
+        "zctas": [],
+        "latitude": 40.11248883129616,
+        "longitude": -77.51985452771213
+      },
+      {
+        "objectid": "184037",
+        "zctas": [],
+        "latitude": 40.112488469675114,
+        "longitude": -77.51985502561656
+      },
+      {
+        "objectid": "184051",
+        "zctas": [],
+        "latitude": 40.112489222721706,
+        "longitude": -77.51985399246291
+      }
+    ],
+    "outside_boundaries": [
+      {
+        "objectid": "283342",
+        "zctas": [],
+        "latitude": 40.77676601903195,
+        "longitude": -73.92354046548391
+      },
+      {
+        "objectid": "283344",
+        "zctas": [],
+        "latitude": 40.77682198808544,
+        "longitude": -73.92350749197783
+      },
+      {
+        "objectid": "1615251",
+        "zctas": [],
+        "latitude": 40.62006034232438,
+        "longitude": -73.82520205363515
+      },
+      {
+        "objectid": "1615252",
+        "zctas": [],
+        "latitude": 40.62030601177556,
+        "longitude": -73.82530387127899
+      },
+      {
+        "objectid": "1615253",
+        "zctas": [],
+        "latitude": 40.620384270297556,
+        "longitude": -73.82533383227381
+      },
+      {
+        "objectid": "1628254",
+        "zctas": [],
+        "latitude": 40.7814104352709,
+        "longitude": -73.918297529869
+      },
+      {
+        "objectid": "1628255",
+        "zctas": [],
+        "latitude": 40.7814752386105,
+        "longitude": -73.91839131257052
+      },
+      {
+        "objectid": "1628257",
+        "zctas": [],
+        "latitude": 40.7817388957198,
+        "longitude": -73.9187661102871
+      },
+      {
+        "objectid": "1628258",
+        "zctas": [],
+        "latitude": 40.78180221478079,
+        "longitude": -73.91885580338017
+      },
+      {
+        "objectid": "1628260",
+        "zctas": [],
+        "latitude": 40.78213524628761,
+        "longitude": -73.91932755910531
+      }
+    ]
+  }
+}

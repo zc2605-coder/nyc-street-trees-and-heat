@@ -1,0 +1,115 @@
+{
+  "quartile_cutoffs": {
+    "original": 45.99816648936665,
+    "fallback": 87.13560536954986,
+    "dpr_only": 0.20933404894177743,
+    "fallback_dpr": 0.3806413903757902
+  },
+  "areas": {
+    "10453": {
+      "population_2020": 81951,
+      "hvi": 5,
+      "records": {
+        "original": 205,
+        "fallback": 433,
+        "dpr_only": 4,
+        "fallback_dpr": 4
+      },
+      "per_10000": {
+        "original": 25.014947956705836,
+        "fallback": 52.83645105001769,
+        "dpr_only": 0.48809654549669923,
+        "fallback_dpr": 0.48809654549669923
+      },
+      "rank_from_fewest": {
+        "original": 18,
+        "fallback": 23,
+        "dpr_only": 78,
+        "fallback_dpr": 53
+      },
+      "added_by_fallback": 228,
+      "share_added": 0.5265588914549654,
+      "blank_manager": 429,
+      "unknown_manager": 0,
+      "most_repeated_fallback_pair": {
+        "latitude": 40.857729,
+        "longitude": -73.913045,
+        "count": 14,
+        "example_objectids": [
+          12300611,
+          12300613
+        ]
+      }
+    },
+    "10456": {
+      "population_2020": 93412,
+      "hvi": 5,
+      "records": {
+        "original": 429,
+        "fallback": 683,
+        "dpr_only": 8,
+        "fallback_dpr": 16
+      },
+      "per_10000": {
+        "original": 45.92557701365992,
+        "fallback": 73.11694428981288,
+        "dpr_only": 0.8564210165717466,
+        "fallback_dpr": 1.7128420331434933
+      },
+      "rank_from_fewest": {
+        "original": 45,
+        "fallback": 33,
+        "dpr_only": 103,
+        "fallback_dpr": 119
+      },
+      "added_by_fallback": 254,
+      "share_added": 0.3718887262079063,
+      "blank_manager": 667,
+      "unknown_manager": 0,
+      "most_repeated_fallback_pair": {
+        "latitude": 40.835738,
+        "longitude": -73.913395,
+        "count": 30,
+        "example_objectids": [
+          3827756,
+          3827757
+        ]
+      }
+    },
+    "10462": {
+      "population_2020": 84655,
+      "hvi": 5,
+      "records": {
+        "original": 200,
+        "fallback": 722,
+        "dpr_only": 23,
+        "fallback_dpr": 95
+      },
+      "per_10000": {
+        "original": 23.625302699190833,
+        "fallback": 85.28734274407891,
+        "dpr_only": 2.716909810406946,
+        "fallback_dpr": 11.222018782115645
+      },
+      "rank_from_fewest": {
+        "original": 16,
+        "fallback": 43,
+        "dpr_only": 159,
+        "fallback_dpr": 172
+      },
+      "added_by_fallback": 522,
+      "share_added": 0.7229916897506925,
+      "blank_manager": 627,
+      "unknown_manager": 0,
+      "most_repeated_fallback_pair": {
+        "latitude": 40.833331,
+        "longitude": -73.843398,
+        "count": 14,
+        "example_objectids": [
+          3222709,
+          3230466
+        ]
+      }
+    }
+  }
+}

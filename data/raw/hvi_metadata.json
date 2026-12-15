@@ -1,0 +1,235 @@
+{
+  "id" : "4mhf-duep",
+  "name" : "Heat Vulnerability Index Rankings",
+  "assetType" : "dataset",
+  "attribution" : "Department of Health and Mental Hygiene (DOHMH)",
+  "attributionLink" : "https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/climate/?id=2411#display=summary",
+  "averageRating" : 0,
+  "category" : "Health",
+  "createdAt" : 1718641147,
+  "description" : "The Heat Vulnerability Index (HVI) shows neighborhoods whose residents are more at risk for dying during and immediately following extreme heat. It uses a statistical model to summarize the most important social and environmental factors that contribute to neighborhood heat risk. The factors included in the HVI are surface temperature, green space, access to home air conditioning, and the percentage of residents who are low-income or non-Latinx Black. Differences in these risk factors across neighborhoods are rooted in past and present racism.  Neighborhoods are scored from 1 (lowest risk) to 5 (highest risk) by summing the following factors and assigning them into 5 groups (quintiles):                                                                                                                                                                     \n<br>Median Household Income (American Community Survey 5 year estimate, 2016-2020)\nPercent vegetative cover (trees, shrubs or grass) (2017 LiDAR, NYC DOITT)\nPercent of population reported as Non-Hispanic Black on Census 2020\nAverage surface temperature Fahrenheit from ECOSSTRESS thermal imaging, August 27,2020\nPercent of households reporting Air Conditioning access, Housing ad Vacancy Survey, 2017",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 7160,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 40623596,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1718651292,
+  "publicationGroup" : 19551072,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1726755367,
+  "tableId" : 19551072,
+  "totalTimesRated" : 0,
+  "viewCount" : 16332,
+  "viewLastModified" : 1776777649,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1726755475,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6556130,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1726755456,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "reviewer" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1726755475,
+      "failureCount" : 0,
+      "startedAt" : 1726755475,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 593795334,
+    "name" : "ZIP Code Tabulation Area (ZCTA) 2020",
+    "dataTypeName" : "text",
+    "description" : "ZCTAs are a geographic product of the U.S. Census Bureau created to allow mapping, display, and geographic analyses of the United States Postal Service (USPS) ZIP Codes.",
+    "fieldName" : "zcta20",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 153064106,
+    "cachedContents" : {
+      "non_null" : "184",
+      "largest" : "11697",
+      "null" : "0",
+      "top" : [ {
+        "item" : "10310",
+        "count" : "1"
+      }, {
+        "item" : "10016",
+        "count" : "1"
+      }, {
+        "item" : "11203",
+        "count" : "1"
+      }, {
+        "item" : "11415",
+        "count" : "1"
+      }, {
+        "item" : "11109",
+        "count" : "1"
+      }, {
+        "item" : "11422",
+        "count" : "1"
+      }, {
+        "item" : "11412",
+        "count" : "1"
+      }, {
+        "item" : "11216",
+        "count" : "1"
+      }, {
+        "item" : "11419",
+        "count" : "1"
+      }, {
+        "item" : "11385",
+        "count" : "1"
+      }, {
+        "item" : "10471",
+        "count" : "1"
+      }, {
+        "item" : "10458",
+        "count" : "1"
+      }, {
+        "item" : "11358",
+        "count" : "1"
+      }, {
+        "item" : "11354",
+        "count" : "1"
+      }, {
+        "item" : "10307",
+        "count" : "1"
+      }, {
+        "item" : "11363",
+        "count" : "1"
+      }, {
+        "item" : "11005",
+        "count" : "1"
+      }, {
+        "item" : "10037",
+        "count" : "1"
+      }, {
+        "item" : "10005",
+        "count" : "1"
+      }, {
+        "item" : "11439",
+        "count" : "1"
+      } ],
+      "smallest" : "10001",
+      "count" : "184",
+      "cardinality" : "184"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ",",
+      "align" : "center"
+    }
+  }, {
+    "id" : 593795333,
+    "name" : "Heat Vulnerability Index (HVI)",
+    "dataTypeName" : "number",
+    "description" : "Quintiles of heat vulnerability index, a measure of neighborhood risk of dying on extreme heat days.  ",
+    "fieldName" : "hvi",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 153064105,
+    "cachedContents" : {
+      "non_null" : "184",
+      "largest" : "5",
+      "null" : "0",
+      "top" : [ {
+        "item" : "5",
+        "count" : "37"
+      }, {
+        "item" : "1",
+        "count" : "37"
+      }, {
+        "item" : "2",
+        "count" : "37"
+      }, {
+        "item" : "4",
+        "count" : "37"
+      }, {
+        "item" : "3",
+        "count" : "36"
+      } ],
+      "smallest" : "1",
+      "count" : "184",
+      "cardinality" : "5"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ",",
+      "align" : "center"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "attachments" : [ {
+      "filename" : "Heat Vulnerability Index Ratings_Data_Dictionary.xlsx",
+      "assetId" : "2f498db9-49c0-47f3-a9fa-0d9380aef1df",
+      "name" : "Heat Vulnerability Index Ratings_Data_Dictionary.xlsx"
+    } ],
+    "custom_fields" : {
+      "Update" : {
+        "Automation" : "No",
+        "Update Frequency Details" : "3 - 5 years depending on frequency of update of component datasets",
+        "Date Made Public" : "9/19/2024",
+        "Update Frequency" : "As needed",
+        "Data Change Frequency" : "As Needed"
+      },
+      "Dataset Information" : {
+        "Agency" : "Department of Health and Mental Hygiene (DOHMH)"
+      }
+    },
+    "rowLabel" : "ZIP Code Tabulation Area (ZCTA)",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "heat", "mortality", "air conditioning", "land cover", "poverty", "temperature", "urban heat island", "climate change", "climate" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

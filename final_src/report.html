@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where could NYC plant its next 1,000 street trees? | A neighborhood analysis</title>
+<style>
+{{STYLES}}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{font-size:18px;line-height:1.56}
+.wrap{width:min(1110px,91%);margin-inline:auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:15px;font-weight:500;padding-block:23px;border-bottom:1px solid #66817b;flex-wrap:wrap}
+nav div{display:flex;gap:23px;flex-wrap:wrap}
+header{background:#103f36;color:#fbfaf0}
+header a{color:#d3ecdf}header nav a{text-decoration:none}header nav a:hover{text-decoration:underline}
+.intro{padding:55px 0 58px;display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+h1{font-size:clamp(44px,5.3vw,72px);letter-spacing:-.05em;font-weight:550;line-height:1.045}
+.intro p{font-size:21px;color:#ddede4;line-height:1.44}
+.intro p+p{margin-top:17px}
+section{padding-block:60px;border-bottom:1px solid var(--rule)}
+h2{font-size:clamp(31px,3.4vw,46px);line-height:1.1;font-weight:570;letter-spacing:-.036em;text-wrap:balance}
+h3{font-size:24px;line-height:1.22;font-weight:600;letter-spacing:-.017em}
+h2+p,.lead{font-size:21px;line-height:1.46;margin-top:17px;max-width:890px}
+p+p{margin-top:1em}
+strong{font-weight:620}
+.cols{display:grid;grid-template-columns:1.04fr 1fr;gap:50px;align-items:center;margin-top:34px}
+.cols>*,.maplayout>*{min-width:0}
+.medium{max-width:865px;margin-top:22px}
+.chart{font-size:18px;line-height:1.28;margin-top:20px}
+.chart .pairs{--label:23%}
+.chart .legend{font-size:.95em}
+.chart .legend span{gap:.5em}
+.chart .pairs .bar{height:1.12em}
+figcaption,.note{color:var(--stone);font-size:15px;line-height:1.45;margin-top:12px}
+.figure{margin:30px 0 0;padding:23px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.figure h3{font-size:20px}.figure+.note{margin-top:16px}
+.mainstory{max-width:904px}
+.ranks{font-size:19px}
+#allocation .chart{font-size:19px}
+.figure .pairs{--label:24%}
+.hl{color:var(--rust)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:17px;line-height:1.3}
+th,td{text-align:right;border-bottom:1px solid var(--rule);padding:13px 12px}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th:last-child,td:last-child{padding-right:3px}
+thead th{color:var(--stone);font-size:15px;vertical-align:bottom;font-weight:550}
+tfoot th,tfoot td{font-weight:620;border-bottom:0}
+.tableholder{max-width:100%;overflow:auto}
+.summarytable{margin-top:27px}
+.summarytable table{font-size:19px}
+.summarytable td:last-child,.summarytable thead th:last-child{font-weight:650;color:var(--pine)}
+.summarytable tr:last-child td{border-bottom:1px solid var(--rule)}
+details{padding:15px 0;font-size:17px}
+summary{font-weight:570;color:var(--pine);cursor:pointer}
+details p,details table{margin-top:15px}
+details+details{border-top:1px solid var(--rule)}
+#gap{background:#edf3ea}
+#gap .figure{border-color:#adc4b4}
+#gap .chart .pairs{--label:15%}
+#gap .chart{font-size:19px}
+#gap .chart .bar{height:1em}
+#gap .legend span:first-child i,#gap .bar:first-child{background:var(--rust)}
+#gap .legend span:last-child i,#gap .bar+.bar{background:var(--pine)}
+.controls{display:flex;align-items:end;justify-content:start;gap:16px;flex-wrap:wrap;padding:25px 0 21px;border-bottom:1px solid var(--rule)}
+label{display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:560;line-height:1.2}
+select,button{background:var(--paper);color:var(--ink);border:1px solid #99aaa1;padding:9px 11px;border-radius:4px;font-size:16px;font-weight:450;min-height:42px}
+select{max-width:100%}
+button:hover{background:var(--wash)}button:active{background:#dae8db}
+button.solid{background:var(--pine);border:1px solid var(--pine);color:white}
+button.solid:hover{background:#095247}
+.maplayout{display:grid;grid-template-columns:1.75fr 1fr;gap:34px;margin-top:26px}
+#mapbox{position:relative;background:#f0f4ee;overflow:hidden;display:flex;align-items:center;justify-content:center;height:515px}
+.geography{width:100%;height:98%}
+.geography path[data-i]{cursor:pointer;transition:fill .12s}
+.geography path[data-i]:hover{stroke:#0e2626;stroke-width:3}
+.geography path.chosen{stroke:#081b20;stroke-width:4px;paint-order:fill stroke}
+.maptools{position:absolute;top:12px;left:12px;display:flex;gap:5px}
+.maptools button{min-height:34px;font-size:14px;padding:5px 9px;background:#fffef8}
+#mapkey{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;line-height:1.32;margin-top:12px}
+#mapkey span{display:inline-flex;gap:6px;align-items:center}#mapkey i{display:inline-block;width:16px;height:13px}
+#mapkey .heatkey{font-size:15px}
+#mapkey .heatkey i{width:24px;height:20px;text-align:center}
+#mapkey b{width:100%;font-weight:600}
+#tip{position:absolute;background:#0e3731;color:white;font-size:14px;z-index:3;padding:6px 9px;border-radius:3px;pointer-events:none;max-width:240px;line-height:1.4}
+aside label select{width:100%;font-size:18px}
+.quick{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 21px}
+.quick button{font-size:15px;min-height:32px;padding:6px 12px}
+.quick button.active{background:var(--pine);color:white;border-color:var(--pine)}
+#detail h3{margin-top:8px;font-size:29px}
+#detail table{margin-top:8px;font-size:16px}
+#detail td,#detail th{padding-block:8px}
+#detail td{font-weight:600}
+#detail .em td,#detail .em th{color:#006252;font-weight:650}
+#detail p{font-size:16px;margin:9px 0}
+#detail .sub{color:var(--stone);font-size:15px}
+#totals{background:var(--wash);padding:15px 18px;font-size:17px;line-height:1.5;margin:16px 0}
+.downloads{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.downloads .note{margin:0;max-width:700px}
+#lookup .tableholder{max-height:410px}
+#lookup table{font-size:15px}#lookup thead{position:sticky;top:0;background:var(--paper)}
+#lookup tbody button{border:0;min-height:24px;text-decoration:underline;font-size:15px;color:var(--pine);padding:1px}
+#lookup th,#lookup td{padding-block:8px}
+#lookup thead th{font-size:14px}
+#methods h3{margin-top:26px;margin-bottom:10px}
+#methods section{padding:0}
+#methods p,#methods li{max-width:910px}
+ul{padding-left:1.25em}li{margin:.44em 0}
+footer{padding:20px 0 35px;font-size:15px;color:var(--stone)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:900px){
+.intro,.cols,.maplayout{grid-template-columns:1fr;gap:24px}
+.intro{padding:40px 0}
+h1{max-width:680px}
+.intro p,.lead,h2+p{font-size:19px}
+section{padding-block:44px}
+#mapbox{height:min(80vw,495px)}
+.controls label{min-width:40%;flex-grow:1}
+#detail table{max-width:550px}
+}
+@media(max-width:600px){
+body{font-size:16px}nav{font-size:14px;gap:10px;padding-block:18px}nav div{gap:12px 17px}
+.wrap{width:90%}section{padding-block:36px}
+.intro p,.lead,h2+p{font-size:18px}
+.figure{padding:18px 0;margin-top:23px}
+h1{font-size:clamp(37px,10vw,50px)}
+h3,.figure h3{font-size:19px}
+.chart,#gap .chart,#allocation .chart{font-size:14px}
+.chart .pairs,.figure .pairs{--label:29%;padding-right:2.85em}
+.chart .legend{font-size:13px}
+.chart .rtrack{height:3.65em}.chart .rank-grid{grid-template-columns:3.9em 1fr;padding-right:1em}
+.rhead{font-size:11px}.rlabel{font-size:12px}
+.chart .bar b{font-size:.9em}
+#gap .chart .pairs{--label:19%}
+th,td{padding:10px 5px}thead th{font-size:12px}table,.summarytable table{font-size:14px}
+.summarytable th:first-child{width:34%}
+.controls label{min-width:100%}
+.maptools{left:5px;top:5px}.maptools button{font-size:12px;min-height:30px}
+#mapbox{height:93vw}
+.geography{height:89%}
+#lookup table{min-width:630px}
+#methods details,details{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+@page{size:letter;margin:15mm}
+body{font-size:11pt;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.wrap{width:100%}nav div,.maptools,.quick,.downloads,#lookup,footer a,#tip{display:none}
+header{background:white;color:var(--ink)}header .intro p,header a{color:var(--ink)}
+.intro{padding:20px 0 0;display:block}.intro h1{font-size:32pt;margin-bottom:15px}
+.intro p,h2+p,.lead{font-size:13pt}
+h2{font-size:21pt}section{padding-block:25px}h2,h3,summary{break-after:avoid}
+figure,table,.figure,.chart,.maplayout,#detail{break-inside:avoid}
+.maplayout{grid-template-columns:1.4fr 1fr;gap:15px}#mapbox{height:300px}
+.chart,#gap .chart,#allocation .chart{font-size:14px}
+.controls{gap:6px;padding:10px 0}.controls select,aside select{font-size:11px;padding:3px;min-height:20px}
+p{orphans:3;widows:3}details{font-size:11pt}
+}
+</style>
+</head>
+<body id="top">
+<header>
+<div class="wrap">
+<nav><span>New York City &nbsp; / &nbsp; Street trees and heat</span><div><a href="#findings">Findings</a><a href="#gap">Local targets</a><a href="#explore">Explore the map</a><a href="#methods">Data and methods</a></div></nav>
+<div class="intro"><h1>Where could NYC plant its next 1,000 street trees?</h1>
+<div><p>New York City aims for <a href="https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf#page=9">30% tree canopy by 2040</a>. For someone waiting at a bus stop in July, what matters is whether a tree shades that particular sidewalk.</p>
+<p>What happens if the city follows its list of empty planting spaces? Three high-risk Bronx areas get <strong>9 slots</strong> in our simulation, down from <strong>30</strong> under a population-based rule.</p></div></div>
+</div>
+</header>
+<main>
+<section id="findings"><div class="wrap">
+<h2>Citywide totals hide a local difference</h2>
+<p class="lead">Tree canopy covered 23.4% of NYC’s land in 2021. The <a href="https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf#page=10">city’s Urban Forest Plan</a> warns that neighborhoods with the greatest need often have fewer places where planting is straightforward.</p>
+<p class="medium">NYC Parks <a href="https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-announces-most-trees-planted-in-a-decade">planted 18,261 trees in fiscal year 2026</a>, prioritizing neighborhoods vulnerable to extreme heat. Could allocating trees by recorded vacancies steer them away from some of those neighborhoods?</p>
+<p class="medium">We tested three rules for <strong>1,000 hypothetical street-tree slots</strong> across 179 census ZIP code areas. The city’s 2040 goal measures the share of land covered by tree crowns. Our simulation compares who receives planting slots. It does not predict future canopy coverage.</p>
+<div class="summarytable tableholder">
+<table><thead><tr><th>Allocation rule</th><th>All 37 highest-risk areas</th><th>Three Bronx areas within that group</th></tr></thead>
+<tbody id="summary"></tbody></table>
+</div>
+<p class="note">Simulated slots out of 1,000, using the original map points. Counts include NYC Parks and unknown managers. The three Bronx areas are 10453, 10456 and 10462.</p>
+<p class="medium">The first two rules send almost the same number of slots to the highest-risk group. But allocating by listed spaces cuts the three Bronx areas’ share by <strong>70%</strong>. These areas have comparatively few recorded spaces per resident under both ways of mapping the inventory.</p>
+<details><summary>How does each rule divide 1,000 slots?</summary>
+<p>We divided slots in proportion to each area’s population or its share of the listed spaces. The third rule starts with the highest risk level and divides slots by population within that level. It moves to the next level only when the current one runs out of records. All rules allow at most one slot per eligible record. A slot represents a potential assignment that still needs a site check.</p>
+</details>
+</div></section>
+<section><div class="wrap">
+<h2>Which areas have fewer spaces per resident?</h2>
+<p class="lead">The city’s Heat Vulnerability Index (HVI) ranks neighborhoods from 1 to 5 by their relative risk of heat-related death. We compared the lowest and highest groups. The answer changed when we tried a second way to locate records.</p>
+<figure class="figure"><h3>Listed street-tree spaces per 10,000 residents</h3>
+<div class="chart" id="group"></div>
+<figcaption>Each bar uses the group’s total number of listed spaces divided by its total population, multiplied by 10,000. Both methods include records with NYC Parks or an unknown manager.</figcaption></figure>
+<div class="cols">
+<div><h3>Where the fallback coordinates come from</h3>
+<p style="margin-top:12px">We used three location fields from NYC Parks’ <a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">Forestry Planting Spaces</a>. We used the original map point, <strong>Geometry</strong>, first. It placed 82,656 eligible records.</p>
+<p>The supplemental coordinates are the <strong>Latitude</strong> and <strong>Longitude</strong> columns in that same row. We used this fallback only when the original point failed to identify a single census area, and only if those columns gave one match.</p>
+<p>That located 52,203 more existing records, bringing the total to 134,859.</p></div>
+<div><h3>Why the comparison flipped</h3>
+<p style="margin-top:12px">The number of mapped records rose by <strong>117%</strong> in the lowest-risk group and <strong>60%</strong> in the highest. That difference was enough to reverse the ranking.</p>
+<p>The published documentation does not explain how the two columns were populated. In 10456, 30 additional records share a single coordinate pair. Greater coverage alone cannot establish greater accuracy.</p></div>
+</div>
+<details><summary>See all five risk groups and the result for a typical area</summary>
+<div class="tableholder"><table><thead><tr><th>HVI</th><th>Areas</th><th>Map points</th><th>With fallback</th><th>Median with fallback</th></tr></thead><tbody id="tiers"></tbody></table></div>
+<p>Rates are per 10,000 residents. Giving each area equal weight changes the question. With fallback coordinates, the median area in the highest-risk group has 137.3 spaces per 10,000, compared with 76.6 in the lowest-risk group. The reversal above applies to pooled rates, which give more weight to populous areas.</p></details>
+</div></section>
+<section><div class="wrap">
+<h2>Three Bronx areas stay in the lowest quarter</h2>
+<p class="lead">We ranked all 179 areas from fewest to most listed spaces per resident. Six highest-risk areas fell in the bottom quarter using map points alone. Four did with the extra fields. Three appeared on both lists.</p>
+<figure class="figure"><h3>Rank among 179 areas, from fewest spaces per resident</h3>
+<div class="chart ranks" id="ranks"></div>
+<figcaption>The chart shows the first 60 ranks. The shaded area covers ranks 1–45. The cutoff rose from 46.0 to 87.1 records per 10,000 when we added the fallback locations.</figcaption></figure>
+<p class="medium">All three areas warrant a closer look. In 10462, the count rose from 200 to 722 and the rank moved from 16 to 43, close to the cutoff. Restricting the inventory to entries that explicitly list NYC Parks as manager moves all three outside the lowest quarter under both methods.</p>
+<div class="tableholder summarytable"><table><thead><tr><th>Bronx area</th><th>Residents in 2020</th><th>Map points only</th><th>Added by fallback</th><th>Combined records</th></tr></thead><tbody id="bronx"></tbody></table></div>
+<p class="note">Of 1,838 combined records, 1,723 have a blank manager field. A site survey could distinguish gaps in the inventory from physical limits on planting.</p>
+</div></section>
+<section id="gap"><div class="wrap">
+<h2>Why 115 records leave 62 of 122 slots unmatched</h2>
+<p class="lead">Suppose planners want to keep the risk-first targets for each Bronx area. Now count only spaces that name NYC Parks as manager, using both location fields. The three areas together look just seven records short.</p>
+<figure class="figure"><h3>Target slots and Parks-listed records in each area</h3>
+<div class="chart" id="gaps"></div>
+<figcaption>The targets use all candidate records, including unknown managers. The second bar counts records that name NYC Parks after the fallback check. Each record can cover one local slot.</figcaption></figure>
+<p class="medium"><strong>10453 needs 34 more documented spaces. 10456 needs 28.</strong> In 10462, only 40 of the 95 Parks-listed records can cover its own 40-slot target. The other 55 cannot fill a gap in a different neighborhood without moving the planned trees.</p>
+<p class="medium">That leaves <strong>62 local slots</strong> to verify or reconsider. Across all 37 highest-risk areas, 582 of 1,000 slots lack a matching Parks-listed record in their target area. The shortfall could reflect missing information, so neighborhood groups could start by checking the records below.</p>
+<details><summary>Which records should a field team check first?</summary>
+<ul>
+<li><strong>10453.</strong> Of 433 records, only four name NYC Parks. Check the missing management entries against agency records before setting a planting target.</li>
+<li><strong>10456.</strong> Thirty added records share the same coordinate pair. Compare records 3827756 and 3827757 with a street plan to see whether they represent distinct planting spaces.</li>
+<li><strong>10462.</strong> The fallback fields supply 522 of 722 records. Check their street locations before relying on this apparent surplus.</li>
+</ul></details>
+</div></section>
+<section id="allocation"><div class="wrap">
+<h2>What if planners can move the slots?</h2>
+<p class="lead">We also reran each rule after excluding records without a named manager. This lets the simulation move slots to other areas. The two charts below use the original map points so only the management rule changes.</p>
+<figure class="figure"><h3>Slots for all 37 highest-risk areas out of 1,000 citywide</h3><div id="city" class="chart"></div>
+<figcaption>Under the risk-first rule, the highest-risk group has 326 records naming NYC Parks. The remaining 674 slots go to lower risk levels.</figcaption></figure>
+<figure class="figure"><h3>Slots for the three Bronx areas out of the same 1,000</h3><div id="local" class="chart"></div>
+<figcaption>The horizontal scale here runs to 140 to make the smaller local totals readable. Under the risk-first rule, these three areas together receive 35 slots when records must name NYC Parks.</figcaption></figure>
+<p class="medium">The population rule can give these areas <em>more</em> slots under the stricter filter. Many other places run out of documented spaces first. The simulation redistributes their remaining slots among areas that still have eligible records.</p>
+</div></section>
+<section id="explore"><div class="wrap">
+<h2>Explore all 179 areas</h2>
+<p class="lead">Pick an area on the map or from the menu. Try switching the manager filter for 10453, then compare it with 10462. These controls change only this section.</p>
+<div class="controls">
+<label>Map measure<select id="metric"><option value="risk">Heat vulnerability</option><option value="rate" selected>Spaces per 10,000</option><option value="slots">Allocated slots</option><option value="gap">Unmatched local targets</option></select></label>
+<label>Location method<select id="location"><option value="original">Map points only</option><option value="fallback">With fallback coordinates</option></select></label>
+<label>Manager filter<select id="manager"><option value="all">NYC Parks or unknown</option><option value="parks">NYC Parks only</option></select></label>
+<label>Allocation rule<select id="rule"><option value="population">By population</option><option value="capacity">By listed spaces</option><option value="priority" selected>Highest risk first</option></select></label>
+<button id="reset">Reset</button>
+</div>
+<div class="maplayout">
+<figure>
+<div id="mapbox">
+{{MAP}}
+<div class="maptools"><button id="zoom">Zoom to area</button><button id="full">All NYC</button></div>
+<div id="tip" hidden></div></div>
+<div id="mapkey"></div>
+<figcaption id="mapnote"></figcaption>
+</figure>
+<aside>
+<label>Selected census ZIP code area<select id="area"></select></label>
+<div class="quick" aria-label="Select a Bronx area"><button data-pick="10453">10453</button><button data-pick="10456">10456</button><button data-pick="10462">10462</button></div>
+<div id="detail" aria-live="polite"></div>
+</aside>
+</div>
+<p id="totals" aria-live="polite"></p>
+<div class="downloads"><p class="note">Download all 179 areas with the current location and management filters, all three allocations and the fixed-target comparison.</p><button id="csv" class="solid">Download data (CSV)</button></div>
+<details id="lookup"><summary>View all areas in a table</summary><div class="tableholder">
+<table><thead><tr><th>Area</th><th>HVI</th><th>Residents</th><th>Spaces</th><th>Per 10,000</th><th>By population</th><th>By spaces</th><th>Risk first</th></tr></thead><tbody id="every"></tbody></table>
+</div></details>
+</div></section>
+<section id="methods"><div class="wrap">
+<h2>What the records can tell us</h2>
+<p class="lead">For a neighborhood survey, start with the unverified locations and managers in 10453 and 10456. Before sending a crew, check whether each site is still empty, who controls it and whether a tree can grow there.</p>
+<p class="medium">HVI describes vulnerability to heat-related death. A higher score does not tell us how much a tree would cool a block. Estimating that benefit would require local exposure, species, future canopy and survival data. Installation and maintenance costs would also matter for a real budget.</p>
+<h3>Data and methods</h3>
+<details><summary>How did we select the 179 areas?</summary>
+<p>ZIP Code Tabulation Areas (ZCTAs) are Census approximations of postal ZIP codes. We used 2020 boundaries. Of 184 areas with an HVI rating, 10103, 10152 and 10278 lacked a matching population count. Areas 10470 and 11001 extend beyond the city, so their full population would be an inconsistent denominator for a city-only inventory. The remaining areas cover 8,777,317 people in the 2020 Census, including 2,133,677 in the 37 highest-risk areas.</p>
+<p>NYC Health’s historical index combines environmental and social conditions, including surface temperature, vegetation, air conditioning and income. A score of 5 marks the highest category. It does not mean five times the risk of a score of 1. The risk, population and inventory data describe different time periods, and vegetation is already part of HVI. These comparisons cannot establish a causal effect.</p>
+</details>
+<details><summary>Which records count as potential planting spaces?</summary>
+<p>We used the October 22, 2026 NYC Parks inventory, retrieved November 17. Among 137,989 street entries marked empty or “Empty - DNP,” we excluded 1,962 marked “Do Not Plant.” We also excluded known private and other non-Parks managers. Our wider filter retains records with a blank or unknown manager. Of the 82,656 mapped records in that comparison, 1,103 explicitly list NYC Parks and 81,553 have missing or unknown management.</p>
+<p>We assigned each point only when it intersected a single census area. If the original point uniquely matched a place outside our study, we kept it outside. If it failed to match uniquely, the fallback method tried the latitude and longitude in the same row. Of records where both methods gave a unique match before the study-area filter, 79,243 agreed and 1,330 disagreed. Coordinates alone cannot establish which is correct.</p>
+</details>
+<details><summary>How did we calculate ranks, allocations and local gaps?</summary>
+<p>For each mapping method, we ordered areas by their unrounded records per 10,000 residents. The bottom quarter includes rates at or below the 25th percentile across all 179 areas. Tied rates have the same rank. We then checked which HVI 5 areas appeared in both bottom quarters.</p>
+<p>Each simulation assigns whole slots in proportion to the chosen weights. We first fill areas whose share meets or exceeds their available count and recalculate the shares for the remainder. We round down and award leftover slots in order of largest fractional remainder, breaking ties by ascending area code. For risk-first allocation, we repeat this process by population within risk levels, starting at 5. All 12 combinations of locations, manager filters and rules assign exactly 1,000 slots.</p>
+<p>The fixed-target test keeps each area’s wide-filter, risk-first allocation. These targets are identical under the two mapping methods. For each area, we subtract the local number of Parks-listed records from its target, count negative results as zero and sum the gaps. No area can offset another’s shortfall. With original points, 33 highest-risk areas lack records for 730 slots. With fallback locations, 31 lack records for 582 slots.</p>
+</details>
+<details><summary>What changed when we tested other assumptions?</summary>
+<p>Counting each original map coordinate once removed 12 records and left the high-versus-low ranking unchanged. Using 2020–2024 American Community Survey population estimates instead of the 2020 Census also preserved the original ordering, at 101.5 versus 78.8 per 10,000. Changing the location fields had a larger effect.</p>
+<p>The 1,000 slots are hypothetical. At 500 or 2,000 slots, the wider original inventory still lets the highest-risk group take all slots under the risk-first rule. Requiring an explicit Parks manager leaves 326 such records at either scale. At 2,000 slots the strict inventory runs out across the city, leaving 897 slots unassigned.</p>
+</details>
+<h3>Policy context</h3>
+<p>The <a href="https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf#page=9">2026 NYC Urban Forest Plan</a> reports the 2021 baseline and sets the 2040 canopy goal. Its <a href="https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf#page=10">key findings</a> identify uneven planting opportunities. The <a href="https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-announces-most-trees-planted-in-a-decade">Mayor’s Office announcement on September 23, 2026</a> gives the actual fiscal-year planting count and describes the city’s heat priorities.</p>
+<h3>Sources</h3>
+<p class="note">The first three datasets come from <a href="https://data.cityofnewyork.us/">NYC Open Data</a>. Live inventories may change after the study snapshot.</p>
+<ul>
+<li><a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">NYC Parks, Forestry Planting Spaces</a> · Empty street spaces, coordinates and management. <a href="https://docs.google.com/spreadsheets/d/1yMfZgcsrvx9M0b3-ZdEQ3WCk2dFxgitCWytTrJSwEAs/edit">Field definitions</a>.</li>
+<li><a href="https://data.cityofnewyork.us/Health/Heat-Vulnerability-Index-Rankings/4mhf-duep">NYC Health, Heat Vulnerability Index Rankings</a> · Five risk levels. <a href="https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/">How the city interprets the index</a>.</li>
+<li><a href="https://data.cityofnewyork.us/City-Government/ZIP-Code-Tabulation-Areas/35j5-n34v">NYC Office of Technology and Innovation, ZIP Code Tabulation Areas</a> · Area boundaries.</li>
+<li><a href="https://data.cdc.gov/500-Cities-Places/PLACES-ZCTA-Data-GIS-Friendly-Format-2025-release/kee5-23sr">CDC PLACES, 2025 ZCTA release</a> · 2020 Census population counts.</li>
+<li><a href="https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html">U.S. Census Bureau, 2020 geographic relationship files</a> · County overlap. <a href="https://data.census.gov/table/ACSDT5Y2024.B01003">2020–2024 ACS table B01003</a> · Alternative population estimates.</li>
+</ul>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Street trees and heat in New York City · December 2026</span><a href="#top">Back to top</a></div></footer>
+<script>
+{{CHARTS}}
+const $=s=>document.querySelector(s);
+function fillRows(sel,rows){$(sel).innerHTML=rows.map(row=>'<tr>'+row.map((v,i)=>i?'<td>'+v+'</td>':'<th scope="row">'+v+'</th>').join('')+'</tr>').join('')}
+function rate(m,i){return m.count[i]/pop[i]*10000}
+const indices=codes.map((z,i)=>i);
+const focusIndices=focusAreas.map(z=>codes.indexOf(z));
+const targets=model.original.rules.priority.slots;
+fillRows('#summary',rules.map((rule,i)=>[ruleNames[i],fmt(model.original.rules[rule].high),localTotal(model.original,rule)]));
+fillRows('#tiers',[1,2,3,4,5].map((h,n)=>{
+ const v=indices.filter(i=>hvi[i]===h).map(i=>rate(model.fallback,i)).sort((a,b)=>a-b);
+ const mid=(v[Math.floor((v.length-1)/2)]+v[Math.floor(v.length/2)])/2;
+ return [h,v.length,model.original.pooled[n].toFixed(1),model.fallback.pooled[n].toFixed(1),mid.toFixed(1)]
+}));
+fillRows('#bronx',focusIndices.map(i=>[codes[i],fmt(pop[i]),model.original.count[i],model.fallback.count[i]-model.original.count[i],model.fallback.count[i]]));
+groupChart('#group');rankChart('#ranks');allocationChart('#city');localChart('#local');
+pairs('#gaps',focusAreas,focusIndices.map(i=>[targets[i],model.fallback_dpr.count[i]]),['Risk-first target','Records listing NYC Parks'],100);
+const svg=$('.geography'),fullView=svg.getAttribute('viewBox');
+const paths=Array.from(svg.querySelectorAll('[data-i]'));
+const byCode=new Map(paths.map(p=>[p.dataset.z,p]));
+const current=()=>$('#area').selectedIndex;
+const loc=()=>$('#location').value==='fallback';
+const strict=()=>$('#manager').value==='parks';
+const activeModel=()=>loc()?(strict()?model.fallback_dpr:model.fallback):(strict()?model.dpr_only:model.original);
+const strictModel=()=>loc()?model.fallback_dpr:model.dpr_only;
+const metric=()=>$('#metric').value;
+const rule=()=>$('#rule').value;
+let zoomed=false;
+$('#area').replaceChildren(...codes.map((code,i)=>new Option(code+' · '+borough[i],code)));
+const colors=['#e0eee6','#afdbca','#6cbaab','#238779','#084f47'];
+const swatches=(labels,palette)=>labels.map((name,i)=>'<span><i style="background:'+palette[i]+'"></i>'+name+'</span>').join('');
+function scale(){
+ const m=activeModel(), eligible=strictModel();
+ if(metric()==='risk')return {name:'Heat Vulnerability Index',vals:hvi,labels:['1 · lowest','2','3','4','5 · highest'],palette:[1,2,3,4,5].map(i=>'var(--h'+i+')'),cuts:[2,3,4,5],unit:'HVI',note:'The HVI rating stays fixed when you change the inventory or allocation rule.'};
+ if(metric()==='slots')return {name:'Slots out of 1,000 · '+ruleNames[rules.indexOf(rule())],vals:m.rules[rule()].slots,labels:['0','1–4','5–9','10–24','25+'],palette:colors,cuts:[1,5,10,25],unit:'slots',note:'A zero means this rule assigns no slots here. Each eligible record can take at most one slot.'};
+ if(metric()==='gap')return {name:'Unmatched local slots under fixed risk-first targets',vals:eligible.unmatched,labels:['0','1–4','5–9','10–24','25+'],palette:['#e6ebe6','#ffe1a3','#f5ad69','#d05b32','#8d2b26'],cuts:[1,5,10,25],unit:'unmatched slots',note:'The gap always uses fixed risk-first targets and Parks-listed records. Only the location method changes this layer. Areas with no target have a zero gap.'};
+ return {name:'Recorded spaces per 10,000 residents',vals:indices.map(i=>rate(m,i)),labels:strict()?['0','>0 to <1','1 to <3','3 to <6','6+']:['<25','25 to <50','50 to <100','100 to <200','200+'],palette:colors,cuts:strict()?[Number.MIN_VALUE,1,3,6]:[25,50,100,200],unit:'per 10,000',note:'Darker areas have more listed spaces per resident. The scale changes with the manager filter. The allocation rule does not affect this layer.'}
+}
+function fit(){
+ if(!zoomed){svg.setAttribute('viewBox',fullView);return}
+ const box=byCode.get($('#area').value).getBBox(),w=Math.max(64,box.width*2.7),h=Math.max(64,box.height*2.7);
+ svg.setAttribute('viewBox',[box.x+box.width/2-w/2,box.y+box.height/2-h/2,w,h].join(' '));
+}
+function selectArea(z){$('#area').value=z;update(false)}
+function mapValue(i,s){return metric()==='rate'?s.vals[i].toFixed(1):fmt(s.vals[i])}
+function update(refresh=true){
+ const m=activeModel(),i=current(),z=codes[i],s=scale(),r=rule(),covered=strictModel(),selected=byCode.get(z);
+ $('#tip').hidden=true;
+ if(refresh){
+   paths.forEach(p=>{
+     const v=s.vals[+p.dataset.i];
+     p.style.fill=s.palette[s.cuts.filter(c=>v>=c).length];
+   });
+   $('#mapkey').innerHTML='<b>'+s.name+'</b>'+swatches(s.labels,s.palette)+swatches(['Outside study'],['#d9dfdd']);
+   $('#mapnote').textContent=s.note+' The dark outline marks the selected area.';
+   $('#every').innerHTML=indices.map(j=>'<tr><td><button type="button" data-code="'+codes[j]+'">'+codes[j]+'</button></td>'+[hvi[j],fmt(pop[j]),fmt(m.count[j]),rate(m,j).toFixed(1),...rules.map(k=>m.rules[k].slots[j])].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+ }
+ paths.forEach(p=>p.classList.toggle('chosen',p===selected));svg.append(selected);
+ svg.setAttribute('aria-label',s.name+' by census ZIP code area. Selected '+z+', '+mapValue(i,s)+' '+s.unit+'. The table below has all 179 areas.');
+ fit();
+ document.querySelectorAll('[data-pick]').forEach(btn=>{btn.classList.toggle('active',btn.dataset.pick===z);btn.setAttribute('aria-pressed',btn.dataset.pick===z?'true':'false')});
+ const rows=[['Recorded spaces',fmt(m.count[i])],['Spaces per 10,000',rate(m,i).toFixed(1)],['Rank from fewest',m.rank[i]+' of 179'],...rules.map((k,j)=>[ruleNames[j],fmt(m.rules[k].slots[i])+' slots',k===r])];
+ $('#detail').innerHTML='<h3>'+z+' · '+borough[i]+'</h3><p class="sub">'+fmt(pop[i])+' residents in 2020 · HVI '+hvi[i]+' of 5</p><table><tbody>'+rows.map(k=>'<tr class="'+(k[2]?'em':'')+'"><th scope="row">'+k[0]+'</th><td>'+k[1]+'</td></tr>').join('')+'</tbody></table><p><strong>Fixed local target</strong> &nbsp;'+targets[i]+' slots, '+covered.count[i]+' Parks-listed records and <strong>'+covered.unmatched[i]+' unmatched slots</strong>.</p><p class="sub">This check keeps the original risk-first target in place. The allocations above can move slots.</p>';
+ $('#totals').innerHTML='Across 179 areas, <strong>'+fmt(m.total)+'</strong> records qualify. Under the selected rule, <strong>'+fmt(m.rules[r].high)+' of 1,000</strong> slots go to the highest-risk group, including <strong>'+localTotal(m,r)+'</strong> in the three Bronx areas.';
+}
+paths.forEach(p=>{
+ p.addEventListener('click',()=>selectArea(p.dataset.z));
+ p.addEventListener('pointermove',e=>{
+  if(e.pointerType==='touch')return;
+  const s=scale(),t=$('#tip'),box=$('#mapbox').getBoundingClientRect(),i=+p.dataset.i;
+  t.textContent=codes[i]+' · '+mapValue(i,s)+' '+s.unit;t.hidden=false;
+  t.style.left=Math.max(4,Math.min(box.width-t.offsetWidth-5,e.clientX-box.left+13))+'px';
+  t.style.top=Math.max(4,Math.min(box.height-t.offsetHeight-5,e.clientY-box.top-38))+'px';
+ });
+ p.addEventListener('pointerleave',()=>$('#tip').hidden=true)
+});
+for(const s of ['#metric','#location','#manager','#rule'])$(s).onchange=()=>update();
+$('#area').onchange=()=>update(false);
+document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>selectArea(b.dataset.pick));
+$('#every').onclick=e=>{if(e.target.dataset.code){selectArea(e.target.dataset.code);$('#mapbox').scrollIntoView({block:'center'});$('#area').focus({preventScroll:true})}};
+$('#zoom').onclick=()=>{zoomed=true;fit()};$('#full').onclick=()=>{zoomed=false;fit()};
+function resetAll(){
+ $('#metric').value='rate';$('#manager').value='all';$('#location').value='original';$('#area').value='10453';$('#rule').value='priority';zoomed=false;update()
+}
+$('#reset').onclick=resetAll;
+$('#csv').onclick=()=>{
+ const m=activeModel(),p=strictModel();
+ const header=['zcta','borough','hvi','population_2020','locations','manager_filter','eligible_records','records_per_10000','rank_from_fewest','slots_population','slots_listed_spaces','slots_highest_risk_first','fixed_risk_first_target','parks_listed_records','fixed_target_unmatched'];
+ const records=indices.map(i=>[codes[i],borough[i],hvi[i],pop[i],loc()?'with_fallback':'map_points_only',strict()?'parks_only':'parks_or_unknown',m.count[i],rate(m,i).toFixed(4),m.rank[i],...rules.map(k=>m.rules[k].slots[i]),targets[i],p.count[i],p.unmatched[i]]);
+ const csv=[header,...records].map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');
+ a.download='NYC-Trees-'+$('#location').value+'-'+$('#manager').value+'.csv';a.href=url;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+};
+resetAll()
+</script>
+</body>
+</html>
