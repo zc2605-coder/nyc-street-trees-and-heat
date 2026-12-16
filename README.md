@@ -122,6 +122,6 @@ sum(m)  # 418
 | [previews/](previews/) | Screenshots from the interactive report |
 | [Presentation notes](docs/presentation-notes.md) | Five-minute rehearsal outline and questions for discussion |
 
-Cover photo by [Diegonzalezochoa, *Brooklyn Heights*](https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Cover photograph by Henry Do, [*Concrete Jungle*](https://refocus-awards.com/entry/concrete-jungle), reFocus Awards.
 
-The Methodology slide uses an AI-generated illustration. The AI use statement includes a [Low Library photo by Mbenzdabest](https://commons.wikimedia.org/wiki/File:Columbia_University,_Low_Library,_Manhattan,_Nov_2013.jpg), released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+The Methodology slide uses [*Brooklyn Heights* by Diegonzalezochoa](https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The AI use statement includes a [Low Library photo by Mbenzdabest](https://commons.wikimedia.org/wiki/File:Columbia_University,_Low_Library,_Manhattan,_Nov_2013.jpg), released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).

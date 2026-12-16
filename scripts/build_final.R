@@ -41,15 +41,16 @@ build_final <- function(boundaries, study) {
       page <- gsub(paste0("{{", key, "}}"), content[[key]], page, fixed = TRUE)
     }
     if (kind == "Slides") {
-      photos <- c(PHOTO = "brooklyn-heights.jpg",
-                  METHOD_PHOTO = "street-planting-illustration.jpg",
+      photos <- c(PHOTO = "concrete-jungle.jpg",
+                  METHOD_PHOTO = "brooklyn-heights.jpg",
+                  CONCLUSION_PHOTO = "tree-planting-crew.jpg",
                   DISCLOSURE_PHOTO = "low-library.jpg")
       for (key in names(photos)) {
         photo <- base64enc::base64encode(src(photos[[key]]))
         page <- gsub(paste0("{{", key, "}}"), photo, page, fixed = TRUE)
       }
     }
-    stopifnot(!grepl("[{][{](DATA|MAP|STYLES|CHARTS|PHOTO|METHOD_PHOTO|DISCLOSURE_PHOTO)[}][}]", page))
+    stopifnot(!grepl("[{][{](DATA|MAP|STYLES|CHARTS|PHOTO|METHOD_PHOTO|CONCLUSION_PHOTO|DISCLOSURE_PHOTO)[}][}]", page))
     target <- file.path(out, paste0("NYC-Trees-", kind, ".html"))
     writeBin(charToRaw(enc2utf8(page)), target)
   }
