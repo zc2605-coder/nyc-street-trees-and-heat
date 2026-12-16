@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Where could NYC plant its next 1,000 street trees? · EDAV</title>
+<title>NYC street trees and heat · EDAV</title>
 <style>
 {{STYLES}}
 html,body{width:100%;height:100%;overflow:hidden;background:#142825}
@@ -23,30 +23,9 @@ nav button:hover:enabled{color:var(--pine);background:var(--wash)}
 #page{min-width:47px;text-align:center}
 h2{font-weight:570;font-size:50px;line-height:1.12;letter-spacing:-1.65px}
 .sub{font-size:25px;color:var(--stone);line-height:1.33;margin-top:14px}
-.mapgrid{display:grid;grid-template-columns:52% 1fr;gap:34px;align-items:center;margin-top:20px}
-.mapgrid figure{height:465px}
-.mapgrid .heatkey{justify-content:center;margin-top:0;gap:9px;font-size:19px}
-.mapgrid .heatkey small{margin-left:8px;font-size:16px}
-.mapgrid p{font-size:27px;line-height:1.31;margin-bottom:23px}
-.mapgrid p:last-child{margin-bottom:0}
-.mapgrid strong{font-size:44px;display:block;line-height:1.06;font-weight:560;letter-spacing:-1.3px;color:var(--rust);margin-bottom:7px}
-.mapgrid .geography{height:427px}
 .chart{font-size:26px;margin-top:37px}
-#group{font-size:28px;--label:27%}
-#group .legend{margin-bottom:1.2em}
-#group .pairs{row-gap:1.23em}
-#group .bar{height:1.15em}
-#ranks{font-size:25px;margin-top:26px}
-#ranks .legend{margin-bottom:.72em}
-#ranks .rtrack{height:3.05em}
 .message{font-size:27px;line-height:1.29;letter-spacing:-.3px;max-width:1110px;margin-top:27px}
 .message b{color:var(--pine);font-weight:600}
-#ranks+.message{margin-top:15px}
-#local{font-size:23px;margin-top:19px;--label:23%}
-#local .legend{margin-bottom:.8em}
-#local .pairs{row-gap:.78em}
-#local .bar{height:.94em}
-#local+.message{margin-top:15px;font-size:26px}
 #endnote{max-width:1130px;position:absolute;left:68px;top:565px;width:1130px;height:82px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:19px;color:var(--stone);line-height:1.24}
 #edit{padding:28px;width:min(600px,96vw);border:0;color:var(--ink);background:var(--paper);border-radius:6px}
 #edit::backdrop{background:#0f2422a6}
@@ -58,48 +37,47 @@ h2{font-weight:570;font-size:50px;line-height:1.12;letter-spacing:-1.65px}
 #warn{color:#9a3216}
 @page{size:1280px 720px;margin:0}
 @media print{html,body{height:auto;width:1280px;overflow:visible;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{position:static;transform:none;height:auto}section,section.show{display:block;break-inside:avoid;break-after:page}section:last-of-type{break-after:auto}nav,dialog{display:none!important}}
+.cover h1{font-size:59px;margin:42px 0 34px}.cover .covernote{font-size:23px;margin-top:23px}
+#trade{font-size:23px;margin-top:36px}
+#trade+.message{font-size:21px;color:var(--stone);letter-spacing:0}
+.trade-slide .sub{font-size:30px;color:var(--ink);margin-top:24px}
+#trend{margin-top:21px;width:1080px}
+#ranking{margin-top:14px;font-size:19px;column-gap:2.4em}#ranking .gaprow{line-height:1.10}
+#ranking+.message{margin-top:18px}
+.closing p{display:grid;grid-template-columns:222px 1fr;border-top:1px solid var(--rule);font-size:26px;line-height:1.3;padding:18px 0;margin:0}
+.closing{margin-top:36px}.closing b{color:var(--pine)}
 </style>
 </head>
 <body>
 <main>
 <section class="cover show">
 <img src="data:image/jpeg;base64,{{PHOTO}}" alt="Street trees shading a sidewalk in Brooklyn Heights">
-<h1>Where could<br>NYC plant its next<br>1,000 street trees?</h1>
-<p>NYC aims for 30% tree canopy by 2040.<br>Which neighborhoods will get the shade?</p>
-<footer><a href="https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf#page=9">NYC Urban Forest Plan, 2026</a><br>Photo by <a href="https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg">Diegonzalezochoa, Brooklyn Heights</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Cropped</footer>
+<h1>Can NYC’s tree records support heat-priority planting?</h1>
+<p>A tree across town cannot shade your bus stop. NYC Parks prioritizes neighborhoods most vulnerable to extreme heat.</p>
+<p class="covernote">We test whether planned trees have an empty street-tree record under Parks jurisdiction in the same area.</p>
+<footer><a href="https://portal.311.nyc.gov/article/?kanumber=KA-01895">NYC Parks planting priorities</a> · <a href="https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/">NYC Health</a> · 2020 Census via CDC PLACES<br>Photo by <a href="https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg">Diegonzalezochoa, Brooklyn Heights</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Cropped</footer>
 </section>
-<section>
-<h2>Where do residents face the greatest heat risk?</h2>
-<div class="mapgrid">
-<figure>{{MAP}}<figcaption id="heat" class="heatkey"></figcaption></figure>
-<div><p><strong>37 of 179 areas</strong>have the highest rating on NYC’s Heat Vulnerability Index.</p>
-<p>The index ranks the risk of dying from extreme heat on a scale of 1 to 5.</p>
-<p>We compared how many empty street-tree spaces the city lists per 10,000 residents in each ZIP code area.</p>
-</div>
-</div>
-<footer><a href="https://data.cityofnewyork.us/Health/Heat-Vulnerability-Index-Rankings/4mhf-duep">NYC Health</a> · <a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">NYC Parks</a> · <a href="https://data.cityofnewyork.us/City-Government/ZIP-Code-Tabulation-Areas/35j5-n34v">NYC Open Data boundaries</a> · <a href="https://data.cdc.gov/500-Cities-Places/PLACES-ZCTA-Data-GIS-Friendly-Format-2025-release/kee5-23sr">CDC PLACES, 2020 population</a></footer>
+<section class="trade-slide"><h2>Heat first shifts documented coverage toward higher risk</h2>
+<p class="sub">Three plans for <span data-v="planSize"></span> hypothetical slots</p>
+<figure class="chart" id="trade"></figure>
+<p class="message">Values show covered slots / fixed targets. Gray shows slots assigned outside HVI 5. We check all three plans against the same local Parks records.</p>
+<footer>NYC Parks Forestry Planting Spaces · NYC Health HVI · 2020 Census</footer>
 </section>
-<section>
-<h2>Changing the map data reverses the comparison</h2>
-<p class="sub">Recorded street-tree spaces per 10,000 residents in each heat-risk group</p>
-<figure class="chart" id="group" aria-label="The highest-risk group leads with map points alone. The lowest-risk group leads after a second attempt to locate unmatched records."></figure>
-<p class="message">When the map point (<b>Geometry</b>) could not identify one area, we tried <b>Latitude</b> and <b>Longitude</b> in the same NYC Parks record. That located <b>52,203 more entries</b>.</p>
-<footer>Source: <a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">NYC Parks, Forestry Planting Spaces</a> · October 2026 · Includes NYC Parks and unknown managers.</footer>
-</section>
-<section>
-<h2>Three Bronx areas stay in the lowest quarter</h2>
-<p class="sub">All three have the highest heat-risk rating. Rank 1 has the fewest listed spaces per resident.</p>
-<figure class="chart ranks" id="ranks" aria-label="Ranks of Bronx areas 10453, 10456 and 10462 among 179 areas, with and without fallback coordinates."></figure>
-<p class="message">In <b>10462</b>, the count rose from <b>200 to 722</b>. The area still ranked 43rd out of 179.</p>
-<footer>First 60 ranks shown. Both methods include NYC Parks and unknown managers. Source: <a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">NYC Open Data</a>.</footer>
-</section>
-<section>
-<h2>Those three areas get 9 to 122 planting slots</h2>
-<p class="sub">Simulated slots for 10453, 10456 and 10462 combined, out of 1,000 citywide</p>
-<figure class="chart" id="local" aria-label="For the three Bronx areas, the population rule yields 30 or 35 slots, listed spaces 9 or 32, and highest risk first 122 or 35."></figure>
-<p class="message">Requiring NYC Parks as the listed manager cuts the risk-first total from <b>122 to 35</b>.<br><b>Check who manages the sites before promising trees.</b></p>
+<section><h2>Larger plans match a smaller share</h2>
+<p class="sub">Citywide share of targets matched to local Parks records, by plan size</p>
+<figure id="trend"></figure><p class="message">Heat-priority matches rise from <b><span data-v="small"></span></b> to <b><span data-v="large"></span></b> as the plan quadruples.</p>
+<footer>Each point represents a simulation. All three rules use the same explicit Parks records with fallback.</footer></section>
+<section><h2>Where are the largest local gaps?</h2>
+<p class="sub">Unmatched planting slots in all <span data-v="high"></span> HVI 5 areas · 1,000 slots · Heat priority</p>
+<figure id="ranking"></figure>
+<p class="message"><b><span data-v="district"></span> <span data-v="top"></span></b> has <span data-v="localT"></span> targets and <span data-v="localP"></span> explicit Parks records, leaving <b><span data-v="localG"></span> unmatched</b>.</p>
+<footer>Read down each column. Both start at zero and use the same scale. NYC Parks records with fallback coordinates.</footer></section>
+<section><h2>Where should planners check first?</h2>
+<div class="closing"><p><b>Priorities</b><span>Heat priority raises matches in HVI 5 from <span data-v="first"></span> to <span data-v="last"></span> compared with population. Citywide coverage falls from <span data-v="initial"></span> to <span data-v="final"></span>.</span></p>
+<p><b>Location</b><span>Moving targets within HVI 5 could match <span data-v="shift"></span> more. Another <span data-v="short"></span> exceed the tier’s explicit record count.</span></p>
+<p><b>Field checks</b><span>Start in <span data-v="top"></span>. Verify jurisdiction, check coordinates and inspect sites. Records alone cannot establish feasibility.</span></p></div>
 <div id="endnote"></div>
-<footer>Simulation using original map points. Each record can receive at most one slot. Source: <a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is">NYC Open Data</a>.</footer>
+<footer>NYC Parks Forestry Planting Spaces · NYC Health HVI · NYC Open Data ZCTA boundaries · CDC PLACES</footer>
 </section>
 <nav aria-label="Slide navigation"><button id="prev" aria-label="Previous slide">‹</button><span id="page"></span><button id="next" aria-label="Next slide">›</button></nav>
 </main>
@@ -123,8 +101,6 @@ function show(i){
   get('#next').disabled=current===4;
 }
 function size(){document.documentElement.style.setProperty('--scale',Math.min(innerWidth/1280,innerHeight/720))}
-get('#heat').innerHTML=heatKey()+'<small>Gray = outside study</small>';
-groupChart('#group');rankChart('#ranks');localChart('#local');
 get('#prev').onclick=()=>show(current-1);get('#next').onclick=()=>show(current+1);
 const editor=get('#edit'), note=get('#endnote'), draft=get('#draft');
 function edit(){
@@ -141,7 +117,7 @@ get('#save').onclick=()=>{
   const copy=document.documentElement.cloneNode(true);
   copy.removeAttribute('style');
   copy.querySelectorAll('section').forEach((s,i)=>s.classList.toggle('show',i===0));
-  for(const sel of ['#group','#ranks','#local','#heat','#warn','#draft'])copy.querySelector(sel).replaceChildren();
+  for(const sel of ['#trend','#trade','#ranking','#warn','#draft'])copy.querySelector(sel).replaceChildren();
   const url=URL.createObjectURL(new Blob(['<!doctype html>\n',copy.outerHTML],{type:'text/html;charset=utf-8'}));
   const link=document.createElement('a'); link.href=url; link.download='NYC-Trees-Slides-Updated.html';document.body.append(link);link.click();link.remove();
   setTimeout(()=>URL.revokeObjectURL(url),30000);

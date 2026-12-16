@@ -11,7 +11,8 @@
       "unique_points": 267,
       "agree": 261,
       "dpr_only": 7,
-      "all_managers": 267
+      "all_managers": 267,
+      "fallback_dpr": 7
     },
     {
       "zcta": "10002",
@@ -24,7 +25,8 @@
       "unique_points": 144,
       "agree": 104,
       "dpr_only": 11,
-      "all_managers": 145
+      "all_managers": 145,
+      "fallback_dpr": 18
     },
     {
       "zcta": "10003",
@@ -37,7 +39,8 @@
       "unique_points": 250,
       "agree": 225,
       "dpr_only": 6,
-      "all_managers": 250
+      "all_managers": 250,
+      "fallback_dpr": 9
     },
     {
       "zcta": "10004",
@@ -50,7 +53,8 @@
       "unique_points": 11,
       "agree": 10,
       "dpr_only": 1,
-      "all_managers": 11
+      "all_managers": 11,
+      "fallback_dpr": 1
     },
     {
       "zcta": "10005",
@@ -63,7 +67,8 @@
       "unique_points": 14,
       "agree": 14,
       "dpr_only": 0,
-      "all_managers": 14
+      "all_managers": 14,
+      "fallback_dpr": 0
     },
     {
       "zcta": "10006",
@@ -76,7 +81,8 @@
       "unique_points": 1,
       "agree": 1,
       "dpr_only": 0,
-      "all_managers": 1
+      "all_managers": 1,
+      "fallback_dpr": 0
     },
     {
       "zcta": "10007",
@@ -89,7 +95,8 @@
       "unique_points": 20,
       "agree": 13,
       "dpr_only": 1,
-      "all_managers": 20
+      "all_managers": 20,
+      "fallback_dpr": 1
     },
     {
       "zcta": "10009",
@@ -102,7 +109,8 @@
       "unique_points": 356,
       "agree": 334,
       "dpr_only": 10,
-      "all_managers": 356
+      "all_managers": 356,
+      "fallback_dpr": 10
     },
     {
       "zcta": "10010",
@@ -115,7 +123,8 @@
       "unique_points": 112,
       "agree": 112,
       "dpr_only": 2,
-      "all_managers": 112
+      "all_managers": 112,
+      "fallback_dpr": 4
     },
     {
       "zcta": "10011",
@@ -128,7 +137,8 @@
       "unique_points": 293,
       "agree": 284,
       "dpr_only": 2,
-      "all_managers": 294
+      "all_managers": 294,
+      "fallback_dpr": 2
     },
     {
       "zcta": "10012",
@@ -141,7 +151,8 @@
       "unique_points": 47,
       "agree": 40,
       "dpr_only": 2,
-      "all_managers": 50
+      "all_managers": 50,
+      "fallback_dpr": 3
     },
     {
       "zcta": "10013",
@@ -154,7 +165,8 @@
       "unique_points": 202,
       "agree": 190,
       "dpr_only": 2,
-      "all_managers": 202
+      "all_managers": 202,
+      "fallback_dpr": 3
     },
     {
       "zcta": "10014",
@@ -167,7 +179,8 @@
       "unique_points": 266,
       "agree": 260,
       "dpr_only": 5,
-      "all_managers": 266
+      "all_managers": 266,
+      "fallback_dpr": 7
     },
     {
       "zcta": "10016",
@@ -180,7 +193,8 @@
       "unique_points": 272,
       "agree": 257,
       "dpr_only": 28,
-      "all_managers": 274
+      "all_managers": 274,
+      "fallback_dpr": 32
     },
     {
       "zcta": "10017",
@@ -193,7 +207,8 @@
       "unique_points": 67,
       "agree": 59,
       "dpr_only": 0,
-      "all_managers": 67
+      "all_managers": 67,
+      "fallback_dpr": 0
     },
     {
       "zcta": "10018",
@@ -206,7 +221,8 @@
       "unique_points": 143,
       "agree": 134,
       "dpr_only": 15,
-      "all_managers": 143
+      "all_managers": 143,
+      "fallback_dpr": 15
     },
     {
       "zcta": "10019",
@@ -219,7 +235,8 @@
       "unique_points": 316,
       "agree": 310,
       "dpr_only": 2,
-      "all_managers": 316
+      "all_managers": 316,
+      "fallback_dpr": 2
     },
     {
       "zcta": "10021",
@@ -232,7 +249,8 @@
       "unique_points": 208,
       "agree": 191,
       "dpr_only": 5,
-      "all_managers": 208
+      "all_managers": 208,
+      "fallback_dpr": 6
     },
     {
       "zcta": "10022",
@@ -245,7 +263,8 @@
       "unique_points": 200,
       "agree": 185,
       "dpr_only": 2,
-      "all_managers": 200
+      "all_managers": 200,
+      "fallback_dpr": 2
     },
     {
       "zcta": "10023",
@@ -258,7 +277,8 @@
       "unique_points": 218,
       "agree": 186,
       "dpr_only": 2,
-      "all_managers": 218
+      "all_managers": 218,
+      "fallback_dpr": 3
     },
     {
       "zcta": "10024",
@@ -271,7 +291,8 @@
       "unique_points": 209,
       "agree": 175,
       "dpr_only": 19,
-      "all_managers": 209
+      "all_managers": 209,
+      "fallback_dpr": 20
     },
     {
       "zcta": "10025",
@@ -284,7 +305,8 @@
       "unique_points": 307,
       "agree": 277,
       "dpr_only": 9,
-      "all_managers": 307
+      "all_managers": 307,
+      "fallback_dpr": 9
     },
     {
       "zcta": "10026",
@@ -297,7 +319,8 @@
       "unique_points": 380,
       "agree": 349,
       "dpr_only": 11,
-      "all_managers": 382
+      "all_managers": 382,
+      "fallback_dpr": 13
     },
     {
       "zcta": "10027",
@@ -310,7 +333,8 @@
       "unique_points": 678,
       "agree": 623,
       "dpr_only": 20,
-      "all_managers": 678
+      "all_managers": 678,
+      "fallback_dpr": 21
     },
     {
       "zcta": "10028",
@@ -323,7 +347,8 @@
       "unique_points": 140,
       "agree": 124,
       "dpr_only": 1,
-      "all_managers": 140
+      "all_managers": 140,
+      "fallback_dpr": 2
     },
     {
       "zcta": "10029",
@@ -336,7 +361,8 @@
       "unique_points": 644,
       "agree": 613,
       "dpr_only": 7,
-      "all_managers": 645
+      "all_managers": 645,
+      "fallback_dpr": 7
     },
     {
       "zcta": "10030",
@@ -349,7 +375,8 @@
       "unique_points": 301,
       "agree": 292,
       "dpr_only": 1,
-      "all_managers": 301
+      "all_managers": 301,
+      "fallback_dpr": 2
     },
     {
       "zcta": "10031",
@@ -362,7 +389,8 @@
       "unique_points": 323,
       "agree": 300,
       "dpr_only": 5,
-      "all_managers": 323
+      "all_managers": 323,
+      "fallback_dpr": 7
     },
     {
       "zcta": "10032",
@@ -375,7 +403,8 @@
       "unique_points": 322,
       "agree": 286,
       "dpr_only": 9,
-      "all_managers": 323
+      "all_managers": 323,
+      "fallback_dpr": 10
     },
     {
       "zcta": "10033",
@@ -388,7 +417,8 @@
       "unique_points": 343,
       "agree": 323,
       "dpr_only": 10,
-      "all_managers": 343
+      "all_managers": 343,
+      "fallback_dpr": 11
     },
     {
       "zcta": "10034",
@@ -401,7 +431,8 @@
       "unique_points": 341,
       "agree": 327,
       "dpr_only": 5,
-      "all_managers": 342
+      "all_managers": 342,
+      "fallback_dpr": 8
     },
     {
       "zcta": "10035",
@@ -414,7 +445,8 @@
       "unique_points": 476,
       "agree": 464,
       "dpr_only": 11,
-      "all_managers": 480
+      "all_managers": 480,
+      "fallback_dpr": 11
     },
     {
       "zcta": "10036",
@@ -427,7 +459,8 @@
       "unique_points": 243,
       "agree": 238,
       "dpr_only": 15,
-      "all_managers": 246
+      "all_managers": 246,
+      "fallback_dpr": 15
     },
     {
       "zcta": "10037",
@@ -440,7 +473,8 @@
       "unique_points": 219,
       "agree": 205,
       "dpr_only": 2,
-      "all_managers": 219
+      "all_managers": 219,
+      "fallback_dpr": 2
     },
     {
       "zcta": "10038",
@@ -453,7 +487,8 @@
       "unique_points": 34,
       "agree": 29,
       "dpr_only": 12,
-      "all_managers": 35
+      "all_managers": 35,
+      "fallback_dpr": 12
     },
     {
       "zcta": "10039",
@@ -466,7 +501,8 @@
       "unique_points": 226,
       "agree": 210,
       "dpr_only": 3,
-      "all_managers": 227
+      "all_managers": 227,
+      "fallback_dpr": 4
     },
     {
       "zcta": "10040",
@@ -479,7 +515,8 @@
       "unique_points": 238,
       "agree": 206,
       "dpr_only": 9,
-      "all_managers": 238
+      "all_managers": 238,
+      "fallback_dpr": 10
     },
     {
       "zcta": "10044",
@@ -492,7 +529,8 @@
       "unique_points": 0,
       "agree": 0,
       "dpr_only": 0,
-      "all_managers": 0
+      "all_managers": 0,
+      "fallback_dpr": 0
     },
     {
       "zcta": "10065",
@@ -505,7 +543,8 @@
       "unique_points": 200,
       "agree": 187,
       "dpr_only": 1,
-      "all_managers": 200
+      "all_managers": 200,
+      "fallback_dpr": 1
     },
     {
       "zcta": "10069",
@@ -518,7 +557,8 @@
       "unique_points": 5,
       "agree": 4,
       "dpr_only": 0,
-      "all_managers": 5
+      "all_managers": 5,
+      "fallback_dpr": 0
     },
     {
       "zcta": "10075",
@@ -531,7 +571,8 @@
       "unique_points": 74,
       "agree": 66,
       "dpr_only": 1,
-      "all_managers": 74
+      "all_managers": 74,
+      "fallback_dpr": 1
     },
     {
       "zcta": "10128",
@@ -544,7 +585,8 @@
       "unique_points": 296,
       "agree": 288,
       "dpr_only": 5,
-      "all_managers": 296
+      "all_managers": 296,
+      "fallback_dpr": 5
     },
     {
       "zcta": "10280",
@@ -557,7 +599,8 @@
       "unique_points": 2,
       "agree": 2,
       "dpr_only": 0,
-      "all_managers": 2
+      "all_managers": 2,
+      "fallback_dpr": 0
     },
     {
       "zcta": "10282",
@@ -570,7 +613,8 @@
       "unique_points": 0,
       "agree": 0,
       "dpr_only": 0,
-      "all_managers": 0
+      "all_managers": 0,
+      "fallback_dpr": 0
     },
     {
       "zcta": "10301",
@@ -583,7 +627,8 @@
       "unique_points": 229,
       "agree": 211,
       "dpr_only": 2,
-      "all_managers": 229
+      "all_managers": 229,
+      "fallback_dpr": 10
     },
     {
       "zcta": "10302",
@@ -596,7 +641,8 @@
       "unique_points": 92,
       "agree": 85,
       "dpr_only": 3,
-      "all_managers": 92
+      "all_managers": 92,
+      "fallback_dpr": 7
     },
     {
       "zcta": "10303",
@@ -609,7 +655,8 @@
       "unique_points": 163,
       "agree": 155,
       "dpr_only": 1,
-      "all_managers": 163
+      "all_managers": 163,
+      "fallback_dpr": 4
     },
     {
       "zcta": "10304",
@@ -622,7 +669,8 @@
       "unique_points": 231,
       "agree": 223,
       "dpr_only": 4,
-      "all_managers": 234
+      "all_managers": 234,
+      "fallback_dpr": 10
     },
     {
       "zcta": "10305",
@@ -635,7 +683,8 @@
       "unique_points": 320,
       "agree": 284,
       "dpr_only": 0,
-      "all_managers": 320
+      "all_managers": 320,
+      "fallback_dpr": 7
     },
     {
       "zcta": "10306",
@@ -648,7 +697,8 @@
       "unique_points": 746,
       "agree": 718,
       "dpr_only": 13,
-      "all_managers": 748
+      "all_managers": 748,
+      "fallback_dpr": 44
     },
     {
       "zcta": "10307",
@@ -661,7 +711,8 @@
       "unique_points": 127,
       "agree": 114,
       "dpr_only": 3,
-      "all_managers": 127
+      "all_managers": 127,
+      "fallback_dpr": 10
     },
     {
       "zcta": "10308",
@@ -674,7 +725,8 @@
       "unique_points": 295,
       "agree": 286,
       "dpr_only": 3,
-      "all_managers": 295
+      "all_managers": 295,
+      "fallback_dpr": 16
     },
     {
       "zcta": "10309",
@@ -687,7 +739,8 @@
       "unique_points": 319,
       "agree": 293,
       "dpr_only": 1,
-      "all_managers": 319
+      "all_managers": 319,
+      "fallback_dpr": 7
     },
     {
       "zcta": "10310",
@@ -700,7 +753,8 @@
       "unique_points": 105,
       "agree": 99,
       "dpr_only": 3,
-      "all_managers": 105
+      "all_managers": 105,
+      "fallback_dpr": 4
     },
     {
       "zcta": "10312",
@@ -713,7 +767,8 @@
       "unique_points": 893,
       "agree": 879,
       "dpr_only": 14,
-      "all_managers": 895
+      "all_managers": 895,
+      "fallback_dpr": 31
     },
     {
       "zcta": "10314",
@@ -726,7 +781,8 @@
       "unique_points": 669,
       "agree": 586,
       "dpr_only": 10,
-      "all_managers": 670
+      "all_managers": 670,
+      "fallback_dpr": 31
     },
     {
       "zcta": "10451",
@@ -739,7 +795,8 @@
       "unique_points": 278,
       "agree": 252,
       "dpr_only": 6,
-      "all_managers": 279
+      "all_managers": 279,
+      "fallback_dpr": 12
     },
     {
       "zcta": "10452",
@@ -752,7 +809,8 @@
       "unique_points": 353,
       "agree": 322,
       "dpr_only": 11,
-      "all_managers": 354
+      "all_managers": 354,
+      "fallback_dpr": 21
     },
     {
       "zcta": "10453",
@@ -765,7 +823,8 @@
       "unique_points": 205,
       "agree": 177,
       "dpr_only": 4,
-      "all_managers": 210
+      "all_managers": 210,
+      "fallback_dpr": 4
     },
     {
       "zcta": "10454",
@@ -778,7 +837,8 @@
       "unique_points": 282,
       "agree": 270,
       "dpr_only": 8,
-      "all_managers": 283
+      "all_managers": 283,
+      "fallback_dpr": 9
     },
     {
       "zcta": "10455",
@@ -791,7 +851,8 @@
       "unique_points": 269,
       "agree": 250,
       "dpr_only": 13,
-      "all_managers": 269
+      "all_managers": 269,
+      "fallback_dpr": 19
     },
     {
       "zcta": "10456",
@@ -804,7 +865,8 @@
       "unique_points": 429,
       "agree": 403,
       "dpr_only": 8,
-      "all_managers": 429
+      "all_managers": 429,
+      "fallback_dpr": 16
     },
     {
       "zcta": "10457",
@@ -817,7 +879,8 @@
       "unique_points": 454,
       "agree": 392,
       "dpr_only": 6,
-      "all_managers": 455
+      "all_managers": 455,
+      "fallback_dpr": 10
     },
     {
       "zcta": "10458",
@@ -830,7 +893,8 @@
       "unique_points": 417,
       "agree": 377,
       "dpr_only": 3,
-      "all_managers": 420
+      "all_managers": 420,
+      "fallback_dpr": 5
     },
     {
       "zcta": "10459",
@@ -843,7 +907,8 @@
       "unique_points": 284,
       "agree": 266,
       "dpr_only": 5,
-      "all_managers": 287
+      "all_managers": 287,
+      "fallback_dpr": 17
     },
     {
       "zcta": "10460",
@@ -856,7 +921,8 @@
       "unique_points": 450,
       "agree": 425,
       "dpr_only": 11,
-      "all_managers": 454
+      "all_managers": 454,
+      "fallback_dpr": 31
     },
     {
       "zcta": "10461",
@@ -869,7 +935,8 @@
       "unique_points": 500,
       "agree": 468,
       "dpr_only": 48,
-      "all_managers": 501
+      "all_managers": 501,
+      "fallback_dpr": 155
     },
     {
       "zcta": "10462",
@@ -882,7 +949,8 @@
       "unique_points": 200,
       "agree": 181,
       "dpr_only": 23,
-      "all_managers": 200
+      "all_managers": 200,
+      "fallback_dpr": 95
     },
     {
       "zcta": "10463",
@@ -895,7 +963,8 @@
       "unique_points": 288,
       "agree": 242,
       "dpr_only": 3,
-      "all_managers": 289
+      "all_managers": 289,
+      "fallback_dpr": 6
     },
     {
       "zcta": "10464",
@@ -908,7 +977,8 @@
       "unique_points": 57,
       "agree": 53,
       "dpr_only": 8,
-      "all_managers": 57
+      "all_managers": 57,
+      "fallback_dpr": 29
     },
     {
       "zcta": "10465",
@@ -921,7 +991,8 @@
       "unique_points": 434,
       "agree": 401,
       "dpr_only": 61,
-      "all_managers": 434
+      "all_managers": 434,
+      "fallback_dpr": 125
     },
     {
       "zcta": "10466",
@@ -934,7 +1005,8 @@
       "unique_points": 811,
       "agree": 774,
       "dpr_only": 53,
-      "all_managers": 812
+      "all_managers": 812,
+      "fallback_dpr": 89
     },
     {
       "zcta": "10467",
@@ -947,7 +1019,8 @@
       "unique_points": 438,
       "agree": 392,
       "dpr_only": 44,
-      "all_managers": 440
+      "all_managers": 440,
+      "fallback_dpr": 83
     },
     {
       "zcta": "10468",
@@ -960,7 +1033,8 @@
       "unique_points": 268,
       "agree": 241,
       "dpr_only": 2,
-      "all_managers": 270
+      "all_managers": 270,
+      "fallback_dpr": 13
     },
     {
       "zcta": "10469",
@@ -973,7 +1047,8 @@
       "unique_points": 1022,
       "agree": 1004,
       "dpr_only": 57,
-      "all_managers": 1023
+      "all_managers": 1023,
+      "fallback_dpr": 160
     },
     {
       "zcta": "10471",
@@ -986,7 +1061,8 @@
       "unique_points": 250,
       "agree": 227,
       "dpr_only": 7,
-      "all_managers": 253
+      "all_managers": 253,
+      "fallback_dpr": 15
     },
     {
       "zcta": "10472",
@@ -999,7 +1075,8 @@
       "unique_points": 148,
       "agree": 130,
       "dpr_only": 27,
-      "all_managers": 153
+      "all_managers": 153,
+      "fallback_dpr": 68
     },
     {
       "zcta": "10473",
@@ -1012,7 +1089,8 @@
       "unique_points": 296,
       "agree": 263,
       "dpr_only": 12,
-      "all_managers": 298
+      "all_managers": 298,
+      "fallback_dpr": 57
     },
     {
       "zcta": "10474",
@@ -1025,7 +1103,8 @@
       "unique_points": 247,
       "agree": 236,
       "dpr_only": 15,
-      "all_managers": 248
+      "all_managers": 248,
+      "fallback_dpr": 23
     },
     {
       "zcta": "10475",
@@ -1038,7 +1117,8 @@
       "unique_points": 207,
       "agree": 199,
       "dpr_only": 6,
-      "all_managers": 208
+      "all_managers": 208,
+      "fallback_dpr": 11
     },
     {
       "zcta": "11004",
@@ -1051,7 +1131,8 @@
       "unique_points": 414,
       "agree": 412,
       "dpr_only": 0,
-      "all_managers": 414
+      "all_managers": 414,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11005",
@@ -1064,7 +1145,8 @@
       "unique_points": 5,
       "agree": 0,
       "dpr_only": 0,
-      "all_managers": 5
+      "all_managers": 5,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11101",
@@ -1077,7 +1159,8 @@
       "unique_points": 951,
       "agree": 914,
       "dpr_only": 5,
-      "all_managers": 951
+      "all_managers": 951,
+      "fallback_dpr": 5
     },
     {
       "zcta": "11102",
@@ -1090,7 +1173,8 @@
       "unique_points": 418,
       "agree": 388,
       "dpr_only": 1,
-      "all_managers": 418
+      "all_managers": 418,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11103",
@@ -1103,7 +1187,8 @@
       "unique_points": 385,
       "agree": 369,
       "dpr_only": 1,
-      "all_managers": 386
+      "all_managers": 386,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11104",
@@ -1116,7 +1201,8 @@
       "unique_points": 181,
       "agree": 176,
       "dpr_only": 1,
-      "all_managers": 181
+      "all_managers": 181,
+      "fallback_dpr": 2
     },
     {
       "zcta": "11105",
@@ -1129,7 +1215,8 @@
       "unique_points": 511,
       "agree": 507,
       "dpr_only": 2,
-      "all_managers": 513
+      "all_managers": 513,
+      "fallback_dpr": 2
     },
     {
       "zcta": "11106",
@@ -1142,7 +1229,8 @@
       "unique_points": 512,
       "agree": 491,
       "dpr_only": 0,
-      "all_managers": 514
+      "all_managers": 514,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11109",
@@ -1155,7 +1243,8 @@
       "unique_points": 2,
       "agree": 2,
       "dpr_only": 0,
-      "all_managers": 2
+      "all_managers": 2,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11201",
@@ -1168,7 +1257,8 @@
       "unique_points": 462,
       "agree": 430,
       "dpr_only": 1,
-      "all_managers": 462
+      "all_managers": 462,
+      "fallback_dpr": 9
     },
     {
       "zcta": "11203",
@@ -1181,7 +1271,8 @@
       "unique_points": 817,
       "agree": 802,
       "dpr_only": 42,
-      "all_managers": 817
+      "all_managers": 817,
+      "fallback_dpr": 47
     },
     {
       "zcta": "11204",
@@ -1194,7 +1285,8 @@
       "unique_points": 977,
       "agree": 951,
       "dpr_only": 11,
-      "all_managers": 978
+      "all_managers": 978,
+      "fallback_dpr": 12
     },
     {
       "zcta": "11205",
@@ -1207,7 +1299,8 @@
       "unique_points": 153,
       "agree": 134,
       "dpr_only": 0,
-      "all_managers": 153
+      "all_managers": 153,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11206",
@@ -1220,7 +1313,8 @@
       "unique_points": 197,
       "agree": 191,
       "dpr_only": 0,
-      "all_managers": 198
+      "all_managers": 198,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11207",
@@ -1233,7 +1327,8 @@
       "unique_points": 863,
       "agree": 829,
       "dpr_only": 0,
-      "all_managers": 863
+      "all_managers": 863,
+      "fallback_dpr": 20
     },
     {
       "zcta": "11208",
@@ -1246,7 +1341,8 @@
       "unique_points": 829,
       "agree": 808,
       "dpr_only": 33,
-      "all_managers": 829
+      "all_managers": 829,
+      "fallback_dpr": 41
     },
     {
       "zcta": "11209",
@@ -1259,7 +1355,8 @@
       "unique_points": 595,
       "agree": 586,
       "dpr_only": 6,
-      "all_managers": 598
+      "all_managers": 598,
+      "fallback_dpr": 10
     },
     {
       "zcta": "11210",
@@ -1272,7 +1369,8 @@
       "unique_points": 786,
       "agree": 766,
       "dpr_only": 10,
-      "all_managers": 791
+      "all_managers": 791,
+      "fallback_dpr": 16
     },
     {
       "zcta": "11211",
@@ -1285,7 +1383,8 @@
       "unique_points": 335,
       "agree": 321,
       "dpr_only": 5,
-      "all_managers": 336
+      "all_managers": 336,
+      "fallback_dpr": 8
     },
     {
       "zcta": "11212",
@@ -1298,7 +1397,8 @@
       "unique_points": 656,
       "agree": 618,
       "dpr_only": 3,
-      "all_managers": 657
+      "all_managers": 657,
+      "fallback_dpr": 14
     },
     {
       "zcta": "11213",
@@ -1311,7 +1411,8 @@
       "unique_points": 172,
       "agree": 129,
       "dpr_only": 1,
-      "all_managers": 172
+      "all_managers": 172,
+      "fallback_dpr": 2
     },
     {
       "zcta": "11214",
@@ -1324,7 +1425,8 @@
       "unique_points": 1486,
       "agree": 1475,
       "dpr_only": 14,
-      "all_managers": 1487
+      "all_managers": 1487,
+      "fallback_dpr": 15
     },
     {
       "zcta": "11215",
@@ -1337,7 +1439,8 @@
       "unique_points": 787,
       "agree": 769,
       "dpr_only": 8,
-      "all_managers": 788
+      "all_managers": 788,
+      "fallback_dpr": 9
     },
     {
       "zcta": "11216",
@@ -1350,7 +1453,8 @@
       "unique_points": 239,
       "agree": 228,
       "dpr_only": 0,
-      "all_managers": 239
+      "all_managers": 239,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11217",
@@ -1363,7 +1467,8 @@
       "unique_points": 190,
       "agree": 184,
       "dpr_only": 4,
-      "all_managers": 191
+      "all_managers": 191,
+      "fallback_dpr": 12
     },
     {
       "zcta": "11218",
@@ -1376,7 +1481,8 @@
       "unique_points": 507,
       "agree": 496,
       "dpr_only": 4,
-      "all_managers": 508
+      "all_managers": 508,
+      "fallback_dpr": 15
     },
     {
       "zcta": "11219",
@@ -1389,7 +1495,8 @@
       "unique_points": 720,
       "agree": 702,
       "dpr_only": 7,
-      "all_managers": 722
+      "all_managers": 722,
+      "fallback_dpr": 7
     },
     {
       "zcta": "11220",
@@ -1402,7 +1509,8 @@
       "unique_points": 889,
       "agree": 879,
       "dpr_only": 5,
-      "all_managers": 889
+      "all_managers": 889,
+      "fallback_dpr": 6
     },
     {
       "zcta": "11221",
@@ -1415,7 +1523,8 @@
       "unique_points": 316,
       "agree": 305,
       "dpr_only": 3,
-      "all_managers": 316
+      "all_managers": 316,
+      "fallback_dpr": 10
     },
     {
       "zcta": "11222",
@@ -1428,7 +1537,8 @@
       "unique_points": 460,
       "agree": 447,
       "dpr_only": 4,
-      "all_managers": 460
+      "all_managers": 460,
+      "fallback_dpr": 7
     },
     {
       "zcta": "11223",
@@ -1441,7 +1551,8 @@
       "unique_points": 1062,
       "agree": 1039,
       "dpr_only": 12,
-      "all_managers": 1062
+      "all_managers": 1062,
+      "fallback_dpr": 16
     },
     {
       "zcta": "11224",
@@ -1454,7 +1565,8 @@
       "unique_points": 506,
       "agree": 488,
       "dpr_only": 0,
-      "all_managers": 508
+      "all_managers": 508,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11225",
@@ -1467,7 +1579,8 @@
       "unique_points": 135,
       "agree": 128,
       "dpr_only": 1,
-      "all_managers": 136
+      "all_managers": 136,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11226",
@@ -1480,7 +1593,8 @@
       "unique_points": 532,
       "agree": 527,
       "dpr_only": 2,
-      "all_managers": 534
+      "all_managers": 534,
+      "fallback_dpr": 4
     },
     {
       "zcta": "11228",
@@ -1493,7 +1607,8 @@
       "unique_points": 749,
       "agree": 740,
       "dpr_only": 10,
-      "all_managers": 749
+      "all_managers": 749,
+      "fallback_dpr": 10
     },
     {
       "zcta": "11229",
@@ -1506,7 +1621,8 @@
       "unique_points": 1116,
       "agree": 1095,
       "dpr_only": 4,
-      "all_managers": 1117
+      "all_managers": 1117,
+      "fallback_dpr": 8
     },
     {
       "zcta": "11230",
@@ -1519,7 +1635,8 @@
       "unique_points": 1036,
       "agree": 1003,
       "dpr_only": 11,
-      "all_managers": 1039
+      "all_managers": 1039,
+      "fallback_dpr": 15
     },
     {
       "zcta": "11231",
@@ -1532,7 +1649,8 @@
       "unique_points": 279,
       "agree": 271,
       "dpr_only": 5,
-      "all_managers": 279
+      "all_managers": 279,
+      "fallback_dpr": 12
     },
     {
       "zcta": "11232",
@@ -1545,7 +1663,8 @@
       "unique_points": 424,
       "agree": 419,
       "dpr_only": 4,
-      "all_managers": 425
+      "all_managers": 425,
+      "fallback_dpr": 4
     },
     {
       "zcta": "11233",
@@ -1558,7 +1677,8 @@
       "unique_points": 387,
       "agree": 353,
       "dpr_only": 2,
-      "all_managers": 390
+      "all_managers": 390,
+      "fallback_dpr": 9
     },
     {
       "zcta": "11234",
@@ -1571,7 +1691,8 @@
       "unique_points": 1575,
       "agree": 1462,
       "dpr_only": 11,
-      "all_managers": 1577
+      "all_managers": 1577,
+      "fallback_dpr": 21
     },
     {
       "zcta": "11235",
@@ -1584,7 +1705,8 @@
       "unique_points": 839,
       "agree": 802,
       "dpr_only": 15,
-      "all_managers": 839
+      "all_managers": 839,
+      "fallback_dpr": 23
     },
     {
       "zcta": "11236",
@@ -1597,7 +1719,8 @@
       "unique_points": 1365,
       "agree": 1334,
       "dpr_only": 4,
-      "all_managers": 1366
+      "all_managers": 1366,
+      "fallback_dpr": 6
     },
     {
       "zcta": "11237",
@@ -1610,7 +1733,8 @@
       "unique_points": 91,
       "agree": 82,
       "dpr_only": 1,
-      "all_managers": 91
+      "all_managers": 91,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11238",
@@ -1623,7 +1747,8 @@
       "unique_points": 154,
       "agree": 112,
       "dpr_only": 9,
-      "all_managers": 156
+      "all_managers": 156,
+      "fallback_dpr": 22
     },
     {
       "zcta": "11239",
@@ -1636,7 +1761,8 @@
       "unique_points": 71,
       "agree": 35,
       "dpr_only": 1,
-      "all_managers": 71
+      "all_managers": 71,
+      "fallback_dpr": 2
     },
     {
       "zcta": "11249",
@@ -1649,7 +1775,8 @@
       "unique_points": 308,
       "agree": 292,
       "dpr_only": 3,
-      "all_managers": 308
+      "all_managers": 308,
+      "fallback_dpr": 7
     },
     {
       "zcta": "11354",
@@ -1662,7 +1789,8 @@
       "unique_points": 472,
       "agree": 434,
       "dpr_only": 6,
-      "all_managers": 474
+      "all_managers": 474,
+      "fallback_dpr": 13
     },
     {
       "zcta": "11355",
@@ -1675,7 +1803,8 @@
       "unique_points": 493,
       "agree": 463,
       "dpr_only": 0,
-      "all_managers": 493
+      "all_managers": 493,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11356",
@@ -1688,7 +1817,8 @@
       "unique_points": 555,
       "agree": 494,
       "dpr_only": 0,
-      "all_managers": 557
+      "all_managers": 557,
+      "fallback_dpr": 6
     },
     {
       "zcta": "11357",
@@ -1701,7 +1831,8 @@
       "unique_points": 971,
       "agree": 933,
       "dpr_only": 5,
-      "all_managers": 973
+      "all_managers": 973,
+      "fallback_dpr": 5
     },
     {
       "zcta": "11358",
@@ -1714,7 +1845,8 @@
       "unique_points": 814,
       "agree": 770,
       "dpr_only": 3,
-      "all_managers": 815
+      "all_managers": 815,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11360",
@@ -1727,7 +1859,8 @@
       "unique_points": 328,
       "agree": 314,
       "dpr_only": 0,
-      "all_managers": 330
+      "all_managers": 330,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11361",
@@ -1740,7 +1873,8 @@
       "unique_points": 727,
       "agree": 699,
       "dpr_only": 3,
-      "all_managers": 727
+      "all_managers": 727,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11362",
@@ -1753,7 +1887,8 @@
       "unique_points": 229,
       "agree": 211,
       "dpr_only": 2,
-      "all_managers": 231
+      "all_managers": 231,
+      "fallback_dpr": 4
     },
     {
       "zcta": "11363",
@@ -1766,7 +1901,8 @@
       "unique_points": 141,
       "agree": 122,
       "dpr_only": 0,
-      "all_managers": 141
+      "all_managers": 141,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11364",
@@ -1779,7 +1915,8 @@
       "unique_points": 630,
       "agree": 588,
       "dpr_only": 8,
-      "all_managers": 633
+      "all_managers": 633,
+      "fallback_dpr": 12
     },
     {
       "zcta": "11365",
@@ -1792,7 +1929,8 @@
       "unique_points": 1079,
       "agree": 1016,
       "dpr_only": 3,
-      "all_managers": 1081
+      "all_managers": 1081,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11366",
@@ -1805,7 +1943,8 @@
       "unique_points": 499,
       "agree": 469,
       "dpr_only": 1,
-      "all_managers": 500
+      "all_managers": 500,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11367",
@@ -1818,7 +1957,8 @@
       "unique_points": 387,
       "agree": 365,
       "dpr_only": 3,
-      "all_managers": 387
+      "all_managers": 387,
+      "fallback_dpr": 4
     },
     {
       "zcta": "11368",
@@ -1831,7 +1971,8 @@
       "unique_points": 1008,
       "agree": 976,
       "dpr_only": 3,
-      "all_managers": 1008
+      "all_managers": 1008,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11369",
@@ -1844,7 +1985,8 @@
       "unique_points": 492,
       "agree": 462,
       "dpr_only": 0,
-      "all_managers": 494
+      "all_managers": 494,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11370",
@@ -1857,7 +1999,8 @@
       "unique_points": 383,
       "agree": 376,
       "dpr_only": 3,
-      "all_managers": 387
+      "all_managers": 387,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11372",
@@ -1870,7 +2013,8 @@
       "unique_points": 310,
       "agree": 291,
       "dpr_only": 4,
-      "all_managers": 310
+      "all_managers": 310,
+      "fallback_dpr": 4
     },
     {
       "zcta": "11373",
@@ -1883,7 +2027,8 @@
       "unique_points": 705,
       "agree": 685,
       "dpr_only": 1,
-      "all_managers": 706
+      "all_managers": 706,
+      "fallback_dpr": 2
     },
     {
       "zcta": "11374",
@@ -1896,7 +2041,8 @@
       "unique_points": 443,
       "agree": 409,
       "dpr_only": 1,
-      "all_managers": 443
+      "all_managers": 443,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11375",
@@ -1909,7 +2055,8 @@
       "unique_points": 674,
       "agree": 638,
       "dpr_only": 3,
-      "all_managers": 677
+      "all_managers": 677,
+      "fallback_dpr": 4
     },
     {
       "zcta": "11377",
@@ -1922,7 +2069,8 @@
       "unique_points": 1070,
       "agree": 1039,
       "dpr_only": 0,
-      "all_managers": 1072
+      "all_managers": 1072,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11378",
@@ -1935,7 +2083,8 @@
       "unique_points": 603,
       "agree": 568,
       "dpr_only": 2,
-      "all_managers": 605
+      "all_managers": 605,
+      "fallback_dpr": 2
     },
     {
       "zcta": "11379",
@@ -1948,7 +2097,8 @@
       "unique_points": 636,
       "agree": 619,
       "dpr_only": 3,
-      "all_managers": 636
+      "all_managers": 636,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11385",
@@ -1961,7 +2111,8 @@
       "unique_points": 840,
       "agree": 805,
       "dpr_only": 0,
-      "all_managers": 840
+      "all_managers": 840,
+      "fallback_dpr": 2
     },
     {
       "zcta": "11411",
@@ -1974,7 +2125,8 @@
       "unique_points": 1199,
       "agree": 1164,
       "dpr_only": 3,
-      "all_managers": 1201
+      "all_managers": 1201,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11412",
@@ -1987,7 +2139,8 @@
       "unique_points": 1003,
       "agree": 981,
       "dpr_only": 1,
-      "all_managers": 1003
+      "all_managers": 1003,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11413",
@@ -2000,7 +2153,8 @@
       "unique_points": 646,
       "agree": 623,
       "dpr_only": 3,
-      "all_managers": 649
+      "all_managers": 649,
+      "fallback_dpr": 3
     },
     {
       "zcta": "11414",
@@ -2013,7 +2167,8 @@
       "unique_points": 915,
       "agree": 904,
       "dpr_only": 5,
-      "all_managers": 916
+      "all_managers": 916,
+      "fallback_dpr": 6
     },
     {
       "zcta": "11415",
@@ -2026,7 +2181,8 @@
       "unique_points": 212,
       "agree": 200,
       "dpr_only": 0,
-      "all_managers": 212
+      "all_managers": 212,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11416",
@@ -2039,7 +2195,8 @@
       "unique_points": 731,
       "agree": 712,
       "dpr_only": 0,
-      "all_managers": 731
+      "all_managers": 731,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11417",
@@ -2052,7 +2209,8 @@
       "unique_points": 544,
       "agree": 513,
       "dpr_only": 1,
-      "all_managers": 544
+      "all_managers": 544,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11418",
@@ -2065,7 +2223,8 @@
       "unique_points": 702,
       "agree": 664,
       "dpr_only": 1,
-      "all_managers": 706
+      "all_managers": 706,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11419",
@@ -2078,7 +2237,8 @@
       "unique_points": 1195,
       "agree": 1168,
       "dpr_only": 1,
-      "all_managers": 1195
+      "all_managers": 1195,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11420",
@@ -2091,7 +2251,8 @@
       "unique_points": 1476,
       "agree": 1447,
       "dpr_only": 1,
-      "all_managers": 1477
+      "all_managers": 1477,
+      "fallback_dpr": 2
     },
     {
       "zcta": "11421",
@@ -2104,7 +2265,8 @@
       "unique_points": 597,
       "agree": 580,
       "dpr_only": 0,
-      "all_managers": 598
+      "all_managers": 598,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11422",
@@ -2117,7 +2279,8 @@
       "unique_points": 717,
       "agree": 695,
       "dpr_only": 0,
-      "all_managers": 719
+      "all_managers": 719,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11423",
@@ -2130,7 +2293,8 @@
       "unique_points": 466,
       "agree": 461,
       "dpr_only": 0,
-      "all_managers": 467
+      "all_managers": 467,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11426",
@@ -2143,7 +2307,8 @@
       "unique_points": 476,
       "agree": 457,
       "dpr_only": 1,
-      "all_managers": 478
+      "all_managers": 478,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11427",
@@ -2156,7 +2321,8 @@
       "unique_points": 390,
       "agree": 355,
       "dpr_only": 0,
-      "all_managers": 390
+      "all_managers": 390,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11428",
@@ -2169,7 +2335,8 @@
       "unique_points": 363,
       "agree": 338,
       "dpr_only": 1,
-      "all_managers": 364
+      "all_managers": 364,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11429",
@@ -2182,7 +2349,8 @@
       "unique_points": 1668,
       "agree": 1649,
       "dpr_only": 1,
-      "all_managers": 1668
+      "all_managers": 1668,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11432",
@@ -2195,7 +2363,8 @@
       "unique_points": 649,
       "agree": 588,
       "dpr_only": 2,
-      "all_managers": 650
+      "all_managers": 650,
+      "fallback_dpr": 2
     },
     {
       "zcta": "11433",
@@ -2208,7 +2377,8 @@
       "unique_points": 905,
       "agree": 878,
       "dpr_only": 2,
-      "all_managers": 907
+      "all_managers": 907,
+      "fallback_dpr": 5
     },
     {
       "zcta": "11434",
@@ -2221,7 +2391,8 @@
       "unique_points": 680,
       "agree": 644,
       "dpr_only": 1,
-      "all_managers": 682
+      "all_managers": 682,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11435",
@@ -2234,7 +2405,8 @@
       "unique_points": 681,
       "agree": 634,
       "dpr_only": 0,
-      "all_managers": 683
+      "all_managers": 683,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11436",
@@ -2247,7 +2419,8 @@
       "unique_points": 264,
       "agree": 254,
       "dpr_only": 1,
-      "all_managers": 264
+      "all_managers": 264,
+      "fallback_dpr": 1
     },
     {
       "zcta": "11439",
@@ -2260,7 +2433,8 @@
       "unique_points": 17,
       "agree": 0,
       "dpr_only": 0,
-      "all_managers": 17
+      "all_managers": 17,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11691",
@@ -2273,7 +2447,8 @@
       "unique_points": 1271,
       "agree": 1206,
       "dpr_only": 1,
-      "all_managers": 1271
+      "all_managers": 1271,
+      "fallback_dpr": 4
     },
     {
       "zcta": "11692",
@@ -2286,7 +2461,8 @@
       "unique_points": 656,
       "agree": 627,
       "dpr_only": 0,
-      "all_managers": 658
+      "all_managers": 658,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11693",
@@ -2299,7 +2475,8 @@
       "unique_points": 233,
       "agree": 214,
       "dpr_only": 0,
-      "all_managers": 233
+      "all_managers": 233,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11694",
@@ -2312,7 +2489,8 @@
       "unique_points": 871,
       "agree": 849,
       "dpr_only": 0,
-      "all_managers": 873
+      "all_managers": 873,
+      "fallback_dpr": 0
     },
     {
       "zcta": "11697",
@@ -2325,7 +2503,8 @@
       "unique_points": 0,
       "agree": 0,
       "dpr_only": 0,
-      "all_managers": 0
+      "all_managers": 0,
+      "fallback_dpr": 0
     }
   ],
   "grouped": {
@@ -8068,6 +8247,1779 @@
         1,
         0,
         1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "basis": "fallback_dpr",
+      "slots": 500,
+      "rule": "population",
+      "by_hvi": [
+        66,
+        97,
+        83,
+        124,
+        130
+      ],
+      "unused": 0,
+      "reached": 151,
+      "over_capacity_without_caps": 43,
+      "slots_over_capacity_without_caps": 75,
+      "by_zcta": [
+        2,
+        6,
+        4,
+        0,
+        0,
+        0,
+        1,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        0,
+        1,
+        2,
+        3,
+        2,
+        3,
+        4,
+        7,
+        3,
+        5,
+        2,
+        6,
+        2,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        1,
+        2,
+        2,
+        3,
+        0,
+        1,
+        0,
+        1,
+        5,
+        0,
+        0,
+        3,
+        2,
+        2,
+        3,
+        3,
+        4,
+        1,
+        2,
+        2,
+        2,
+        4,
+        6,
+        4,
+        5,
+        4,
+        3,
+        3,
+        7,
+        5,
+        5,
+        4,
+        4,
+        4,
+        6,
+        5,
+        0,
+        3,
+        5,
+        7,
+        6,
+        5,
+        2,
+        5,
+        4,
+        1,
+        3,
+        0,
+        0,
+        3,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        5,
+        6,
+        6,
+        1,
+        3,
+        7,
+        7,
+        5,
+        4,
+        5,
+        6,
+        2,
+        7,
+        5,
+        3,
+        3,
+        6,
+        7,
+        6,
+        6,
+        3,
+        6,
+        3,
+        3,
+        4,
+        3,
+        6,
+        6,
+        3,
+        2,
+        5,
+        6,
+        6,
+        6,
+        3,
+        4,
+        1,
+        3,
+        4,
+        1,
+        2,
+        3,
+        3,
+        0,
+        2,
+        1,
+        0,
+        3,
+        3,
+        1,
+        3,
+        3,
+        3,
+        2,
+        4,
+        2,
+        1,
+        4,
+        0,
+        2,
+        3,
+        2,
+        1,
+        1,
+        3,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        3,
+        1,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "basis": "fallback_dpr",
+      "slots": 500,
+      "rule": "capacity",
+      "by_hvi": [
+        89,
+        73,
+        34,
+        144,
+        160
+      ],
+      "unused": 0,
+      "reached": 123,
+      "over_capacity_without_caps": null,
+      "slots_over_capacity_without_caps": null,
+      "by_zcta": [
+        2,
+        4,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        8,
+        0,
+        4,
+        1,
+        1,
+        1,
+        1,
+        5,
+        2,
+        3,
+        5,
+        1,
+        2,
+        0,
+        2,
+        2,
+        3,
+        2,
+        3,
+        4,
+        0,
+        3,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        1,
+        2,
+        2,
+        10,
+        2,
+        4,
+        2,
+        1,
+        7,
+        7,
+        3,
+        5,
+        1,
+        2,
+        5,
+        4,
+        2,
+        1,
+        4,
+        7,
+        37,
+        23,
+        1,
+        7,
+        30,
+        21,
+        20,
+        3,
+        38,
+        4,
+        16,
+        14,
+        5,
+        3,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        11,
+        3,
+        0,
+        1,
+        5,
+        10,
+        2,
+        4,
+        2,
+        3,
+        0,
+        4,
+        2,
+        1,
+        3,
+        4,
+        2,
+        1,
+        2,
+        2,
+        4,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        3,
+        1,
+        2,
+        5,
+        5,
+        1,
+        1,
+        5,
+        0,
+        2,
+        3,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        3,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "basis": "fallback_dpr",
+      "slots": 500,
+      "rule": "priority",
+      "by_hvi": [
+        0,
+        0,
+        0,
+        0,
+        500
+      ],
+      "unused": 0,
+      "reached": 36,
+      "over_capacity_without_caps": 23,
+      "slots_over_capacity_without_caps": 198,
+      "by_zcta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        2,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        21,
+        4,
+        9,
+        19,
+        16,
+        10,
+        5,
+        17,
+        31,
+        0,
+        65,
+        0,
+        0,
+        0,
+        55,
+        0,
+        0,
+        55,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        47,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        16,
+        0,
+        14,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        1,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "basis": "fallback_dpr",
+      "slots": 1000,
+      "rule": "population",
+      "by_hvi": [
+        134,
+        204,
+        152,
+        244,
+        266
+      ],
+      "unused": 0,
+      "reached": 153,
+      "over_capacity_without_caps": 84,
+      "slots_over_capacity_without_caps": 275,
+      "by_zcta": [
+        6,
+        15,
+        9,
+        1,
+        0,
+        0,
+        1,
+        10,
+        4,
+        2,
+        3,
+        3,
+        6,
+        12,
+        0,
+        2,
+        2,
+        6,
+        2,
+        3,
+        12,
+        9,
+        7,
+        12,
+        2,
+        7,
+        2,
+        7,
+        10,
+        9,
+        7,
+        7,
+        6,
+        2,
+        5,
+        4,
+        8,
+        0,
+        1,
+        0,
+        1,
+        5,
+        0,
+        0,
+        8,
+        4,
+        4,
+        9,
+        7,
+        11,
+        3,
+        5,
+        6,
+        4,
+        12,
+        17,
+        10,
+        15,
+        4,
+        7,
+        8,
+        16,
+        10,
+        5,
+        10,
+        12,
+        10,
+        16,
+        6,
+        1,
+        9,
+        13,
+        19,
+        13,
+        13,
+        5,
+        14,
+        12,
+        2,
+        8,
+        0,
+        0,
+        5,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        9,
+        15,
+        12,
+        1,
+        3,
+        19,
+        19,
+        10,
+        12,
+        8,
+        14,
+        2,
+        15,
+        9,
+        3,
+        8,
+        15,
+        7,
+        6,
+        10,
+        7,
+        16,
+        3,
+        3,
+        4,
+        9,
+        8,
+        15,
+        7,
+        4,
+        9,
+        17,
+        17,
+        6,
+        3,
+        11,
+        2,
+        7,
+        11,
+        1,
+        5,
+        5,
+        3,
+        0,
+        3,
+        3,
+        0,
+        7,
+        3,
+        1,
+        4,
+        3,
+        3,
+        3,
+        4,
+        2,
+        1,
+        4,
+        0,
+        2,
+        3,
+        2,
+        3,
+        1,
+        3,
+        5,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        5,
+        1,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "basis": "fallback_dpr",
+      "slots": 1000,
+      "rule": "capacity",
+      "by_hvi": [
+        178,
+        142,
+        82,
+        276,
+        322
+      ],
+      "unused": 0,
+      "reached": 149,
+      "over_capacity_without_caps": null,
+      "slots_over_capacity_without_caps": null,
+      "by_zcta": [
+        3,
+        9,
+        4,
+        1,
+        0,
+        0,
+        1,
+        5,
+        2,
+        1,
+        1,
+        1,
+        3,
+        15,
+        0,
+        7,
+        1,
+        3,
+        1,
+        1,
+        9,
+        4,
+        6,
+        10,
+        1,
+        3,
+        1,
+        3,
+        5,
+        5,
+        4,
+        5,
+        7,
+        1,
+        6,
+        2,
+        5,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        5,
+        3,
+        2,
+        5,
+        3,
+        21,
+        5,
+        8,
+        3,
+        2,
+        15,
+        15,
+        6,
+        10,
+        2,
+        4,
+        9,
+        8,
+        5,
+        2,
+        8,
+        15,
+        73,
+        45,
+        3,
+        14,
+        59,
+        42,
+        39,
+        6,
+        76,
+        7,
+        32,
+        27,
+        11,
+        5,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        4,
+        22,
+        6,
+        1,
+        1,
+        9,
+        19,
+        5,
+        8,
+        4,
+        7,
+        1,
+        7,
+        4,
+        1,
+        6,
+        7,
+        3,
+        3,
+        5,
+        3,
+        8,
+        1,
+        1,
+        2,
+        5,
+        4,
+        7,
+        6,
+        2,
+        4,
+        10,
+        11,
+        3,
+        1,
+        10,
+        1,
+        3,
+        6,
+        1,
+        3,
+        2,
+        1,
+        0,
+        1,
+        2,
+        0,
+        6,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "basis": "fallback_dpr",
+      "slots": 1000,
+      "rule": "priority",
+      "by_hvi": [
+        0,
+        0,
+        0,
+        317,
+        683
+      ],
+      "unused": 0,
+      "reached": 67,
+      "over_capacity_without_caps": 31,
+      "slots_over_capacity_without_caps": 582,
+      "by_zcta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        21,
+        0,
+        7,
+        2,
+        7,
+        0,
+        0,
+        0,
+        11,
+        0,
+        2,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        21,
+        4,
+        9,
+        19,
+        16,
+        10,
+        5,
+        17,
+        31,
+        18,
+        95,
+        0,
+        0,
+        0,
+        89,
+        34,
+        13,
+        160,
+        0,
+        24,
+        21,
+        23,
+        11,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        47,
+        12,
+        1,
+        3,
+        20,
+        33,
+        0,
+        16,
+        0,
+        14,
+        2,
+        15,
+        0,
+        3,
+        0,
+        0,
+        7,
+        0,
+        10,
+        0,
+        16,
+        3,
+        3,
+        4,
+        0,
+        0,
+        15,
+        0,
+        4,
+        9,
+        0,
+        0,
+        6,
+        3,
+        0,
+        0,
+        0,
+        13,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        5,
+        1,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "basis": "fallback_dpr",
+      "slots": 2000,
+      "rule": "population",
+      "by_hvi": [
+        320,
+        301,
+        164,
+        547,
+        668
+      ],
+      "unused": 0,
+      "reached": 153,
+      "over_capacity_without_caps": 126,
+      "slots_over_capacity_without_caps": 895,
+      "by_zcta": [
+        7,
+        18,
+        9,
+        1,
+        0,
+        0,
+        1,
+        10,
+        4,
+        2,
+        3,
+        3,
+        7,
+        32,
+        0,
+        15,
+        2,
+        6,
+        2,
+        3,
+        20,
+        9,
+        13,
+        21,
+        2,
+        7,
+        2,
+        7,
+        10,
+        11,
+        8,
+        11,
+        15,
+        2,
+        12,
+        4,
+        10,
+        0,
+        1,
+        0,
+        1,
+        5,
+        0,
+        0,
+        10,
+        7,
+        4,
+        10,
+        7,
+        44,
+        10,
+        16,
+        7,
+        4,
+        31,
+        31,
+        12,
+        21,
+        4,
+        9,
+        19,
+        16,
+        10,
+        5,
+        17,
+        31,
+        111,
+        95,
+        6,
+        9,
+        92,
+        89,
+        83,
+        13,
+        145,
+        15,
+        68,
+        57,
+        23,
+        11,
+        0,
+        0,
+        5,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        9,
+        47,
+        12,
+        1,
+        3,
+        20,
+        41,
+        10,
+        16,
+        8,
+        14,
+        2,
+        15,
+        9,
+        3,
+        12,
+        15,
+        7,
+        6,
+        10,
+        7,
+        16,
+        3,
+        3,
+        4,
+        10,
+        8,
+        15,
+        12,
+        4,
+        9,
+        21,
+        23,
+        6,
+        3,
+        22,
+        2,
+        7,
+        13,
+        1,
+        6,
+        5,
+        3,
+        0,
+        3,
+        4,
+        0,
+        12,
+        3,
+        1,
+        4,
+        3,
+        3,
+        3,
+        4,
+        2,
+        1,
+        4,
+        0,
+        2,
+        3,
+        2,
+        3,
+        1,
+        3,
+        6,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        5,
+        1,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "basis": "fallback_dpr",
+      "slots": 2000,
+      "rule": "capacity",
+      "by_hvi": [
+        354,
+        282,
+        158,
+        561,
+        645
+      ],
+      "unused": 0,
+      "reached": 153,
+      "over_capacity_without_caps": null,
+      "slots_over_capacity_without_caps": null,
+      "by_zcta": [
+        7,
+        17,
+        8,
+        1,
+        0,
+        0,
+        1,
+        9,
+        4,
+        2,
+        3,
+        3,
+        7,
+        30,
+        0,
+        14,
+        2,
+        6,
+        2,
+        3,
+        19,
+        8,
+        12,
+        20,
+        2,
+        7,
+        2,
+        7,
+        9,
+        10,
+        8,
+        10,
+        14,
+        2,
+        11,
+        4,
+        9,
+        0,
+        1,
+        0,
+        1,
+        5,
+        0,
+        0,
+        9,
+        7,
+        4,
+        9,
+        7,
+        42,
+        9,
+        15,
+        7,
+        4,
+        29,
+        29,
+        11,
+        20,
+        4,
+        8,
+        18,
+        15,
+        9,
+        5,
+        16,
+        29,
+        147,
+        90,
+        6,
+        27,
+        118,
+        84,
+        79,
+        12,
+        151,
+        14,
+        64,
+        54,
+        22,
+        10,
+        0,
+        0,
+        5,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        8,
+        44,
+        11,
+        1,
+        3,
+        19,
+        39,
+        9,
+        15,
+        8,
+        13,
+        2,
+        14,
+        8,
+        3,
+        11,
+        14,
+        7,
+        6,
+        9,
+        7,
+        15,
+        3,
+        3,
+        4,
+        9,
+        8,
+        14,
+        11,
+        4,
+        8,
+        20,
+        22,
+        6,
+        3,
+        21,
+        2,
+        7,
+        12,
+        1,
+        6,
+        5,
+        3,
+        0,
+        3,
+        4,
+        0,
+        11,
+        3,
+        1,
+        4,
+        3,
+        3,
+        3,
+        4,
+        2,
+        1,
+        4,
+        0,
+        2,
+        3,
+        2,
+        3,
+        1,
+        3,
+        6,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        5,
+        1,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "basis": "fallback_dpr",
+      "slots": 2000,
+      "rule": "priority",
+      "by_hvi": [
+        261,
+        301,
+        164,
+        591,
+        683
+      ],
+      "unused": 0,
+      "reached": 153,
+      "over_capacity_without_caps": 33,
+      "slots_over_capacity_without_caps": 1461,
+      "by_zcta": [
+        7,
+        18,
+        9,
+        1,
+        0,
+        0,
+        1,
+        10,
+        4,
+        2,
+        3,
+        3,
+        7,
+        32,
+        0,
+        15,
+        2,
+        6,
+        2,
+        3,
+        20,
+        9,
+        13,
+        21,
+        2,
+        7,
+        2,
+        7,
+        10,
+        11,
+        8,
+        11,
+        15,
+        2,
+        12,
+        4,
+        10,
+        0,
+        1,
+        0,
+        1,
+        5,
+        0,
+        0,
+        10,
+        7,
+        4,
+        10,
+        7,
+        44,
+        10,
+        16,
+        7,
+        4,
+        31,
+        31,
+        12,
+        21,
+        4,
+        9,
+        19,
+        16,
+        10,
+        5,
+        17,
+        31,
+        155,
+        95,
+        6,
+        4,
+        38,
+        89,
+        83,
+        13,
+        160,
+        15,
+        68,
+        57,
+        23,
+        11,
+        0,
+        0,
+        5,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        9,
+        47,
+        12,
+        1,
+        3,
+        20,
+        41,
+        10,
+        16,
+        8,
+        14,
+        2,
+        15,
+        9,
+        3,
+        12,
+        15,
+        7,
+        6,
+        10,
+        7,
+        16,
+        3,
+        3,
+        4,
+        10,
+        8,
+        15,
+        12,
+        4,
+        9,
+        21,
+        23,
+        6,
+        3,
+        22,
+        2,
+        7,
+        13,
+        1,
+        6,
+        5,
+        3,
+        0,
+        3,
+        4,
+        0,
+        12,
+        3,
+        1,
+        4,
+        3,
+        3,
+        3,
+        4,
+        2,
+        1,
+        4,
+        0,
+        2,
+        3,
+        2,
+        3,
+        1,
+        3,
+        6,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        5,
+        1,
+        0,
+        1,
+        0,
+        4,
         0,
         0,
         0,

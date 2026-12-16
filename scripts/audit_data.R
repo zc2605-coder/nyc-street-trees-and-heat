@@ -49,8 +49,11 @@ locate <- function(x, y, boundaries) {
 
 prepare_study <- function() {
   manifest <- read_nested("data/manifest.json")
+  paths <- vapply(manifest$files, function(x) x$file, "")
+  stopifnot(length(paths)==20L, !anyDuplicated(paths),
+            setequal(paths,list.files("data/raw",full.names=TRUE)))
   for (entry in manifest$files) {
-    if (!file.exists(entry$file) ||
+    if (!file.exists(entry$file) || file.size(entry$file) != entry$bytes ||
         digest::digest(file = entry$file, algo = "sha256") != entry$sha256)
       stop("Missing or altered input: ", entry$file)
   }
@@ -182,6 +185,10 @@ prepare_study <- function() {
     unique_points = count(z, fresh), agree = count(z, main & !is.na(z) & z %in% ids &
                                                    !is.na(extra$code) & z == extra$code),
     dpr_only = confirmed, all_managers = any_mgr, fallback_dpr = count(fallback, parks))
+  stopifnot(all(r$fallback>=r$original),all(r$fallback_dpr>=r$dpr_only),
+    sum(r$fallback[keep])==sum(main & fallback %in% ids[keep]),
+    sum(r$fallback_dpr[keep])==sum(parks & fallback %in% ids[keep]),
+    identical(fallback[!is.na(z)],z[!is.na(z)]))
   a <- z[main]
   e <- extra$code[main]
   comparison <- ifelse(is.na(a), ifelse(is.na(e), "neither", "only_supplemental"),

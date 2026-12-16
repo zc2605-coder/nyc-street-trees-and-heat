@@ -4,8 +4,8 @@ plot_capacity <- function(study) {
   ink <- "#162e35"
   muted <- "#495f64"
   grid <- "#dce4e2"
-  blue <- "#176979"
-  orange <- "#aa482c"
+  blue <- "#0069a5"
+  orange <- "#ae480d"
   start_plot <- function(name, title, subtitle) {
     ragg::agg_png(file.path("reports/figures", name), width = 1620, height = 1062,
                   res = 180, pointsize = 11, background = "white")
@@ -26,13 +26,13 @@ plot_capacity <- function(study) {
   }
   start_plot("registered-capacity.png", "Which areas have fewer recorded tree spaces?",
              "Candidate spaces per 10,000 residents, pooling 179 NYC statistical areas by heat vulnerability")
-  first <- study$model$original$pooled
-  second <- study$model$fallback$pooled
+  first <- rev(study$model$original$pooled)
+  second <- rev(study$model$fallback$pooled)
   x <- function(v) 340 + v * (1522 - 340) / 200
   y <- seq(331,699,by=92)
   axes(x(seq(0,200,40)),seq(0,200,40),276,"Recorded candidate spaces per 10,000 residents")
   text(130, 515, "Heat vulnerability level", srt = 90)
-  text(329, y, c("1   Lowest", "2", "3", "4", "5   Highest"), adj = c(1,0.5), col = muted)
+  text(329, y, c("5   Highest", "4", "3", "2", "1   Lowest"), adj = c(1,0.5), col = muted)
   segments(x(first), y, x(second), y, col = "#bac8c7", lwd = 3.2)
   points(x(first), y, pch = 16, col = blue, cex = 1.36)
   points(x(second), y, pch = 18, col = orange, cex = 1.7)
@@ -44,28 +44,29 @@ plot_capacity <- function(study) {
   footer("Sources: NYC Parks (Oct 2026 inventory), NYC Health HVI, 2020 Census population via CDC PLACES.",
          "Includes spaces with unspecified management. Availability requires site verification.")
   dev.off()
-  start_plot("allocation-rules.png", "Where would 1,000 planting slots go?",
-             "Simulated allocation to the 37 areas with the highest heat vulnerability (level 5 of 5)")
-  x <- function(v) 429 + v * (1517 - 429) / 1000
-  axes(x(seq(0,1000,200)), seq(0,1000,200), 297, "Slots allocated to level 5 areas")
+  start_plot("allocation-rules.png", "How many fixed targets match in HVI 5?",
+             "Local matches in HVI 5 under three 1,000-slot plans and two DPR mapping methods")
+  x <- function(v) 429 + v * (1517 - 429) / 500
+  axes(x(seq(0,500,100)), seq(0,500,100), 297, "Local matches in level 5 areas")
   y <- c(374,526,678)
-  text(419, y, c("By population", "By candidate spaces", "Highest vulnerability first"),
+  text(419, y, c("Heat priority", "Population", "Listed spaces"),
        adj = c(1,0.5), col = muted)
-  for (key in c("original", "dpr_only")) {
+  for (key in c("original", "fallback")) {
     color <- if (key == "original") blue else orange
     pos <- y + if (key == "original") -24 else 24
-    v <- vapply(study$model[[key]]$rules, function(z) z$high, 0)
+    v <- with(study$summary, hvi5_supported[budget==1000 & evaluation_coordinate_method==key])
+    v <- v[match(c("priority","population","capacity"), study$summary$strategy[study$summary$budget==1000 & study$summary$evaluation_coordinate_method==key])]
     rect(x(0), pos - 20, x(v), pos + 20, col = color, border = NA)
     for (i in seq_along(v)) {
-      inset <- v[i] >= 955
+      inset <- v[i] >= 470
       text(x(v[i]) + if (inset) -10 else 10, pos[i], format(v[i], big.mark = ","),
            adj = c(as.integer(inset),0.5), font = 2, cex = .91, col = if (inset) "white" else color)
     }
   }
   rect(c(111,605),913,c(159,653),931,col=c(blue,orange),border=NA)
-  text(c(170,664),922,c("Parks management or unknown","Confirmed Parks management only"),
+  text(c(170,664),922,c("DPR original points","DPR with fallback"),
        adj = c(0,0.5), cex = .91)
-  footer("Original tree coordinates. Each recorded candidate space can receive at most one slot.",
+  footer("The three plans use broad original coordinates. Only the local DPR check changes.",
          "Within each priority level, slots are apportioned by population. Sources are listed in the analysis report.")
   invisible(dev.off())
 }

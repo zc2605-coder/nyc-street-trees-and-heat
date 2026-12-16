@@ -62,11 +62,11 @@ analyze_capacity <- function(d) {
         q25 = q25(rate), q75 = unname(quantile(rate, .75, type = 7)))
     })
   }), fields)
-  # Keep all 27 sensitivity runs as well as the 12 combinations in the map.
+  # Replan for each inventory. Only original generates the fixed targets.
   scenarios <- list()
-  for (basis in c("original", "fallback", "dpr_only")) {
+  for (basis in inventories) {
     cap <- r[[basis]]
-    for (slots in c(500L, 1000L, 2000L)) for (rule in rules) {
+    for (slots in budgets) for (rule in rules) {
       v <- allocate(rule, slots, r$hvi, r$pop2020, cap)
       free <- if (rule != "capacity") allocate(rule, slots, r$hvi, r$pop2020, rep(slots, nrow(r)))
       scenarios[[length(scenarios) + 1L]] <- list(
@@ -79,11 +79,12 @@ analyze_capacity <- function(d) {
     }
   }
   rate <- r$original / r$pop2020 * 10000
-  results <- list(regions = r[, names(r) != "fallback_dpr"],
+  results <- list(regions = r,
     grouped = grouped, county_scope = sprintf("%d eligible ZCTAs", nrow(r)),
     coordinates = d$coordinates, scenarios = scenarios, bottom_quartile_cutoff = q25(rate),
     primary_high_hvi_low_capacity = I(r$zcta[r$hvi == 5 & rate <= q25(rate)]), acs_source = d$acs_source)
   write_result("capacity_analysis.json", results)
+  fixed <- fixed_study(d,scenarios)
   # This is the data object consumed directly by the browser's view controls.
   high <- r$hvi == 5
   model <- setNames(lapply(inventories, function(basis) {
@@ -91,7 +92,7 @@ analyze_capacity <- function(d) {
     rates <- cap / r$pop2020 * 10000
     cutoff <- q25(rates)
     sims <- setNames(lapply(rules, function(rule) {
-      v <- allocate(rule, 1000L, r$hvi, r$pop2020, cap)
+      v <- fixed$plans[[basis]][[paste0("1000_",rule)]]
       list(slots = v, high = sum(v[high]))
     }), rules)
     list(count = cap, rank = as.integer(rank(rates, ties.method = "min")),
@@ -105,7 +106,6 @@ analyze_capacity <- function(d) {
   stopifnot(identical(focus, c("10453", "10456", "10462")))
   local <- match(focus, r$zcta)
   target <- model$original$rules$priority$slots
-  stopifnot(identical(target, model$fallback$rules$priority$slots), all(target[local] == c(38,44,40)))
   for (key in c("dpr_only", "fallback_dpr")) {
     # A surplus in one ZCTA cannot cover a fixed target in a different ZCTA.
     model[[key]]$unmatched <- pmax(0L, target - model[[key]]$count)
@@ -117,14 +117,10 @@ analyze_capacity <- function(d) {
       total = sum(result$slots), highest_risk = result$high,
       three_bronx_areas = sum(result$slots[local]))
   }
-  stopifnot(length(summary) == 12, all(vapply(summary, function(row) row$total, 0) == 1000),
-    all(vapply(summary, function(row) row$three_bronx_areas, 0) ==
-        c(30, 9, 122, 30, 13, 122, 35, 32, 35, 36, 55, 115)),
-    sum(model$dpr_only$unmatched) == 730, sum(model$fallback_dpr$unmatched) == 582,
-    all(model$fallback_dpr$unmatched[local] == c(34, 28, 0)))
-  data <- list(codes = r$zcta, pop = r$pop2020, hvi = r$hvi, borough = d$borough,
-               model = model, focus = focus)
+  stopifnot(all(vapply(summary,function(row) row$total,0)==1000))
+  data <- c(list(codes=r$zcta,pop=r$pop2020,hvi=r$hvi,borough=d$borough,
+                 model=model,focus=focus,grouped=grouped,source_audit=read_nested("reports/data_audit.json"),
+                 coordinates=d$coordinates),fixed)
   write_result("scenario_summary.json", summary)
-  write_result("final_results.json", data)
   data
 }

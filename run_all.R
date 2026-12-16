@@ -9,7 +9,7 @@ run_study <- function() {
   missing <- packages[!vapply(packages, requireNamespace, logical(1), quietly = TRUE)]
   if (length(missing)) stop("Install missing packages using install_packages.R: ", paste(missing, collapse = ", "))
   if (!file.exists("data/manifest.json")) stop("Open the project root before sourcing run_all.R.")
-  for (module in c("audit_data", "analyze_capacity", "audit_bronx", "plot_capacity", "build_final")) {
+  for (module in c("audit_data", "analyze_capacity", "fixed", "audit_bronx", "plot_capacity", "build_final")) {
     source(file.path("scripts", paste0(module, ".R")), local = TRUE, encoding = "UTF-8")
   }
   dir.create("reports", showWarnings = FALSE)
@@ -19,11 +19,13 @@ run_study <- function() {
   study <- analyze_capacity(input)
   message("[3/5] Checking the three Bronx areas")
   audit_bronx(input, study)
+  study$bronx <- read_nested("reports/bronx_site_audit.json")$areas
+  write_result("final_results.json",study)
   message("[4/5] Drawing the two supplementary plots")
   plot_capacity(study)
   message("[5/5] Building the interactive report and slides")
   build_final(input$boundaries, study)
-  message("Verified 179 areas and 12 allocation scenarios. Open output/EDAV-Trees/NYC-Trees-Report.html.")
+  message("Built all fixed plans and reallocation scenarios. Open output/EDAV-Trees/NYC-Trees-Report.html.")
   invisible(study)
 }
 run_study()
