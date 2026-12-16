@@ -8,13 +8,13 @@ Can NYC’s street-tree records support heat-priority planting?</title>
 html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
 body{font-size:18px;line-height:1.56}
 .wrap{width:min(1110px,91%);margin-inline:auto}
-nav{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:15px;font-weight:500;padding-block:23px;border-bottom:1px solid #66817b;flex-wrap:wrap}
+nav{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:15px;font-weight:500;padding-block:23px;border-bottom:1px solid var(--muted);flex-wrap:wrap}
 nav div{display:flex;gap:23px;flex-wrap:wrap}
-header{background:#103f36;color:#fbfaf0}
-header a{color:#d3ecdf}header nav a{text-decoration:none}header nav a:hover{text-decoration:underline}
+header{background:var(--forest);color:var(--paper)}
+header a{color:var(--pine-soft)}header nav a{text-decoration:none}header nav a:hover{text-decoration:underline}
 .intro{padding:55px 0 58px;display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
 h1{font-size:clamp(44px,5.3vw,72px);letter-spacing:-.05em;font-weight:550;line-height:1.045}
-.intro p{font-size:21px;color:#ddede4;line-height:1.44}
+.intro p{font-size:21px;color:var(--wash);line-height:1.44}
 .intro p+p{margin-top:17px}
 section{padding-block:60px;border-bottom:1px solid var(--rule)}
 h2{font-size:clamp(31px,3.4vw,46px);line-height:1.1;font-weight:570;letter-spacing:-.036em;text-wrap:balance}
@@ -46,28 +46,28 @@ details{padding:15px 0;font-size:17px}
 summary{font-weight:570;color:var(--pine);cursor:pointer}
 details p,details table{margin-top:15px}
 details+details{border-top:1px solid var(--rule)}
-#gap{background:#edf3ea}
-#gap .figure{border-color:#adc4b4}
+#gap{background:var(--wash)}
+#gap .figure{border-color:var(--rule)}
 #gap .chart{font-size:19px}
 .controls{display:flex;align-items:end;justify-content:start;gap:16px;flex-wrap:wrap;padding:25px 0 21px;border-bottom:1px solid var(--rule)}
 label{display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:560;line-height:1.2}
-select,button{background:var(--paper);color:var(--ink);border:1px solid #99aaa1;padding:9px 11px;border-radius:4px;font-size:16px;font-weight:450;min-height:42px}
+select,button{background:var(--paper);color:var(--ink);border:1px solid var(--muted);padding:9px 11px;border-radius:4px;font-size:16px;font-weight:450;min-height:42px}
 select{max-width:100%}
-button:hover{background:var(--wash)}button:active{background:#dae8db}
+button:hover{background:var(--wash)}button:active{background:var(--wash)}
 button.solid{background:var(--pine);border:1px solid var(--pine);color:white}
-button.solid:hover{background:#095247}
+button.solid:hover{background:var(--forest)}
 .maplayout{display:grid;grid-template-columns:1.75fr 1fr;gap:34px;margin-top:26px}
-#mapbox{position:relative;background:#f0f4ee;overflow:hidden;display:flex;align-items:center;justify-content:center;height:515px}
+#mapbox{position:relative;background:var(--wash);overflow:hidden;display:flex;align-items:center;justify-content:center;height:515px}
 .geography{width:100%;height:98%}
 .geography path[data-i]{cursor:pointer;transition:fill .12s}
-.geography path[data-i]:hover{stroke:#0e2626;stroke-width:3}
-.geography path.chosen{stroke:#081b20;stroke-width:4px;paint-order:fill stroke}
+.geography path[data-i]:hover{stroke:var(--ink);stroke-width:3}
+.geography path.chosen{stroke:var(--ink);stroke-width:4px;paint-order:fill stroke}
 .maptools{position:absolute;top:12px;left:12px;display:flex;gap:5px}
-.maptools button{min-height:34px;font-size:14px;padding:5px 9px;background:#fffef8}
+.maptools button{min-height:34px;font-size:14px;padding:5px 9px;background:var(--paper)}
 #mapkey{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;line-height:1.32;margin-top:12px}
-#mapkey span{display:inline-flex;gap:6px;align-items:center}#mapkey i{outline:1px solid #9caaab;outline-offset:-1px;display:inline-block;width:16px;height:13px}
+#mapkey span{display:inline-flex;gap:6px;align-items:center}#mapkey i{outline:1px solid var(--muted);outline-offset:-1px;display:inline-block;width:16px;height:13px}
 #mapkey b{width:100%;font-weight:600}
-#tip{position:absolute;background:#0e3731;color:white;font-size:14px;z-index:3;padding:6px 9px;border-radius:3px;pointer-events:none;max-width:240px;line-height:1.4}
+#tip{position:absolute;background:var(--forest);color:white;font-size:14px;z-index:3;padding:6px 9px;border-radius:3px;pointer-events:none;max-width:240px;line-height:1.4}
 aside label select{width:100%;font-size:18px}
 .quick{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 21px}
 .quick button{font-size:15px;min-height:32px;padding:6px 12px}
@@ -76,7 +76,7 @@ aside label select{width:100%;font-size:18px}
 #detail table{margin-top:8px;font-size:16px}
 #detail td,#detail th{padding-block:8px}
 #detail td{font-weight:600}
-#detail .em td,#detail .em th{color:#006252;font-weight:650}
+#detail .em td,#detail .em th{color:var(--pine);font-weight:650}
 #detail p{font-size:16px;margin:9px 0}
 #detail .sub{color:var(--stone);font-size:15px}
 #totals{background:var(--wash);padding:15px 18px;font-size:17px;line-height:1.5;margin:16px 0}
@@ -138,7 +138,7 @@ p{orphans:3;widows:3}details{font-size:11pt}
 .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:24px;margin:30px 0;padding:22px 0;border-block:1px solid var(--rule)}
 .principles h3,.kicker{color:var(--pine);margin-bottom:10px}
 .kicker{text-transform:uppercase;letter-spacing:.09em;font-size:14px;font-weight:600}
-#split .s1{background:#efce85;color:#46360a}#split .s2{background:#a84327;color:white}
+#split .s1{background:var(--rust-soft);color:var(--ink)}#split .s2{background:var(--rust);color:white}
 #lookup table{min-width:990px}#methods details{min-width:0}
 </style>
 </head>
@@ -180,7 +180,7 @@ p{orphans:3;widows:3}details{font-size:11pt}
 <section id="gap"><div class="wrap"><div class="kicker">03 &nbsp; / &nbsp; Local gaps</div>
 <h2>Where do targets outnumber records?</h2>
 <p class="lead">In <span data-v="gapAreas"></span> of the <span data-v="high"></span> highest-risk areas, the original heat-priority target exceeds the local DPR count. <span data-v="district"></span>’s <span data-v="top"></span> has the largest absolute gap.</p>
-<figure class="figure"><h3>Unmatched slots by HVI 5 area</h3><div class="chart" id="ranking"></div><figcaption>1,000 slots · Heat priority · Fixed targets · DPR with fallback. Read down each column on the same zero-based scale. Zero means the local inventory covers the target.</figcaption></figure>
+<figure class="figure"><h3>Unmatched slots by HVI 5 area</h3><div class="chart" id="ranking"></div><figcaption>1,000 slots · Heat priority · Fixed targets · DPR with fallback. Read down each column on the same zero-based scale. Zero means the local inventory covers the target. We show 11226 for its largest gap and 11429 for its sensitivity to the allocation rule.</figcaption></figure>
 <div class="cols"><div><h3><span data-v="top"></span> &nbsp; / &nbsp; A persistent gap</h3><p>Population weighting within HVI 5 gives this area <span data-v="localT"></span> slots. Its <span data-v="localP"></span> explicit records leave <span data-v="localG"></span> unmatched. At 500, 1,000 and 2,000 slots, its gaps are <span data-v="localSeries"></span>. It has a gap under both coordinate methods at every size.</p></div>
 <div><h3>11429 &nbsp; / &nbsp; A change of rule</h3><p>This Queens area has <span data-v="qO"></span> explicit record using original coordinates and <span data-v="qP"></span> with fallback. Its targets are <span data-v="qTargets"></span> under population, listed spaces and heat priority, respectively. The rule alone changes the size of the gap.</p></div></div>
 </div></section>
@@ -291,12 +291,12 @@ function view(){
 }
 let zoomed=false;
 $('#area').replaceChildren(...codes.map((code,i)=>new Option(code+' · '+borough[i],code)));
-const colors=['#eff3ff','#bdd7e7','#6baed6','#3182bd','#08519c'];
-const gapColors=['#fff2cf','#fdd49e','#fda452','#e6550d','#993404'];
+const colors=['var(--wash)','var(--pine-soft)','var(--pine-mid)','var(--pine-strong)','var(--pine)'];
+const gapColors=['var(--rust-wash)','var(--rust-soft)','var(--rust-mid)','var(--rust-strong)','var(--rust)'];
 const swatches=(labels,palette)=>labels.map((name,i)=>'<span><i style="background:'+palette[i]+'"></i>'+name+'</span>').join('');
 function scale(){
  const {f,inventory,moved}=view();
- if(metric()==='risk')return {name:'Heat Vulnerability Index',vals:hvi,labels:['1 · lowest','2','3','4','5 · highest'],palette:[1,2,3,4,5].map(i=>'var(--h'+i+')'),cuts:[2,3,4,5],unit:'HVI',note:'HVI does not depend on the simulation.'};
+ if(metric()==='risk')return {name:'Heat Vulnerability Index',vals:hvi,labels:['1 · lowest','2','3','4','5 · highest'],palette:[1,2,3,4,5].map((_,i)=>gapColors[i]),cuts:[2,3,4,5],unit:'HVI',note:'HVI does not depend on the simulation.'};
  if(metric()==='rate')return {name:'Records per 10,000 residents',vals:indices.map(i=>rate(inventory,i)),labels:['0','>0 to <1','1 to <10','10 to <100','100+'],palette:colors,cuts:[Number.MIN_VALUE,1,10,100],unit:'per 10,000',note:'Uses the selected inventory and 2020 population. Breaks are fixed across filters.'};
  const showGap=metric()==='gap',share=metric()==='share';
  const noTarget=(showGap||share||metric()==='supported') && f.target.some(t=>t===0);
@@ -310,7 +310,7 @@ function scale(){
 }
 function unassigned(i,s){return s.noTarget && !s.target[i]}
 function shade(i,s){
- if(unassigned(i,s))return '#edf0f3';
+ if(unassigned(i,s))return 'var(--neutral)';
  const v=s.vals[i];
  return s.palette[s.cuts.filter(c=>metric()==='share'?v>c:v>=c).length]
 }
@@ -331,7 +331,7 @@ function update(refresh=true){
    paths.forEach(p=>{
      p.style.fill=shade(+p.dataset.i,s);
    });
-   $('#mapkey').innerHTML='<b>'+s.name+'</b>'+swatches(s.labels,s.palette)+(s.noTarget?swatches(['No target'],['#edf0f3']):'')+swatches(['Outside study'],['#bec5ca']);
+   $('#mapkey').innerHTML='<b>'+s.name+'</b>'+swatches(s.labels,s.palette)+(s.noTarget?swatches(['No target'],['var(--neutral)']):'')+swatches(['Outside study'],['var(--outside)']);
    $('#mapnote').textContent=s.note+' The dark outline marks the selected area.';
    $('#every').innerHTML=indices.map(j=>'<tr><td><button type="button" data-code="'+codes[j]+'">'+codes[j]+'</button></td>'+[hvi[j],fmt(pop[j]),fmt(inventory.count[j]),rate(inventory,j).toFixed(1),f.target[j],parks.count[j],f.supported[j],f.unmatched[j],...plans.map(a=>a[j])].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
  }

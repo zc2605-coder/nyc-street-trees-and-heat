@@ -5,19 +5,20 @@ const rules = ['population','capacity','priority'];
 const ruleNames = ['Population','Listed spaces','Heat priority'];
 const sum=a=>a.reduce((x,y)=>x+y,0);
 const pct=(v,d=1)=> (Math.round((v*100+1e-9)*10**d)/10**d).toFixed(d)+'%';
-const budgets=[...new Set(study.summary.map(s=>s.budget))];
+const budgets=[...new Set(study.summary.map(s=>s.budget))].sort((a,b)=>a-b);
 const result=(n,k,m='fallback')=>study.summary.find(s=>s.budget===n&&s.strategy===k&&s.evaluation_coordinate_method===m);
 const fixed=(n,k,m='fallback')=>study.fixed[[n,k,m].join('_')];
 const base=rules.map(k=>result(1000,k)), heat=base[2], plan=fixed(1000,'priority');
 const order5=codes.map((_,i)=>i).filter(i=>hvi[i]===5).sort((i,j)=>plan.unmatched[j]-plan.unmatched[i]||i-j);
+const slideRanking=order5.slice(0,10);
 const mainCase=order5[0], queens=codes.indexOf('11429');
 const series=budgets.map(n=>result(n,'priority'));
 const audit=study.source_audit;
 const values={
-  small:series[0].supported,large:series.at(-1).supported,areas:codes.length, high:order5.length, residents:fmt(sum(pop)),top:codes[mainCase],district:borough[mainCase],
+  small:series[0].supported,large:series.at(-1).supported,areas:codes.length, high:order5.length, ranked:slideRanking.length, residents:fmt(sum(pop)),top:codes[mainCase],district:borough[mainCase],
   planSize:fmt(heat.budget),cityStart:fmt(base[0].supported),cityHeat:fmt(heat.supported),
   first:base[0].hvi5_supported,last:heat.hvi5_supported,initial:pct(base[0].coverage),final:pct(heat.coverage),
-  share:pct(heat.hvi5_parks/heat.parks_records),targetShare:pct(heat.hvi5_target/heat.budget,0),
+  share:pct(heat.hvi5_parks/heat.parks_records),shareRounded:pct(heat.hvi5_parks/heat.parks_records,0),targetShare:pct(heat.hvi5_target/heat.budget,0),
   cap:fmt(heat.hvi5_parks),parks:fmt(heat.parks_records),broad:fmt(model.original.total),
   wide:fmt(model.fallback.total),strict:fmt(model.dpr_only.total),identified:pct(heat.parks_records/model.fallback.total),
   shift:heat.hvi5_mismatch,short:heat.hvi5_shortfall,miss:heat.unmatched,
@@ -60,61 +61,87 @@ function compare(){
       const name=s.strategy==='priority'?'Heat first':ruleNames[i];
       return `<div class="trade-row" role="img" aria-label="${name}, ${title}, ${fmt(matched)} of ${fmt(target)} targets covered by local Parks records">
         <span>${name}</span>
-        <div class="trade-track">
+        <div class="trade-track" aria-hidden="true">
           <i class="covered" style="width:${100*matched/s.budget}%"></i>
           <i class="gap" style="width:${100*(target-matched)/s.budget}%"></i>
         </div>
         <b>${fmt(matched)} / ${fmt(target)}</b>
       </div>`
     }).join('');
-    return `<div class="trade-panel"><div class="trade-head">${title}</div>${bars}</div>`
+    return `<div class="trade-panel"><div class="trade-head">${title}</div>${bars}<div class="trade-axis" aria-hidden="true"><span>0</span><span>500</span><span>1,000 slots</span></div></div>`
   }
   return panel('Highest heat vulnerability (HVI 5)','hvi5_supported','hvi5_target')+
     panel(`All ${codes.length} study areas`,'supported','target')+
     `<div class="trade-key">
       <span><i class="covered"></i>Covered by local Parks records</span>
       <span><i class="gap"></i>Target lacking a local Parks record</span>
+      <span><i class="outside"></i>Slots outside HVI 5</span>
     </div>`
 }
 const phone=matchMedia('(max-width: 740px)');
 function lines(){
   const compact=phone.matches && document.body.id==='top';
-  const colors=['#0069a5','#67508a','#ae480d'];
-  const names=['Population','Listed spaces','Heat priority'];
-  const [left,right,width,height,top,bottom]=compact?[65,249,360,330,34,268]:[143,814,1090,372,35,299];
-  const x=n=>left+(right-left)*(n-budgets[0])/(budgets.at(-1)-budgets[0]),y=v=>bottom-(bottom-top)*v;
+  const colors=['var(--pine)','var(--stone)','var(--rust)'];
+  const names=['Population','Listed spaces','Heat first'];
+  const [left,right,width,height,top,bottom]=compact?[63,322,360,306,31,249]:[150,1008,1090,351,22,285];
+  const x=n=>left+(right-left)*(n-budgets[0])/(budgets.at(-1)-budgets[0]);
+  const y=v=>bottom-(bottom-top)*v;
   const start=compact?42:96;
-  const grid=[0,.25,.5,.75,1].map(v=>`<path d="M${start} ${y(v)}H${right+8}"/><text x="${start-6}" y="${y(v)+(compact?4:7)}" text-anchor="end">${pct(v,0)}</text>`).join('');
-  const ticks=budgets.map(n=>`<path d="M${x(n)} ${top}V${bottom}"/><text x="${x(n)}" y="${bottom+(compact?21:28)}" text-anchor="middle">${fmt(n)}</text>`).join('');
-  const mark=['<circle r="6.5"/>','<rect x="-6" y="-6" width="12" height="12"/>','<path d="M0 -8L8 6L-8 6Z"/>'];
-  const yTitle=compact?'x="4" y="14"':'transform="translate(21 165) rotate(-90)" text-anchor="middle"';
-  return `<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Share of local targets matched citywide by plan size">
-  <g class="grid">${grid}${ticks}</g>
-  <path d="M${start} ${top}V${bottom}H${right+8}" fill="none" stroke="#657273"/>
-  <text x="${(left+right)/2}" y="${height-11}" text-anchor="middle">Plan size (slots)</text>
-  <text ${yTitle}>Match rate</text>
-  ${rules.map((k,i)=>{
-    const points=budgets.map(n=>result(n,k));
-    const last=y(points.at(-1).coverage);
-    const labelY=last+[-10,10,0][i];
-    const end=compact?261:860;
-    return `<g fill="${colors[i]}"><polyline fill="none" stroke="${colors[i]}" stroke-width="${compact?2:3.2}" points="${points.map(s=>[x(s.budget),y(s.coverage)].join(',')).join(' ')}"/>
-    ${points.map((s,j)=>`<g transform="translate(${x(s.budget)} ${y(s.coverage)})">
-       <g transform="scale(${compact ? 0.62 : 1})">${mark[i]}</g>
-       ${j<points.length-1?`<text class="point-label" x="0" y="${i===0?(compact?-8:-12):(compact?18:26)}" text-anchor="middle" font-weight="600">${pct(s.coverage)}</text>`:''}</g>`).join('')}
-    <path d="M${right+(compact?5:12)} ${last}L${end-(compact?2:8)} ${labelY}" stroke="${colors[i]}" stroke-width="1.5"/>
-    <text x="${end}" y="${labelY+(compact?0:7)}">${names[i]}</text>
-    <text x="${compact?end:1080}" y="${labelY+(compact?15:7)}" text-anchor="${compact?'start':'end'}" font-weight="600">${pct(points.at(-1).coverage)}</text></g>`
-  }).join('')}</svg>`
+  const grid=[0,.25,.5,.75,1].map(v=>`<path d="M${start} ${y(v)}H${right+12}"/><text x="${start-6}" y="${y(v)+(compact?4:7)}" text-anchor="end">${pct(v,0)}</text>`).join('');
+  const tickStep=500;
+  const axisTicks=Array.from({length:Math.floor((budgets.at(-1)-budgets[0])/tickStep)+1},(_,i)=>budgets[0]+i*tickStep);
+  const ticks=axisTicks.map(n=>`<path d="M${x(n)} ${top}V${bottom}"/><text x="${x(n)}" y="${bottom+(compact?21:28)}" text-anchor="middle">${fmt(n)}</text>`).join('');
+  const yTitle=compact?'x="4" y="14"':'transform="translate(21 154) rotate(-90)" text-anchor="middle"';
+  const legend=`<div class="trend-legend" aria-label="Allocation rules">${names.map((name,i)=>`<span><i style="background:${colors[i]}" aria-hidden="true"></i>${name}</span>`).join('')}</div>`;
+  const series=rules.map(k=>budgets.map(n=>result(n,k)));
+  const paths=series.map((points,i)=>`<polyline fill="none" stroke="${colors[i]}" stroke-width="${compact?2:3.2}" points="${points.map(s=>[x(s.budget),y(s.coverage)].join(',')).join(' ')}"/>`).join('');
+  const marks=series.map((points,i)=>{
+    const offset=i===0?(compact?-12:-17):(compact?23:30);
+    return `<g fill="${colors[i]}">${points.map(s=>`<g transform="translate(${x(s.budget)} ${y(s.coverage)})">
+      <circle r="${compact?3.8:6}"/>
+      <text y="${offset}" text-anchor="middle" font-weight="650">${pct(s.coverage)}</text>
+    </g>`).join('')}</g>`;
+  }).join('');
+  return `${legend}<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Share of local targets matched citywide by plan size">
+    <g class="grid">${grid}${ticks}</g>
+    <path d="M${start} ${top}V${bottom}H${right+12}" fill="none" stroke="var(--stone)"/>
+    <text x="${(left+right)/2}" y="${height-11}" text-anchor="middle">Plan size (slots)</text>
+    <text ${yTitle}>Local record coverage</text>
+    ${paths}${marks}</svg>`;
 }
+
 function ranking(){
-  const mid=Math.ceil(order5.length/2);
   const max=Math.max(10,Math.ceil(plan.unmatched[mainCase]/10)*10);
+  if(document.body.id!=='top'){
+    const left=105,right=1011,top=12,row=24,barHeight=15;
+    const bottom=top+row*slideRanking.length;
+    const x=n=>left+(right-left)*n/max;
+    const ticks=Array.from({length:max/10+1},(_,i)=>i*10).map(n=>
+      `<path d="M${x(n)} ${top}V${bottom}"/><text x="${x(n)}" y="${bottom+21}" text-anchor="middle">${n}</text>`).join('');
+    const bars=slideRanking.map((i,j)=>{
+      const center=top+(j+0.5)*row;
+      const n=plan.unmatched[i];
+      const emphasis=i===mainCase?' class="featured"':'';
+      return `<g>
+        <title>ZCTA ${codes[i]} · ${n} unmatched slots</title>
+        <text x="${left-16}" y="${center+6}" text-anchor="end"${emphasis}>${codes[i]}</text>
+        <rect x="${left}" y="${center-barHeight/2}" width="${x(n)-left}" height="${barHeight}" class="${i===mainCase?'featured':'context'}"/>
+      </g>`;
+    }).join('');
+    return `<svg viewBox="0 0 1070 302" role="img" aria-label="Top ${slideRanking.length} of ${order5.length} HVI 5 areas ranked by unmatched slots. ${codes[mainCase]} ranks first with ${plan.unmatched[mainCase]} unmatched.">
+      <g class="grid">${ticks}</g>${bars}
+      <text x="${(left+right)/2}" y="${bottom+45}" text-anchor="middle">Unmatched planting slots</text></svg>`;
+  }
+  const mid=Math.ceil(order5.length/2);
   return [order5.slice(0,mid),order5.slice(mid)].map(ids=>{
-    const rows=ids.map(i=>`<div class="gaprow ${i===mainCase?'accent':''}"><span>${codes[i]}</span><div><i style="width:${100*plan.unmatched[i]/max}%"></i></div><b>${plan.unmatched[i]}</b></div>`).join('');
-    return `<div class="rank-panel"><div class="rank-head">ZCTA ${axis(max,max/10,'')}</div>
-      <div class="frame" style="--step:${1000/max}%">${rows}</div></div>`
-  }).join('')
+    const rows=ids.map(i=>{
+      const caseLabel=i===mainCase?'Largest gap':i===queens?'Rules compared':'';
+      return `<div class="gaprow ${caseLabel?'accent':''}" role="img" aria-label="${codes[i]}, ${plan.unmatched[i]} unmatched slots">
+        <span>${codes[i]}</span><div class="gap-track"><i style="width:${100*plan.unmatched[i]/max}%"></i></div>
+        <b>${plan.unmatched[i]}</b><small>${caseLabel}</small></div>`;
+    }).join('');
+    return `<div class="rank-panel">${axis(max,max/10,'')}${rows}</div>`;
+  }).join('');
 }
 // Cleveland dot plots use the same ordered HVI axis and two location methods.
 // The second plot shows only a narrow percentage range, using position, not bar length.
@@ -132,7 +159,8 @@ function tierDots(id,missing){
   }).join('');
   const body=rows.map(([a,b],i)=>`<g transform="translate(0 ${56+i*42})">
     <text x="16" y="6">HVI ${5-i}</text>
-    <path d="M123 0H725" stroke="#dde3e4"/>
+    <path d="M123 0H725" stroke="var(--rule)"/>
+    <path d="M${x(a)} -6L${x(b)} 6" stroke="var(--muted)" stroke-width="2"/>
     <circle cx="${x(a)}" cy="-6" r="5.5" class="original"/>
     <path transform="translate(${x(b)} 6)" d="M0 -7L7 0L0 7L-7 0Z" class="fallback"/>
     <text class="original" x="867" y="6" text-anchor="end">${missing?a.toFixed(2)+'%':a.toFixed(1)}</text>

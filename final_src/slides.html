@@ -5,17 +5,17 @@
 <title>NYC street trees and heat · EDAV</title>
 <style>
 {{STYLES}}
-html,body{width:100%;height:100%;overflow:hidden;background:#142825}
+html,body{width:100%;height:100%;overflow:hidden;background:var(--ink)}
 main{position:absolute;top:50%;left:50%;width:1280px;height:720px;transform-origin:center;transform:translate(-50%,-50%) scale(var(--scale,1))}
 section{position:relative;width:1280px;height:720px;overflow:hidden;padding:48px 68px 40px;background:var(--paper);display:none}
 section.show{display:block}
-.cover{background:#0d3931;color:#fbfbf1;padding:68px 0 0 62px}
+.cover{background:var(--forest);color:var(--paper);padding:68px 0 0 62px}
 .cover img{position:absolute;right:0;top:0;width:619px;height:720px;object-fit:cover;object-position:50% center}
 .cover h1{position:relative;font-weight:560;letter-spacing:-3px;line-height:1.06;font-size:67px;margin:91px 0 33px;width:576px}
-.cover p{font-size:27px;line-height:1.36;width:557px;color:#daece2}
+.cover p{font-size:27px;line-height:1.36;width:557px;color:var(--wash)}
 footer{position:absolute;bottom:22px;left:68px;font-size:16px;line-height:1.3;color:var(--stone);max-width:996px}
-.cover footer{left:62px;width:575px;color:#bfd8ca;font-size:15px}
-.cover footer a{color:#d8eadd}
+.cover footer{left:62px;width:575px;color:var(--pine-soft);font-size:15px}
+.cover footer a{color:var(--wash)}
 nav{position:absolute;right:28px;bottom:13px;display:flex;align-items:center;gap:5px;background:var(--paper);border-radius:3px;padding:1px 5px;font-size:16px}
 nav button{background:none;border:0;color:var(--ink);font-weight:550;font-size:24px;line-height:1.05;padding:6px 9px}
 nav button:disabled{opacity:.24;cursor:default}
@@ -28,13 +28,13 @@ h2{font-weight:570;font-size:50px;line-height:1.12;letter-spacing:-1.65px}
 .message b{color:var(--pine);font-weight:600}
 #endnote{max-width:1130px;position:absolute;left:68px;top:565px;width:1130px;height:82px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:19px;color:var(--stone);line-height:1.24}
 #edit{padding:28px;width:min(600px,96vw);border:0;color:var(--ink);background:var(--paper);border-radius:6px}
-#edit::backdrop{background:#0f2422a6}
+#edit::backdrop{background:rgb(19 47 43 / 65%)}
 #edit h3{font-size:23px;margin-bottom:8px}
 #edit p{font-size:16px;line-height:1.48;margin:10px 0}
 #draft{display:block;width:100%;min-height:120px;margin:12px 0;padding:10px;color:var(--ink);font-size:17px}
 #edit button{padding:9px 15px;border:1px solid var(--pine);border-radius:4px;background:var(--paper);margin:10px 8px 0 0}
 #edit #save{background:var(--pine);color:white}
-#warn{color:#9a3216}
+#warn{color:var(--rust)}
 @page{size:1280px 720px;margin:0}
 @media print{html,body{height:auto;width:1280px;overflow:visible;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{position:static;transform:none;height:auto}section,section.show{display:block;break-inside:avoid;break-after:page}section:last-of-type{break-after:auto}nav,dialog{display:none!important}}
 .cover h1{font-size:59px;margin:42px 0 34px}.cover .covernote{font-size:23px;margin-top:23px}
@@ -42,7 +42,7 @@ h2{font-weight:570;font-size:50px;line-height:1.12;letter-spacing:-1.65px}
 #trade+.message{font-size:21px;color:var(--stone);letter-spacing:0}
 .trade-slide .sub{font-size:30px;color:var(--ink);margin-top:24px}
 #trend{margin-top:21px;width:1080px}
-#ranking{margin-top:14px;font-size:19px;column-gap:2.4em}#ranking .gaprow{line-height:1.10}
+#ranking{margin-top:24px;width:1080px}
 #ranking+.message{margin-top:18px}
 .closing p{display:grid;grid-template-columns:222px 1fr;border-top:1px solid var(--rule);font-size:26px;line-height:1.3;padding:18px 0;margin:0}
 .closing{margin-top:36px}.closing b{color:var(--pine)}
@@ -54,29 +54,30 @@ h2{font-weight:570;font-size:50px;line-height:1.12;letter-spacing:-1.65px}
 <img src="data:image/jpeg;base64,{{PHOTO}}" alt="Street trees shading a sidewalk in Brooklyn Heights">
 <h1>Can NYC’s tree records support heat-priority planting?</h1>
 <p>A tree across town cannot shade your bus stop. NYC Parks prioritizes neighborhoods most vulnerable to extreme heat.</p>
-<p class="covernote">We test whether planned trees have an empty street-tree record under Parks jurisdiction in the same area.</p>
+<p class="covernote">We test how many simulated planting slots have an empty street-tree record listing NYC Parks in the same area.</p>
 <footer><a href="https://portal.311.nyc.gov/article/?kanumber=KA-01895">NYC Parks planting priorities</a> · <a href="https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/">NYC Health</a> · 2020 Census via CDC PLACES<br>Photo by <a href="https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg">Diegonzalezochoa, Brooklyn Heights</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Cropped</footer>
 </section>
 <section class="trade-slide"><h2>Heat first shifts documented coverage toward higher risk</h2>
 <p class="sub">Three plans for <span data-v="planSize"></span> hypothetical slots</p>
 <figure class="chart" id="trade"></figure>
-<p class="message">Values show covered slots / fixed targets. Gray shows slots assigned outside HVI 5. We check all three plans against the same local Parks records.</p>
-<footer>NYC Parks Forestry Planting Spaces · NYC Health HVI · 2020 Census</footer>
+<p class="message">The most vulnerable areas have about <b><span data-v="shareRounded"></span> of Parks-listed records</b> and receive <b><span data-v="targetShare"></span> of heat-first targets</b>.</p>
+<footer>Labels show slots with local record support / simulated targets. All three rules use the same Parks records with fallback coordinates.</footer>
 </section>
 <section><h2>Larger plans match a smaller share</h2>
 <p class="sub">Citywide share of targets matched to local Parks records, by plan size</p>
 <figure id="trend"></figure><p class="message">Heat-priority matches rise from <b><span data-v="small"></span></b> to <b><span data-v="large"></span></b> as the plan quadruples.</p>
 <footer>Each point represents a simulation. All three rules use the same explicit Parks records with fallback.</footer></section>
 <section><h2>Where are the largest local gaps?</h2>
-<p class="sub">Unmatched planting slots in all <span data-v="high"></span> HVI 5 areas · 1,000 slots · Heat priority</p>
+<p class="sub">Top <span data-v="ranked"></span> of <span data-v="high"></span> HVI 5 areas by unmatched slots · 1,000 slots · Heat priority</p>
 <figure id="ranking"></figure>
 <p class="message"><b><span data-v="district"></span> <span data-v="top"></span></b> has <span data-v="localT"></span> targets and <span data-v="localP"></span> explicit Parks records, leaving <b><span data-v="localG"></span> unmatched</b>.</p>
-<footer>Read down each column. Both start at zero and use the same scale. NYC Parks records with fallback coordinates.</footer></section>
+<footer>The audit uses Parks records with fallback coordinates. Ties are ordered by ZCTA. The report shows all 37 areas.</footer></section>
 <section><h2>Where should planners check first?</h2>
 <div class="closing"><p><b>Priorities</b><span>Heat priority raises matches in HVI 5 from <span data-v="first"></span> to <span data-v="last"></span> compared with population. Citywide coverage falls from <span data-v="initial"></span> to <span data-v="final"></span>.</span></p>
 <p><b>Location</b><span>Moving targets within HVI 5 could match <span data-v="shift"></span> more. Another <span data-v="short"></span> exceed the tier’s explicit record count.</span></p>
 <p><b>Field checks</b><span>Start in <span data-v="top"></span>. Verify jurisdiction, check coordinates and inspect sites. Records alone cannot establish feasibility.</span></p></div>
-<div id="endnote"></div>
+<div id="endnote">AI use statement
+We used AI to critique the study design, check calculations and revise the report and slides.</div>
 <footer>NYC Parks Forestry Planting Spaces · NYC Health HVI · NYC Open Data ZCTA boundaries · CDC PLACES</footer>
 </section>
 <nav aria-label="Slide navigation"><button id="prev" aria-label="Previous slide">‹</button><span id="page"></span><button id="next" aria-label="Next slide">›</button></nav>

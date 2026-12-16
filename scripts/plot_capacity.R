@@ -4,11 +4,11 @@ plot_capacity <- function(study) {
   ink <- "#162e35"
   muted <- "#495f64"
   grid <- "#dce4e2"
-  blue <- "#0069a5"
-  orange <- "#ae480d"
+  teal <- "#236f66"
+  terracotta <- "#a94b30"
   start_plot <- function(name, title, subtitle) {
     ragg::agg_png(file.path("reports/figures", name), width = 1620, height = 1062,
-                  res = 180, pointsize = 11, background = "white")
+                  res = 180, pointsize = 11, background = "#faf9f2")
     par(mar = c(0,0,0,0), xaxs = "i", yaxs = "i", family = "sans", col = ink)
     plot.new()
     plot.window(xlim = c(0,1620), ylim = c(1062,0))
@@ -34,11 +34,11 @@ plot_capacity <- function(study) {
   text(130, 515, "Heat vulnerability level", srt = 90)
   text(329, y, c("5   Highest", "4", "3", "2", "1   Lowest"), adj = c(1,0.5), col = muted)
   segments(x(first), y, x(second), y, col = "#bac8c7", lwd = 3.2)
-  points(x(first), y, pch = 16, col = blue, cex = 1.36)
-  points(x(second), y, pch = 18, col = orange, cex = 1.7)
-  text(x(first) - 23, y, sprintf("%.1f",first), adj = c(1,0.5), font = 2, col = blue)
-  text(x(second) + 23, y, sprintf("%.1f",second), adj = c(0,0.5), font = 2, col = orange)
-  points(c(145,550), c(922,922), pch = c(16,18), col = c(blue,orange), cex = c(.98,1.25))
+  points(x(first), y, pch = 16, col = teal, cex = 1.36)
+  points(x(second), y, pch = 18, col = terracotta, cex = 1.7)
+  text(x(first) - 23, y, sprintf("%.1f",first), adj = c(1,0.5), font = 2, col = teal)
+  text(x(second) + 23, y, sprintf("%.1f",second), adj = c(0,0.5), font = 2, col = terracotta)
+  points(c(145,550), c(922,922), pch = c(16,18), col = c(teal,terracotta), cex = c(.98,1.25))
   text(c(178,583), 922, c("Original tree coordinates",
        "With latitude and longitude for unmatched points"), adj = c(0,0.5), cex = .91)
   footer("Sources: NYC Parks (Oct 2026 inventory), NYC Health HVI, 2020 Census population via CDC PLACES.",
@@ -52,7 +52,7 @@ plot_capacity <- function(study) {
   text(419, y, c("Heat priority", "Population", "Listed spaces"),
        adj = c(1,0.5), col = muted)
   for (key in c("original", "fallback")) {
-    color <- if (key == "original") blue else orange
+    color <- if (key == "original") teal else terracotta
     pos <- y + if (key == "original") -24 else 24
     v <- with(study$summary, hvi5_supported[budget==1000 & evaluation_coordinate_method==key])
     v <- v[match(c("priority","population","capacity"), study$summary$strategy[study$summary$budget==1000 & study$summary$evaluation_coordinate_method==key])]
@@ -63,7 +63,7 @@ plot_capacity <- function(study) {
            adj = c(as.integer(inset),0.5), font = 2, cex = .91, col = if (inset) "white" else color)
     }
   }
-  rect(c(111,605),913,c(159,653),931,col=c(blue,orange),border=NA)
+  rect(c(111,605),913,c(159,653),931,col=c(teal,terracotta),border=NA)
   text(c(170,664),922,c("DPR original points","DPR with fallback"),
        adj = c(0,0.5), cex = .91)
   footer("The three plans use broad original coordinates. Only the local DPR check changes.",

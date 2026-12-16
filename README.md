@@ -40,6 +40,30 @@ Tested with R 4.6.1, sf 1.1-3 (GEOS 3.13.0, GDAL 3.8.5, PROJ 9.5.1), yyjsonr 0.1
 3. `scripts/fixed.R` freezes broad original-coordinate plans. Broad means Empty street records under DPR, unknown or blank jurisdiction. Strict requires DPR. Empty - DNP and known other jurisdictions are excluded. Original and fallback strict checks use the same targets. Each record can support one target in its own area. Uncertain jurisdiction and co-located records limit interpretation. No planting success or cooling is measured.
 4. `scripts/audit_bronx.R` checks the earlier Bronx examples. `scripts/plot_capacity.R` draws supplementary PNGs. `scripts/build_final.R` embeds the data, map, CSS, JavaScript and photo from `final_src/` into offline HTML. Edit sources and rerun.
 
+## Project colors
+
+Use the same palette in the report, slides and supplementary figures.
+
+| Color | Role |
+| --- | --- |
+| Forest teal `#236F66` | Primary data and controls. Use tonal shades for sequential values. |
+| Terracotta `#A94B30` | Heat-first emphasis, unmet targets and highlighted cases. Use lighter shades for lower intensities. |
+| Warm ivory `#FAF9F2` | Page and chart backgrounds. |
+
+Use gray for secondary comparisons, gridlines and areas outside the study. Use direct labels and legends to identify the quantities. Color tokens for HTML live in `final_src/charts.css`.
+
+## Five-minute presentation
+
+Rehearse to 4:50 and leave ten seconds for handoffs. Every team member presents.
+
+| Time | What to explain |
+| --- | --- |
+| 0:00–0:50 | NYC prioritizes places vulnerable to extreme heat. The study compares three ways to assign 1,000 hypothetical tree slots. Ten targets and four local Parks records mean four slots have record support. |
+| 0:50–2:05 | Read the two panels separately. Heat first covers 418 targets in the highest tier, compared with 188 by population. Across all 179 areas, the comparison is 418 versus 726. The highest tier holds about 32% of Parks-listed records and receives every heat-first target. |
+| 2:05–3:00 | At 500 slots, about six in ten heat-first targets have a matching record. At 2,000, fewer than three in ten do. The count of matched records grows more slowly than the plan. |
+| 3:00–4:10 | Each bar is one of 37 HVI 5 areas. Brooklyn’s 11226 has the largest fallback gap. Its 48 targets and four local records leave 44 targets to verify. |
+| 4:10–4:50 | Explain what planners should verify in areas with persistent gaps. Check management, current vacancy and site conditions. The study measures record support for simulated targets. Actual planting and cooling require separate evidence. |
+
 ## Reading the numbers
 
 Running `Rscript run_all.R` creates four local CSV files in `reports/` from the archived inputs.
