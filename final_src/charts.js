@@ -135,7 +135,7 @@ function ranking(){
   const mid=Math.ceil(order5.length/2);
   return [order5.slice(0,mid),order5.slice(mid)].map(ids=>{
     const rows=ids.map(i=>{
-      const caseLabel=i===mainCase?'Largest gap':i===queens?'Rules compared':'';
+      const caseLabel=i===mainCase?'Largest gap':'';
       return `<div class="gaprow ${caseLabel?'accent':''}" role="img" aria-label="${codes[i]}, ${plan.unmatched[i]} unmatched slots">
         <span>${codes[i]}</span><div class="gap-track"><i style="width:${100*plan.unmatched[i]/max}%"></i></div>
         <b>${plan.unmatched[i]}</b><small>${caseLabel}</small></div>`;

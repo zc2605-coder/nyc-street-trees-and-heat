@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NYC street trees and heat · EDAV</title>
+<title>Where should NYC plant its next tree? · EDAV</title>
 <style>
 {{STYLES}}
 html,body{width:100%;height:100%;overflow:hidden;background:var(--ink)}
@@ -38,7 +38,7 @@ nav button:hover:enabled{color:var(--pine);background:var(--wash)}
 .method-rule{display:grid;grid-template-columns:216px minmax(0,1fr);gap:24px;align-items:baseline;padding:16px 0;border-top:1px solid var(--rule)}
 .method-rules dt{font-weight:650}
 .method-rules dd{margin:0}
-.method-check{margin-top:22px;padding-top:16px;border-top:1px solid var(--rule);max-width:1050px}
+.method-data{margin-top:22px;padding-top:16px;border-top:1px solid var(--rule);max-width:1050px}
 
 /* Editorial styling for slide copy and layout. Figures retain the original paper
    and inherit the original chart type, metrics, and colors. */
@@ -65,6 +65,7 @@ nav { border-radius: 0; }
 
 .cover h1 { font-size: 76px; line-height: 1; margin: 48px 0 25px; }
 .covernote { color: var(--editorial-gray); font-size: 21px; line-height: 1.35; }
+.cover-question { margin-top: 14px; color: var(--pine); font-size: 21px; line-height: 1.35; font-weight: 600; }
 .authors {
   display: flex;
   flex-wrap: wrap;
@@ -86,8 +87,8 @@ nav { border-radius: 0; }
 .cover footer { left: 60px; width: 558px; font-size: 14px; }
 
 .method .scope, .method-rules dd { color: var(--editorial-gray); }
-.method-rule, .method-check { border-color: var(--editorial-rule); }
-.method-rules dt, .method-check, #endnote { color: var(--editorial-ink); }
+.method-rule, .method-data { border-color: var(--editorial-rule); }
+.method-rules dt, .method-data, #endnote { color: var(--editorial-ink); }
 #endnote { max-width: 790px; margin-top: 42px; }
 .message { color: var(--editorial-ink); }
 
@@ -100,10 +101,15 @@ nav { border-radius: 0; }
 .slide-photo figcaption { margin-top: 10px; color: var(--editorial-gray); font-size: 13px; }
 .method .slide-photo img { aspect-ratio: 2123 / 1893; object-fit: cover; object-position: center 72%; }
 .method .method-title { max-width: 555px; margin-bottom: 12px; }
-.method .scope, .method-rules, .method-check { max-width: 545px; }
+.method .scope, .method-rules, .method-data { max-width: 545px; }
 .method-rules { margin-top: 16px; }
 .method-rule { grid-template-columns: 145px minmax(0, 1fr); gap: 14px; padding: 8px 0; }
-.method-check { margin-top: 14px; padding-top: 12px; }
+.method-data { margin-top: 14px; padding-top: 14px; }
+.method-data h3 { margin: 0 0 8px; font-size: 22px; }
+.method-data p { display: grid; grid-template-columns: 145px minmax(0, 1fr); gap: 14px; margin-top: 5px; }
+.method-data strong { color: var(--pine); font-weight: 650; }
+.method sup { color: var(--pine); font-size: .72em; font-weight: 650; line-height: 0; }
+.method footer { text-wrap: balance; }
 .disclosure .slide-photo { top: 152px; width: 455px; }
 .disclosure #endnote { max-width: 620px; }
 
@@ -121,13 +127,13 @@ nav { border-radius: 0; }
   text-transform: uppercase;
 }
 .cover-copy { padding-top: 21px; }
-.sub, .scope, .method-rules, .method-check, .message, .conclusion-copy, #endnote {
+.sub, .scope, .method-rules, .method-data, .message, .conclusion-copy, #endnote {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 22px;
   line-height: 30px;
 }
 .sub, .method .scope { color: var(--editorial-gray); }
-.method-rules dd, .message, .method-check, .conclusion-copy, #endnote { color: var(--editorial-ink); }
+.method-rules dd, .message, .method-data, .conclusion-copy, #endnote { color: var(--editorial-ink); }
 .message b, .conclusion-copy strong { font-weight: 650; }
 </style>
 </head>
@@ -135,9 +141,10 @@ nav { border-radius: 0; }
 <main>
 <section class="cover show">
 <div class="cover-copy">
-<p class="slide-kicker">Columbia University &nbsp; / &nbsp; EDAV</p>
-<h1>Can NYC’s tree<br>records support<br><em>heat-priority</em><br>planting?</h1>
-<p class="covernote">NYC Parks prioritizes neighborhoods most vulnerable to extreme heat. We simulate three ways to allocate 1,000 planting slots across 179 NYC areas and check how many have a local Parks record.</p>
+<p class="slide-kicker">Columbia University &nbsp; / &nbsp; EDAV &nbsp; / &nbsp; Group 17</p>
+<h1>Where should<br>NYC plant its<br><em>next tree?</em></h1>
+<p class="covernote">NYC aims to increase tree canopy cover from 23.4% in 2021 to 30% by 2040. NYC Parks prioritizes street tree planting in neighborhoods with the highest Heat Vulnerability Index (HVI) scores.</p>
+<p class="cover-question">How should NYC allocate <span data-v="planSize"></span> planting slots?</p>
 <ul class="authors" aria-label="Team members and CUIDs">
 <li>Zhe Chen · zc2934</li>
 <li>Junrui Huang · jh5291</li>
@@ -148,23 +155,28 @@ nav { border-radius: 0; }
 <img src="data:image/jpeg;base64,{{PHOTO}}" alt="Tree-lined street in Brooklyn Heights" width="2123" height="1893">
 <figcaption>Photo by <a href="https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg">Diegonzalezochoa, Brooklyn Heights</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
 </figure>
-<footer><a href="https://portal.311.nyc.gov/article/?kanumber=KA-01895">NYC Parks planting priorities</a> · <a href="https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/">NYC Health</a> · 2020 Census via CDC PLACES</footer>
+<footer><a href="https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf#page=9">NYC Urban Forest Plan (2026)</a> · <a href="https://portal.311.nyc.gov/article/?kanumber=KA-01895">NYC Parks planting priorities</a> · <a href="https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/">NYC Health</a></footer>
 </section>
 <section class="method">
 <p class="slide-kicker">Methodology</p>
-<h2 class="method-title">How did we allocate and check planting targets?</h2>
-<p class="scope">Each plan assigns the same 1,000 hypothetical slots across <span data-v="areas"></span> NYC areas.</p>
+<h2 class="method-title">Three planting plans</h2>
+<p class="scope">With NYC’s 30% tree canopy goal in mind, we simulated three ways to allocate <span data-v="planSize"></span> planting slots across <span data-v="areas"></span> areas in NYC.</p>
 <dl class="method-rules">
-<div class="method-rule"><dt>Population</dt><dd>Give more weight to areas with more residents.</dd></div>
-<div class="method-rule"><dt>Listed spaces</dt><dd>Give more weight to areas with more listed empty spaces.</dd></div>
-<div class="method-rule"><dt>Heat priority</dt><dd>Start with the highest-risk areas and divide slots by population within that group.</dd></div>
+<div class="method-rule"><dt>Population</dt><dd>Prioritize areas with more residents.</dd></div>
+<div class="method-rule"><dt>Listed spaces</dt><dd>Prioritize areas with more listed empty spaces.</dd></div>
+<div class="method-rule"><dt>Heat priority<br>(HVI)<sup aria-describedby="hvi-note">1</sup></dt><dd>Start with HVI 5 areas. Split slots by population within each risk level.</dd></div>
 </dl>
-<p class="method-check"><strong>Same check for every plan.</strong> Keep each area’s target fixed. Match each slot to one local empty-space record that lists NYC Parks as manager.</p>
+<div class="method-data">
+<h3>Data for each ZIP code area</h3>
+<p><strong><a href="https://data.cdc.gov/500-Cities-Places/PLACES-ZCTA-Data-GIS-Friendly-Format-2025-release/kee5-23sr" target="_blank" rel="noopener noreferrer" title="Population via CDC PLACES">Census data</a></strong>Number of residents</p>
+<p><strong><a href="https://data.cityofnewyork.us/Environment/Forestry-Planting-Spaces/82zj-84is" target="_blank" rel="noopener noreferrer" title="Forestry Planting Spaces">NYC Parks</a></strong>Empty tree sites and listed managers</p>
+<p><strong><a href="https://data.cityofnewyork.us/Health/Heat-Vulnerability-Index-Rankings/4mhf-duep" target="_blank" rel="noopener noreferrer" title="Heat Vulnerability Index Rankings">NYC Health</a></strong>HVI score from 1 (lowest) to 5 (highest)</p>
+</div>
 <figure class="slide-photo">
 <img src="data:image/jpeg;base64,{{METHOD_PHOTO}}" alt="Illustrated NYC streetscape with tree shade and an empty curbside tree bed">
 <figcaption>AI-generated illustration of street-tree planting</figcaption>
 </figure>
-<footer>Sources · NYC Parks Forestry Planting Spaces · NYC Health Heat Vulnerability Index · 2020 Census via CDC PLACES</footer>
+<footer id="hvi-note"><sup>1</sup> NYC Health combines environmental and socioeconomic factors, including surface temperature, vegetation, air conditioning, income and racial composition, to rank neighborhoods by heat-related mortality risk from 1 to 5.</footer>
 </section>
 <section class="trade-slide finding"><p class="slide-kicker">Takeaway 1 / Main</p><h2>Heat first shifts documented coverage toward higher risk</h2>
 <p class="sub">Three plans for <span data-v="planSize"></span> hypothetical slots</p>
