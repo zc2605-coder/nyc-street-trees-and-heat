@@ -4,7 +4,7 @@ If New York City planned to plant 1,000 street trees, how many could planners ma
 
 In our simulation, prioritizing areas most vulnerable to heat produced **230 more matches in the highest-risk areas** and **308 fewer matches citywide** than allocating trees by population. Brooklyn’s **11226** had the largest gap at every plan size we tested.
 
-[Interactive report and map](output/EDAV-Trees/NYC-Trees-Report.html) · [Five slides](output/EDAV-Trees/NYC-Trees-Slides.html) · [Data sources](#data-sources) · [Run the analysis](#reproduce-the-report-and-slides)
+[Interactive report and map](output/EDAV-Trees/NYC-Trees-Report.html) · [Slides](output/EDAV-Trees/NYC-Trees-Slides.html) · [Data sources](#data-sources) · [Run the analysis](#reproduce-the-report-and-slides)
 
 Download either HTML file from GitHub and open it in a browser. Both work offline. Use the arrow keys or swipe to advance the slides.
 
@@ -116,10 +116,12 @@ sum(m)  # 418
 | --- | --- |
 | [data/](data/) | Archived inputs and source manifest |
 | [scripts/](scripts/) | R code for spatial matching, allocation, checks, figures and HTML generation |
-| [final_src/](final_src/) | Report and slide templates, shared chart code, styles and cover photo |
+| [final_src/](final_src/) | Report and slide templates, shared chart code, styles and presentation images |
 | [reports/](reports/) | Analysis outputs and supplementary figures. [final_results.json](reports/final_results.json) supplies the interactive report. |
-| [output/EDAV-Trees/](output/EDAV-Trees/) | Standalone report and five-slide presentation |
+| [output/EDAV-Trees/](output/EDAV-Trees/) | Standalone report and seven-slide presentation |
 | [previews/](previews/) | Screenshots from the interactive report |
 | [Presentation notes](docs/presentation-notes.md) | Five-minute rehearsal outline and questions for discussion |
 
-Cover photo by [Diegonzalezochoa, *Brooklyn Heights*](https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg), cropped under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Cover photo by [Diegonzalezochoa, *Brooklyn Heights*](https://commons.wikimedia.org/wiki/File:Brooklyn_Heights.jpg), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The Methodology slide uses an AI-generated illustration. The AI use statement includes a [Low Library photo by Mbenzdabest](https://commons.wikimedia.org/wiki/File:Columbia_University,_Low_Library,_Manhattan,_Nov_2013.jpg), released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
